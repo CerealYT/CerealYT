@@ -1,0 +1,1271 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="747" height="200" viewBox="0 0 747 200" role="img" aria-labelledby="stack-badges">
+  <title id="stack-badges">Ollama, llama.cpp, Whisper, PyTorch, TensorFlow, scikit-learn, NumPy, pandas, JAX, ONNX, ONNX Runtime, OpenVINO, NVIDIA TensorRT, RWKV, spaCy, NLTK, Rasa, DeepSpeech, Hugging Face Datasets, Jupyter Notebooks, DVC, MLflow, SQLite, MySQL, Supabase</title>
+  <style>
+    .module-ghost { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .module-carrier, .module-ghost {
+        animation-duration: var(--module-period);
+        animation-delay: var(--module-offset);
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .module-carrier { animation-name: module-body; }
+      .module-ghost-cyan { animation-name: module-cyan; }
+      .module-ghost-pink { animation-name: module-pink; }
+      .module-ghost-white { animation-name: module-white; }
+      @keyframes module-body {
+        0%, 26%, 32%, 74%, 79%, 100% { transform: translateX(0); opacity: 1; }
+        27.1% { transform: translateX(-2px); opacity: .78; }
+        29.2% { transform: translateX(2px); opacity: .88; }
+        76% { transform: translateX(-1.5px); opacity: .85; }
+      }
+      @keyframes module-cyan {
+        0%, 28.2%, 32%, 77.7%, 100% { opacity: 0; }
+        26.2% { transform: translateX(4px); opacity: .9; }
+        29.4% { transform: translateX(-3px); opacity: .84; }
+        75.5% { transform: translateX(3px); opacity: .8; }
+      }
+      @keyframes module-pink {
+        0%, 28.9%, 32.4%, 78.3%, 100% { opacity: 0; }
+        26.8% { transform: translateX(-4px); opacity: .94; }
+        30.1% { transform: translateX(4px); opacity: .92; }
+        76.3% { transform: translateX(-3px); opacity: .8; }
+      }
+      @keyframes module-white {
+        0%, 27.8%, 31.6%, 77.2%, 100% { opacity: 0; }
+        26.5% { transform: translateX(2px); opacity: .9; }
+        30.3% { transform: translateX(-2px); opacity: .78; }
+        76% { transform: translateX(2px); opacity: .82; }
+      }
+    }
+  </style>
+  <defs>
+    <filter id="tech-rgb-cyan" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.05102 0.17165 0.01733 0 0 0.20197 0.67944 0.06859 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-pink" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.03189 0.10728 0.01083 0 0 0.14032 0.47203 0.04765 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-white" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <defs>
+    <g id="tech-mark" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 117C55 83 87 49 122 14L100 132 28 54 150 69 19 117Z" stroke-width="10.2"/>
+      <path d="M25 111l95-92-22 108-67-69 111 11-73 23" stroke-width="3.5" opacity=".72"/>
+    </g>
+    <mask id="tech-reveal" maskUnits="userSpaceOnUse" x="-22" y="-20" width="202" height="192">
+      <path class="tech-draw" d="M19 117C55 83 87 49 122 14L100 132 28 54 150 69 19 117Z" pathLength="1" fill="none" stroke="#fff" stroke-width="48" stroke-linejoin="round"/>
+    </mask>
+    <clipPath id="tech-cut">
+      <path d="M-15 36H180V55H-15ZM-15 81H180V91H-15ZM-15 109H180V118H-15Z"/>
+    </clipPath>
+    <filter id="tech-glow" x="-24%" y="-24%" width="148%" height="148%">
+      <feGaussianBlur stdDeviation="4.1"/>
+    </filter>
+  </defs>
+  <style>
+    .tech-overlay { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .tech-overlay { opacity: 1; }
+      .tech-draw { stroke-dasharray: 1; animation: tech-ink 9s linear -2.7s infinite both; }
+      .tech-core { animation: tech-show 9s linear -2.7s infinite both; }
+      .tech-tear { animation: tech-split 9s steps(1,end) -2.7s infinite both; }
+      @keyframes tech-ink {
+        0%, 19% { stroke-dashoffset: 1; }
+        28% { stroke-dashoffset: .5; }
+        31% { stroke-dashoffset: .58; }
+        38%, 70% { stroke-dashoffset: 0; }
+        79%, 100% { stroke-dashoffset: 1; }
+      }
+      @keyframes tech-show {
+        0%, 19%, 79%, 100% { opacity: 0; }
+        25%, 69% { opacity: .87; }
+      }
+      @keyframes tech-split {
+        0%, 33%, 59%, 73%, 100% { opacity: 0; }
+        30% { opacity: .8; transform: translateX(-9px); }
+        56% { opacity: .67; transform: translateX(8px); }
+        70% { opacity: .7; transform: translateX(-7px); }
+      }
+    }
+  </style>
+  <svg xmlns="http://www.w3.org/2000/svg" width="108" height="36" viewBox="0 0 108 36" x="0" y="0" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-ollama-0">
+        <rect x="0" y="13" width="108" height="4"/>
+        <rect x="0" y="25" width="108" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-ollama-0">
+        <rect x="0" y="19" width="108" height="5"/>
+        <rect x="0" y="8" width="108" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-ollama-0">
+        <rect x="0" y="24" width="108" height="2.5"/>
+        <rect x="0" y="31" width="108" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.238s">
+      <g class="module-carrier">
+        <g id="tech-face-ollama-0">
+          <path d="M8 2H99L106 9V27L99 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M91 34H99L106 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <g transform="translate(8 5)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round">
+            <path d="M8 10 6 3l4 2 2 5m4 0 2-7-4 2-2 5M7 11v6c0 4 10 4 10 0v-6zM10 16h4" fill="none"/>
+          </g>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">Ollama</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-ollama-0)">
+          <use href="#tech-face-ollama-0" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-ollama-0)">
+          <use href="#tech-face-ollama-0" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-ollama-0)">
+          <use href="#tech-face-ollama-0" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="133" height="36" viewBox="0 0 133 36" x="112" y="0" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-llama-cpp-1">
+        <rect x="0" y="13" width="133" height="4"/>
+        <rect x="0" y="25" width="133" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-llama-cpp-1">
+        <rect x="0" y="19" width="133" height="5"/>
+        <rect x="0" y="8" width="133" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-llama-cpp-1">
+        <rect x="0" y="24" width="133" height="2.5"/>
+        <rect x="0" y="31" width="133" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.282s">
+      <g class="module-carrier">
+        <g id="tech-face-llama-cpp-1">
+          <path d="M8 2H124L131 9V27L124 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M116 34H124L131 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 512 512" fill="none" x="2" y="2" width="32" height="32">
+              <g transform="translate(10.24 10.24) scale(0.96)">
+                <path d="M244.95,8.00L216.37,13.06 191.59,27.37 172.92,49.60L95.60,183.62L85.16,210.58 83.54,237.80 89.81,263.68 103.06,286.61 122.34,304.98 146.72,317.18 175.29,321.60L208.00,321.60L316.98,132.71L326.42,108.34 327.88,83.74 322.21,60.35 310.24,39.63 292.81,23.03 270.77,12.00 244.95,8.00ZM208.00,321.60L351.95,321.60L377.78,325.60 399.84,336.63 417.27,353.25 429.25,373.98 434.92,397.38 433.46,422.00 424.01,446.38L405.33,468.61 380.54,482.93 351.95,488.00L271.29,488.00L242.72,483.58 218.34,471.38 199.06,453.01 185.81,430.08 179.54,404.20 181.16,376.98 191.60,350.03L208.00,321.60Z" fill="#fff" stroke="#121212" stroke-width="8" stroke-linejoin="bevel" paint-order="stroke"/>
+                <path d="M208.00,321.60L16.00,321.60L106.46,164.80L208.00,321.60Z" fill="#fff" stroke="#121212" stroke-width="8" stroke-linejoin="bevel" paint-order="stroke"/>
+                <path d="M388.92,8.00L208.00,321.60L253.60,8.00L388.92,8.00Z" fill="#fff" stroke="#121212" stroke-width="8" stroke-linejoin="bevel" paint-order="stroke"/>
+                <path d="M304.00,488.00L112.00,488.00L202.46,331.20L304.00,488.00Z" fill="#fff" stroke="#121212" stroke-width="8" stroke-linejoin="bevel" paint-order="stroke"/>
+                <path d="M496.00,321.60L208.00,321.60L419.40,454.40L496.00,321.60Z" fill="#fff" stroke="#121212" stroke-width="8" stroke-linejoin="bevel" paint-order="stroke"/>
+              </g>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">llama.cpp</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-llama-cpp-1)">
+          <use href="#tech-face-llama-cpp-1" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-llama-cpp-1)">
+          <use href="#tech-face-llama-cpp-1" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-llama-cpp-1)">
+          <use href="#tech-face-llama-cpp-1" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="116" height="36" viewBox="0 0 116 36" x="249" y="0" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-whisper-2">
+        <rect x="0" y="13" width="116" height="4"/>
+        <rect x="0" y="25" width="116" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-whisper-2">
+        <rect x="0" y="19" width="116" height="5"/>
+        <rect x="0" y="8" width="116" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-whisper-2">
+        <rect x="0" y="24" width="116" height="2.5"/>
+        <rect x="0" y="31" width="116" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.326s">
+      <g class="module-carrier">
+        <g id="tech-face-whisper-2">
+          <path d="M8 2H107L114 9V27L107 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M99 34H107L114 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <path d="M3 18H8L11 12L15 25L19 9L23 24L27 15L30 18H33" fill="none" stroke="#151515" stroke-width="4.6" stroke-linejoin="bevel"/>
+            <path d="M3 18H8L11 12L15 25L19 9L23 24L27 15L30 18H33" fill="none" stroke="#fff" stroke-width="2.8" stroke-linejoin="bevel"/>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">Whisper</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-whisper-2)">
+          <use href="#tech-face-whisper-2" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-whisper-2)">
+          <use href="#tech-face-whisper-2" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-whisper-2)">
+          <use href="#tech-face-whisper-2" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="116" height="36" viewBox="0 0 116 36" x="369" y="0" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-pytorch-3">
+        <rect x="0" y="13" width="116" height="4"/>
+        <rect x="0" y="25" width="116" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-pytorch-3">
+        <rect x="0" y="19" width="116" height="5"/>
+        <rect x="0" y="8" width="116" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-pytorch-3">
+        <rect x="0" y="24" width="116" height="2.5"/>
+        <rect x="0" y="31" width="116" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.370s">
+      <g class="module-carrier">
+        <g id="tech-face-pytorch-3">
+          <path d="M8 2H107L114 9V27L107 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M99 34H107L114 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M12.01,0.00L4.95,7.05L4.09,8.03 3.36,9.11 2.79,10.27 2.37,11.49 2.11,12.76 2.03,14.06L2.11,15.37 2.37,16.64 2.79,17.86 3.36,19.02 4.09,20.10 4.95,21.07L5.93,21.94 7.01,22.67 8.16,23.24 9.39,23.66 10.66,23.91 11.96,24.00L13.27,23.91 14.54,23.66 15.76,23.24 16.92,22.67 17.99,21.94 18.97,21.07L19.96,19.96 20.75,18.74 21.35,17.45 21.74,16.10 21.95,14.73 21.95,13.34 21.76,11.97 21.38,10.63 20.80,9.35 20.03,8.15 19.06,7.05L17.32,8.79L18.18,9.83 18.82,10.96 19.25,12.17 19.47,13.43 19.47,14.70 19.25,15.96 18.82,17.17 18.18,18.30 17.32,19.33L16.28,20.19 15.15,20.84 13.94,21.27 12.68,21.48 11.41,21.48 10.15,21.27 8.94,20.84 7.81,20.19 6.78,19.33L5.92,18.30 5.27,17.17 4.84,15.96 4.63,14.70 4.63,13.43 4.84,12.17 5.27,10.96 5.92,9.83 6.78,8.79L11.42,4.15L12.01,3.48L12.01,0.00ZM15.57,3.90L14.63,4.29 14.25,5.23L14.63,6.16 15.57,6.55L16.51,6.16 16.90,5.23L16.51,4.29 15.57,3.90L15.57,3.90Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">PyTorch</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-pytorch-3)">
+          <use href="#tech-face-pytorch-3" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-pytorch-3)">
+          <use href="#tech-face-pytorch-3" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-pytorch-3)">
+          <use href="#tech-face-pytorch-3" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="142" height="36" viewBox="0 0 142 36" x="489" y="0" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-tensorflow-4">
+        <rect x="0" y="13" width="142" height="4"/>
+        <rect x="0" y="25" width="142" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-tensorflow-4">
+        <rect x="0" y="19" width="142" height="5"/>
+        <rect x="0" y="8" width="142" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-tensorflow-4">
+        <rect x="0" y="24" width="142" height="2.5"/>
+        <rect x="0" y="31" width="142" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.414s">
+      <g class="module-carrier">
+        <g id="tech-face-tensorflow-4">
+          <path d="M8 2H133L140 9V27L133 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M125 34H133L140 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M1.29,5.86L11.54,0.00L11.54,24.00L7.44,21.62L7.44,7.60L1.28,11.17L1.29,5.86L1.29,5.86ZM22.72,11.17L22.71,5.86L12.46,0.00L12.46,24.00L16.55,21.62L16.55,14.87L19.65,16.66L19.63,12.04L16.55,10.28L16.55,7.60L22.72,11.17L22.72,11.17Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">TensorFlow</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-tensorflow-4)">
+          <use href="#tech-face-tensorflow-4" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-tensorflow-4)">
+          <use href="#tech-face-tensorflow-4" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-tensorflow-4)">
+          <use href="#tech-face-tensorflow-4" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="158" height="36" viewBox="0 0 158 36" x="0" y="41" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-scikit-learn-5">
+        <rect x="0" y="13" width="158" height="4"/>
+        <rect x="0" y="25" width="158" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-scikit-learn-5">
+        <rect x="0" y="19" width="158" height="5"/>
+        <rect x="0" y="8" width="158" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-scikit-learn-5">
+        <rect x="0" y="24" width="158" height="2.5"/>
+        <rect x="0" y="31" width="158" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.458s">
+      <g class="module-carrier">
+        <g id="tech-face-scikit-learn-5">
+          <path d="M8 2H149L156 9V27L149 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M141 34H149L156 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M15.60,5.53L14.44,5.65 13.27,5.97 12.12,6.49 11.01,7.19 9.97,8.09L9.04,9.30 8.42,10.67 8.08,12.13 7.96,13.58 8.02,14.94 8.22,16.12 8.52,17.04 8.88,17.62L9.51,17.96 10.61,18.26 12.05,18.45 13.68,18.44 15.38,18.17 17.00,17.55 18.41,16.53L18.71,16.21 18.99,15.88L19.15,15.39 19.48,14.78L19.22,14.89 18.95,14.95L18.67,15.37 18.27,15.81L17.81,16.22 17.51,16.46L17.30,16.57 17.07,16.62L16.69,16.39 16.58,15.69L16.26,16.10 15.97,16.39L15.70,16.56 15.39,16.62L15.12,16.55 14.89,16.34L14.76,16.10 14.70,15.84L14.35,16.15 13.97,16.42L13.62,16.57 13.23,16.62L12.83,16.55 12.51,16.33L12.34,16.09 12.25,15.81L12.25,15.81L11.83,16.17 11.46,16.42L11.15,16.56 10.81,16.62L10.49,16.55 10.24,16.34L10.08,16.02 10.02,15.60L10.10,14.84 10.32,13.93L10.66,13.00 11.06,12.14L11.90,11.82L11.93,11.82 11.96,11.81L12.04,11.85 12.12,11.95L12.16,12.12 12.18,12.33L12.10,13.00 11.86,13.64L11.47,14.30 10.89,14.99L10.87,15.28 10.86,15.47L10.89,15.73 10.97,15.93L11.09,16.05 11.25,16.09L11.45,16.06 11.63,15.96L11.88,15.77 12.24,15.44L12.38,14.84 12.72,14.30L13.23,13.87 13.80,13.73L14.07,13.77 14.29,13.89L14.43,14.08 14.48,14.31L14.11,14.93 13.02,15.42L13.26,15.91 13.71,16.07L13.93,16.04 14.13,15.95L14.37,15.77 14.70,15.45L14.79,15.08 14.96,14.72L15.27,14.32 15.66,13.99L16.07,13.79 16.42,13.72L16.77,13.81 17.00,14.10L17.68,13.72L17.86,13.72L17.57,14.69L17.40,15.31 17.34,15.70L17.39,15.91 17.55,15.98L17.68,15.95 17.83,15.85L18.02,15.67 18.27,15.43L18.27,15.43L18.47,15.19 18.66,14.93L18.45,14.78 18.38,14.56L18.42,14.30 18.55,14.01L18.76,13.80 19.03,13.72L19.22,13.79 19.29,13.99L19.25,14.24 19.14,14.58L19.65,14.34 20.10,13.74L20.33,13.73L20.81,12.26 20.97,10.79 20.81,9.38 20.32,8.10 19.50,7.00L18.36,6.16 17.05,5.67 15.60,5.53L15.60,5.53ZM20.33,13.73L19.74,14.86 18.99,15.88L18.98,15.96 18.98,16.03L19.02,16.26 19.12,16.45L19.28,16.58 19.46,16.62L20.00,16.43 20.72,15.84L20.71,15.90 20.71,15.96L20.72,16.23 20.75,16.62L21.48,16.45L21.48,16.18 21.49,15.98L21.52,15.73 21.56,15.46L21.61,15.30 21.71,15.15L21.90,14.93L22.08,14.73 22.27,14.53L22.36,14.46 22.44,14.40L22.49,14.37 22.56,14.36L22.62,14.38 22.64,14.46L22.60,14.64 22.49,14.96L22.27,15.60 22.19,16.04L22.23,16.28 22.33,16.46L22.49,16.58 22.69,16.62L23.29,16.42 24.00,15.81L24.00,15.43L23.53,15.91 23.22,16.07L23.09,16.02 23.05,15.87L23.10,15.63 23.25,15.22L23.46,14.59 23.53,14.17L23.51,14.00 23.42,13.85L23.29,13.76 23.14,13.72L22.87,13.78 22.57,13.96L22.20,14.28 21.71,14.80L21.83,14.33 22.04,13.72L21.24,13.87L21.01,14.40 20.84,14.95L20.78,15.18 20.74,15.43L20.50,15.66 20.25,15.88L20.15,15.94 20.03,15.96L19.93,15.94 19.85,15.88L19.80,15.77 19.79,15.65L19.80,15.49 19.84,15.31L19.93,15.03 20.09,14.58L20.40,13.73L20.33,13.73ZM3.12,10.81L1.88,11.01 0.85,11.66L0.24,12.59 0.00,13.70 0.14,14.90 0.64,16.09 1.49,17.19L2.66,17.96 4.00,18.31 5.31,18.34 6.38,18.14 7.01,17.82L7.29,17.23 7.48,16.16 7.47,14.84 7.15,13.47 6.38,12.29L5.36,11.49 4.24,10.99 3.11,10.81L3.12,10.81ZM15.40,11.16L15.57,11.16L15.57,11.37L15.40,11.37L15.40,11.16ZM15.83,11.16L15.99,11.16L15.99,12.03L16.45,11.57L16.65,11.57L16.29,11.94L16.71,12.62L16.52,12.62L16.16,12.05L15.99,12.21L15.99,12.62L15.83,12.62L15.83,11.16ZM16.84,11.16L17.01,11.16L17.01,11.37L16.84,11.37L16.84,11.16ZM17.33,11.29L17.49,11.29L17.49,11.57L17.66,11.57L17.66,11.71L17.49,11.71L17.49,12.43L17.50,12.47 17.51,12.50L17.54,12.52 17.59,12.52L17.62,12.52 17.66,12.51L17.66,12.65L17.60,12.66 17.53,12.67L17.45,12.66 17.38,12.62L17.34,12.57 17.33,12.50L17.33,11.71L17.18,11.71L17.18,11.57L17.33,11.57L17.33,11.29ZM13.76,11.54L13.88,11.55 13.97,11.58L14.05,11.63 14.10,11.69L14.13,11.77 14.15,11.87L13.97,11.87L13.91,11.74 13.76,11.70L13.68,11.71 13.60,11.74L13.55,11.79 13.54,11.86L13.55,11.90 13.58,11.94L13.64,11.98 13.73,12.00L13.89,12.04L14.01,12.08 14.12,12.15L14.17,12.23 14.19,12.33L14.17,12.43 14.13,12.51L14.07,12.58 13.98,12.63L13.87,12.66 13.76,12.67L13.58,12.64 13.45,12.58L13.37,12.47 13.34,12.31L13.51,12.31L13.52,12.36 13.53,12.39L13.55,12.42 13.57,12.45L13.65,12.50 13.77,12.51L13.86,12.50 13.95,12.47L14.00,12.42 14.01,12.35L14.00,12.30 13.98,12.26L13.92,12.22 13.85,12.20L13.70,12.17L13.61,12.14 13.54,12.12L13.48,12.09 13.44,12.05L13.40,12.02 13.38,11.97L13.37,11.92 13.36,11.86L13.39,11.73 13.47,11.63L13.61,11.56 13.76,11.54L13.76,11.54ZM14.80,11.54L14.90,11.55 15.00,11.59L15.12,11.67 15.19,11.80L15.20,11.86 15.21,11.92L15.04,11.92L15.02,11.83 14.96,11.76L14.88,11.71 14.79,11.70L14.71,11.71 14.64,11.75L14.58,11.81 14.54,11.89L14.51,12.00 14.51,12.11L14.51,12.22 14.54,12.33L14.58,12.40 14.64,12.46L14.72,12.50 14.80,12.51L14.97,12.45 15.05,12.26L15.22,12.26L15.20,12.37 15.16,12.48L15.09,12.56 15.01,12.62L14.90,12.66 14.79,12.67L14.67,12.65 14.55,12.60L14.45,12.52 14.39,12.41L14.34,12.26 14.33,12.12L14.34,11.99 14.36,11.88L14.40,11.79 14.46,11.70L14.52,11.63 14.61,11.58L14.70,11.55 14.80,11.54L14.80,11.54ZM15.40,11.57L15.57,11.57L15.57,12.62L15.40,12.62L15.40,11.57ZM16.84,11.57L17.01,11.57L17.01,12.62L16.84,12.62L16.84,11.57ZM11.79,12.19L11.64,12.34 11.44,12.80L11.21,13.54 10.98,14.51L11.36,14.02 11.66,13.46L11.86,12.92 11.92,12.46L11.92,12.36 11.89,12.27L11.85,12.21 11.80,12.19L11.79,12.19ZM16.46,13.99L16.13,14.13 15.83,14.55L15.61,15.09 15.53,15.59L15.55,15.75 15.62,15.88L15.72,15.96 15.84,15.99L16.16,15.85 16.47,15.43L16.69,14.88 16.76,14.38L16.74,14.23 16.68,14.09L16.58,14.01 16.46,13.99L16.46,13.99ZM13.61,14.00L13.39,14.08 13.19,14.33L13.04,14.71 12.99,15.20L13.63,14.86 13.84,14.31L13.78,14.08 13.61,14.00L13.61,14.00Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">scikit-learn</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-scikit-learn-5)">
+          <use href="#tech-face-scikit-learn-5" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-scikit-learn-5)">
+          <use href="#tech-face-scikit-learn-5" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-scikit-learn-5)">
+          <use href="#tech-face-scikit-learn-5" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" x="162" y="41" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-numpy-6">
+        <rect x="0" y="13" width="101" height="4"/>
+        <rect x="0" y="25" width="101" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-numpy-6">
+        <rect x="0" y="19" width="101" height="5"/>
+        <rect x="0" y="8" width="101" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-numpy-6">
+        <rect x="0" y="24" width="101" height="2.5"/>
+        <rect x="0" y="31" width="101" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.502s">
+      <g class="module-carrier">
+        <g id="tech-face-numpy-6">
+          <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M10.31,4.88L6.30,2.85L1.90,5.05L6.02,7.12L10.31,4.88ZM12.15,5.80L16.36,7.93L12.00,10.12L7.87,8.04L12.15,5.80ZM17.77,2.88L22.09,5.05L18.22,6.99L14.01,4.86L17.77,2.88ZM15.91,1.95L12.02,0.00L8.17,1.92L12.18,3.94L15.91,1.95ZM12.87,18.69L12.87,24.00L17.58,21.65L17.57,16.34L12.87,18.69ZM17.57,14.49L17.57,9.24L12.87,11.57L12.87,16.83L17.57,14.49ZM23.23,13.50L23.23,18.83L19.21,20.84L19.21,15.53L23.23,13.50ZM23.23,11.64L23.23,6.42L19.20,8.42L19.21,13.69L23.23,11.64ZM11.21,11.57L8.03,9.98L8.03,16.87L7.82,16.41 7.26,15.22 6.48,13.56 5.61,11.73 4.79,9.98 4.14,8.60 3.79,7.87L3.65,7.73 3.51,7.65L1.88,6.81 0.77,6.25L0.77,18.43L3.59,19.94L3.59,13.57L3.88,14.12 4.59,15.49 5.52,17.27 6.45,19.06 7.17,20.45 7.47,21.03L7.75,21.52 8.31,22.16L9.30,22.78 10.58,23.56 11.21,23.94L11.21,11.57Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">NumPy</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-numpy-6)">
+          <use href="#tech-face-numpy-6" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-numpy-6)">
+          <use href="#tech-face-numpy-6" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-numpy-6)">
+          <use href="#tech-face-numpy-6" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="108" height="36" viewBox="0 0 108 36" x="267" y="41" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-pandas-7">
+        <rect x="0" y="13" width="108" height="4"/>
+        <rect x="0" y="25" width="108" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-pandas-7">
+        <rect x="0" y="19" width="108" height="5"/>
+        <rect x="0" y="8" width="108" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-pandas-7">
+        <rect x="0" y="24" width="108" height="2.5"/>
+        <rect x="0" y="31" width="108" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.546s">
+      <g class="module-carrier">
+        <g id="tech-face-pandas-7">
+          <path d="M8 2H99L106 9V27L99 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M91 34H99L106 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M16.92,0.00L19.55,0.00L19.55,18.10L16.92,18.10L16.92,0.00ZM12.80,12.94L15.42,12.94L15.42,15.51L12.80,15.51L12.80,12.94ZM12.80,5.90L15.42,5.90L15.42,11.35L12.80,11.35L12.80,5.90ZM12.80,17.10L15.42,17.10L15.42,22.55L12.80,22.55L12.80,17.10ZM4.46,5.90L7.08,5.90L7.08,24.00L4.46,24.00L4.46,5.90ZM8.67,8.46L11.29,8.46L11.29,11.03L8.67,11.03L8.67,8.46ZM8.67,12.61L11.29,12.61L11.29,18.05L8.67,18.05L8.67,12.61ZM8.67,1.42L11.29,1.42L11.29,6.87L8.67,6.87L8.67,1.42Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">pandas</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-pandas-7)">
+          <use href="#tech-face-pandas-7" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-pandas-7)">
+          <use href="#tech-face-pandas-7" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-pandas-7)">
+          <use href="#tech-face-pandas-7" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" x="379" y="41" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-jax-8">
+        <rect x="0" y="13" width="101" height="4"/>
+        <rect x="0" y="25" width="101" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-jax-8">
+        <rect x="0" y="19" width="101" height="5"/>
+        <rect x="0" y="8" width="101" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-jax-8">
+        <rect x="0" y="24" width="101" height="2.5"/>
+        <rect x="0" y="31" width="101" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.590s">
+      <g class="module-carrier">
+        <g id="tech-face-jax-8">
+          <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 451 260.81" x="2" y="2" width="32" height="32" fill="#fff">
+              <defs>
+                <style>.cls-1{fill:#fff;}.cls-1,.cls-2,.cls-3,.cls-4,.cls-5,.cls-6,.cls-7,.cls-8,.cls-9{stroke:#111;stroke-width:4.5;stroke-linejoin:bevel;}.cls-2{fill:#fff;}.cls-3{fill:#fff;}.cls-4{fill:#fff;}.cls-5{fill:#fff;}.cls-6{fill:#fff;}.cls-7{fill:#fff;}.cls-8{fill:#fff;}.cls-9{fill:#fff;}</style>
+              </defs>
+              <g id="m8-Layer_2" data-name="Layer 2">
+                <g id="m8-Layer_1-2" data-name="Layer 1">
+                  <polygon class="cls-1" points="50.5 130.4 25.5 173.71 75.5 173.71 100.5 130.4 50.5 130.4"/>
+                  <polygon class="cls-1" points="0.5 217.01 25.5 173.71 75.5 173.71 50.5 217.01 0.5 217.01"/>
+                  <polygon class="cls-1" points="125.5 173.71 75.5 173.71 50.5 217.01 100.5 217.01 125.5 173.71"/>
+                  <polygon class="cls-1" points="175.5 173.71 125.5 173.71 100.5 217.01 150.5 217.01 175.5 173.71"/>
+                  <polygon class="cls-1" points="150.5 130.4 125.5 173.71 175.5 173.71 200.5 130.4 150.5 130.4"/>
+                  <polygon class="cls-1" points="175.5 87.1 150.5 130.4 200.5 130.4 225.5 87.1 175.5 87.1"/>
+                  <polygon class="cls-1" points="200.5 43.8 175.5 87.1 225.5 87.1 250.5 43.8 200.5 43.8"/>
+                  <polygon class="cls-1" points="225.5 0.5 200.5 43.8 250.5 43.8 275.5 0.5 225.5 0.5"/>
+                  <polygon class="cls-2" points="0.5 217.01 25.5 260.31 75.5 260.31 50.5 217.01 0.5 217.01"/>
+                  <polygon class="cls-2" points="125.5 260.31 75.5 260.31 50.5 217.01 100.5 217.01 125.5 260.31"/>
+                  <polygon class="cls-2" points="175.5 260.31 125.5 260.31 100.5 217.01 150.5 217.01 175.5 260.31"/>
+                  <polygon class="cls-3" points="200.5 217.01 175.5 173.71 150.5 217.01 175.5 260.31 200.5 217.01"/>
+                  <polygon class="cls-3" points="250.5 130.4 225.5 87.1 200.5 130.4 250.5 130.4"/>
+                  <polygon class="cls-3" points="250.5 43.8 225.5 87.1 250.5 130.4 275.5 87.1 250.5 43.8"/>
+                  <polygon class="cls-4" points="125.5 173.71 100.5 130.4 75.5 173.71 125.5 173.71"/>
+                  <polygon class="cls-5" points="250.5 130.4 200.5 130.4 175.5 173.71 225.5 173.71 250.5 130.4"/>
+                  <polygon class="cls-5" points="300.5 130.4 250.5 130.4 225.5 173.71 275.5 173.71 300.5 130.4"/>
+                  <polygon class="cls-6" points="350.5 43.8 325.5 0.5 300.5 43.8 325.5 87.1 350.5 43.8"/>
+                  <polygon class="cls-6" points="375.5 87.1 350.5 43.8 325.5 87.1 350.5 130.4 375.5 87.1"/>
+                  <polygon class="cls-6" points="400.5 130.4 375.5 87.1 350.5 130.4 375.5 173.71 400.5 130.4"/>
+                  <polygon class="cls-6" points="425.5 173.71 400.5 130.4 375.5 173.71 400.5 217.01 425.5 173.71"/>
+                  <polygon class="cls-6" points="450.5 217.01 425.5 173.71 400.5 217.01 425.5 260.31 450.5 217.01"/>
+                  <polygon class="cls-6" points="425.5 0.5 400.5 43.8 425.5 87.1 450.5 43.8 425.5 0.5"/>
+                  <polygon class="cls-6" points="375.5 87.1 400.5 43.8 425.5 87.1 400.5 130.4 375.5 87.1"/>
+                  <polygon class="cls-6" points="350.5 130.4 325.5 173.71 350.5 217.01 375.5 173.71 350.5 130.4"/>
+                  <polygon class="cls-6" points="325.5 260.31 300.5 217.01 325.5 173.71 350.5 217.01 325.5 260.31"/>
+                  <polygon class="cls-7" points="275.5 260.31 250.5 217.01 300.5 217.01 325.5 260.31 275.5 260.31"/>
+                  <polygon class="cls-8" points="225.5 173.71 175.5 173.71 200.5 217.01 250.5 217.01 225.5 173.71"/>
+                  <polygon class="cls-8" points="275.5 173.71 225.5 173.71 250.5 217.01 275.5 173.71"/>
+                  <polygon class="cls-8" points="275.5 87.1 300.5 130.4 350.5 130.4 325.5 87.1 275.5 87.1"/>
+                  <polygon class="cls-8" points="300.5 43.8 250.5 43.8 275.5 87.1 325.5 87.1 300.5 43.8"/>
+                  <polygon class="cls-8" points="425.5 260.31 400.5 217.01 350.5 217.01 375.5 260.31 425.5 260.31"/>
+                  <polygon class="cls-8" points="375.5 173.71 350.5 217.01 400.5 217.01 375.5 173.71"/>
+                  <polygon class="cls-9" points="325.5 0.5 275.5 0.5 250.5 43.8 300.5 43.8 325.5 0.5"/>
+                  <polygon class="cls-9" points="325.5 173.71 275.5 173.71 250.5 217.01 300.5 217.01 325.5 173.71"/>
+                  <polygon class="cls-9" points="350.5 130.4 300.5 130.4 275.5 173.71 325.5 173.71 350.5 130.4"/>
+                  <polygon class="cls-9" points="425.5 0.5 375.5 0.5 350.5 43.8 400.5 43.8 425.5 0.5"/>
+                  <polygon class="cls-9" points="375.5 87.1 350.5 43.8 400.5 43.8 375.5 87.1"/>
+                </g>
+              </g>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">JAX</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-jax-8)">
+          <use href="#tech-face-jax-8" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-jax-8)">
+          <use href="#tech-face-jax-8" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-jax-8)">
+          <use href="#tech-face-jax-8" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" x="484" y="41" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-onnx-9">
+        <rect x="0" y="13" width="101" height="4"/>
+        <rect x="0" y="25" width="101" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-onnx-9">
+        <rect x="0" y="19" width="101" height="5"/>
+        <rect x="0" y="8" width="101" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-onnx-9">
+        <rect x="0" y="24" width="101" height="2.5"/>
+        <rect x="0" y="31" width="101" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.634s">
+      <g class="module-carrier">
+        <g id="tech-face-onnx-9">
+          <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M23.03,11.30L22.96,11.30 22.88,11.31L18.86,3.87L18.95,3.65 18.97,3.42L18.69,2.73 18.01,2.45L17.62,2.53 17.30,2.75L9.29,1.16L8.97,0.55 8.32,0.30L7.64,0.59 7.35,1.27L7.38,1.50 7.46,1.72L1.22,10.68L1.10,10.65 0.97,10.64L0.28,10.93 0.00,11.61L0.29,12.30 0.97,12.58L1.01,12.58L4.37,20.91L4.31,21.11 4.28,21.31L4.57,22.00 5.25,22.28L5.64,22.20 5.96,21.98L16.07,22.97L16.41,23.49 17.01,23.70L17.70,23.41 17.98,22.73L17.92,22.39 17.76,22.10L22.87,13.23L22.95,13.24 23.03,13.24L23.72,12.96 24.00,12.28L23.72,11.58 23.03,11.30L23.03,11.30ZM17.23,4.02L17.43,4.22 17.68,4.35L16.15,15.92L16.00,15.96 15.87,16.02L7.45,8.71L7.48,8.59 7.49,8.46L7.48,8.36 7.48,8.27L17.23,4.02ZM22.10,12.53L16.93,16.08L16.86,16.04 16.80,16.01L18.35,4.33L18.36,4.33L22.30,11.62L22.13,11.92 22.06,12.26L22.07,12.41 22.10,12.53L22.10,12.53ZM6.38,7.50L5.79,7.83 5.55,8.46L5.55,8.52L2.10,10.57L7.48,2.86L6.38,7.50ZM6.74,9.41L6.92,9.35 7.09,9.25L15.44,16.51L15.40,16.68 15.38,16.86L15.38,16.91L6.07,20.76L5.81,20.50 5.47,20.36L6.74,9.41ZM15.63,17.53L15.85,17.71 16.13,17.82L16.60,21.86L16.34,22.06 16.15,22.32L6.33,21.36L15.63,17.53ZM16.77,17.74L17.17,17.39 17.32,16.88L17.31,16.75 17.28,16.62L22.01,13.37L17.21,21.70L16.77,17.74ZM17.03,3.39L7.14,7.70L7.02,7.63L8.28,2.24L8.32,2.24L8.79,2.12 9.14,1.80L17.03,3.37L17.03,3.39ZM1.94,11.61L1.93,11.52 1.92,11.42L5.83,9.12L5.95,9.23 6.09,9.32L4.83,20.24L1.62,12.34L1.85,12.02 1.94,11.61L1.94,11.61Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">ONNX</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-onnx-9)">
+          <use href="#tech-face-onnx-9" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-onnx-9)">
+          <use href="#tech-face-onnx-9" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-onnx-9)">
+          <use href="#tech-face-onnx-9" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="158" height="36" viewBox="0 0 158 36" x="589" y="41" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-onnx-runtime-10">
+        <rect x="0" y="13" width="158" height="4"/>
+        <rect x="0" y="25" width="158" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-onnx-runtime-10">
+        <rect x="0" y="19" width="158" height="5"/>
+        <rect x="0" y="8" width="158" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-onnx-runtime-10">
+        <rect x="0" y="24" width="158" height="2.5"/>
+        <rect x="0" y="31" width="158" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.678s">
+      <g class="module-carrier">
+        <g id="tech-face-onnx-runtime-10">
+          <path d="M8 2H149L156 9V27L149 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M141 34H149L156 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M23.03,11.30L22.96,11.30 22.88,11.31L18.86,3.87L18.95,3.65 18.97,3.42L18.69,2.73 18.01,2.45L17.62,2.53 17.30,2.75L9.29,1.16L8.97,0.55 8.32,0.30L7.64,0.59 7.35,1.27L7.38,1.50 7.46,1.72L1.22,10.68L1.10,10.65 0.97,10.64L0.28,10.93 0.00,11.61L0.29,12.30 0.97,12.58L1.01,12.58L4.37,20.91L4.31,21.11 4.28,21.31L4.57,22.00 5.25,22.28L5.64,22.20 5.96,21.98L16.07,22.97L16.41,23.49 17.01,23.70L17.70,23.41 17.98,22.73L17.92,22.39 17.76,22.10L22.87,13.23L22.95,13.24 23.03,13.24L23.72,12.96 24.00,12.28L23.72,11.58 23.03,11.30L23.03,11.30ZM17.23,4.02L17.43,4.22 17.68,4.35L16.15,15.92L16.00,15.96 15.87,16.02L7.45,8.71L7.48,8.59 7.49,8.46L7.48,8.36 7.48,8.27L17.23,4.02ZM22.10,12.53L16.93,16.08L16.86,16.04 16.80,16.01L18.35,4.33L18.36,4.33L22.30,11.62L22.13,11.92 22.06,12.26L22.07,12.41 22.10,12.53L22.10,12.53ZM6.38,7.50L5.79,7.83 5.55,8.46L5.55,8.52L2.10,10.57L7.48,2.86L6.38,7.50ZM6.74,9.41L6.92,9.35 7.09,9.25L15.44,16.51L15.40,16.68 15.38,16.86L15.38,16.91L6.07,20.76L5.81,20.50 5.47,20.36L6.74,9.41ZM15.63,17.53L15.85,17.71 16.13,17.82L16.60,21.86L16.34,22.06 16.15,22.32L6.33,21.36L15.63,17.53ZM16.77,17.74L17.17,17.39 17.32,16.88L17.31,16.75 17.28,16.62L22.01,13.37L17.21,21.70L16.77,17.74ZM17.03,3.39L7.14,7.70L7.02,7.63L8.28,2.24L8.32,2.24L8.79,2.12 9.14,1.80L17.03,3.37L17.03,3.39ZM1.94,11.61L1.93,11.52 1.92,11.42L5.83,9.12L5.95,9.23 6.09,9.32L4.83,20.24L1.62,12.34L1.85,12.02 1.94,11.61L1.94,11.61Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">ONNX Runtime</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-onnx-runtime-10)">
+          <use href="#tech-face-onnx-runtime-10" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-onnx-runtime-10)">
+          <use href="#tech-face-onnx-runtime-10" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-onnx-runtime-10)">
+          <use href="#tech-face-onnx-runtime-10" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="125" height="36" viewBox="0 0 125 36" x="0" y="82" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-openvino-11">
+        <rect x="0" y="13" width="125" height="4"/>
+        <rect x="0" y="25" width="125" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-openvino-11">
+        <rect x="0" y="19" width="125" height="5"/>
+        <rect x="0" y="8" width="125" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-openvino-11">
+        <rect x="0" y="24" width="125" height="2.5"/>
+        <rect x="0" y="31" width="125" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.722s">
+      <g class="module-carrier">
+        <g id="tech-face-openvino-11">
+          <path d="M8 2H116L123 9V27L116 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M108 34H116L123 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <text x="18" y="24" text-anchor="middle" font-family="monospace" font-size="19" font-weight="bold" fill="#fff" stroke="#111" stroke-width="1.4" paint-order="stroke" stroke-linejoin="bevel">OV</text>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">OpenVINO</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-openvino-11)">
+          <use href="#tech-face-openvino-11" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-openvino-11)">
+          <use href="#tech-face-openvino-11" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-openvino-11)">
+          <use href="#tech-face-openvino-11" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="183" height="36" viewBox="0 0 183 36" x="129" y="82" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-nvidia-tensorrt-12">
+        <rect x="0" y="13" width="183" height="4"/>
+        <rect x="0" y="25" width="183" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-nvidia-tensorrt-12">
+        <rect x="0" y="19" width="183" height="5"/>
+        <rect x="0" y="8" width="183" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-nvidia-tensorrt-12">
+        <rect x="0" y="24" width="183" height="2.5"/>
+        <rect x="0" y="31" width="183" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.766s">
+      <g class="module-carrier">
+        <g id="tech-face-nvidia-tensorrt-12">
+          <path d="M8 2H174L181 9V27L174 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M166 34H174L181 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M8.95,8.80L8.95,7.37L9.16,7.36 9.37,7.35L11.21,7.56 12.80,8.17 14.09,8.99 15.05,9.82 15.66,10.47 15.87,10.72L15.55,11.12 14.70,12.08 13.42,13.22 11.86,14.17 10.12,14.57L9.53,14.53 8.96,14.39L8.96,10.04L10.15,10.40 10.93,11.17 11.70,12.43L13.74,10.71L13.47,10.41 12.68,9.74 11.43,9.07 9.74,8.76L9.35,8.77 8.95,8.80M8.95,4.06L8.95,6.20L9.37,6.17L11.32,6.31 13.08,6.79 14.62,7.51 15.92,8.34 16.97,9.18 17.74,9.92 18.22,10.44 18.38,10.64L18.14,10.92 17.47,11.63 16.44,12.60 15.11,13.65 13.56,14.62 11.85,15.33 10.05,15.61L9.50,15.58 8.96,15.51L8.96,16.84L9.41,16.88 9.87,16.90L11.50,16.78 13.01,16.44 14.43,15.91 15.77,15.23 17.04,14.41 18.26,13.49 19.46,12.49L20.29,13.00 21.41,13.62 22.19,14.14L21.19,14.86 19.98,15.54 18.62,16.16 17.14,16.71 15.61,17.19 14.08,17.58 12.58,17.88 11.19,18.06 9.94,18.13L9.45,18.11 8.97,18.07L8.97,19.94L24.00,19.94L24.00,4.06L8.95,4.06ZM8.95,14.39L8.95,15.52L7.06,14.81 5.72,13.67 4.87,12.44 4.41,11.46 4.28,11.06L4.60,10.75 5.52,10.05 6.99,9.29 8.95,8.80L8.95,10.03L8.94,10.03L7.55,10.28 6.58,10.92 6.21,11.28L6.46,11.93 7.32,13.27 8.95,14.39M2.46,10.90L2.64,10.66 3.18,10.06 4.08,9.26 5.34,8.43 6.97,7.75 8.96,7.37L8.96,6.20L6.95,6.57 5.08,7.25 3.41,8.12 2.01,9.02 0.94,9.84 0.24,10.43 0.00,10.65L0.09,10.89 0.37,11.52 0.85,12.44 1.56,13.54 2.50,14.72 3.70,15.87 5.16,16.89 6.90,17.66 8.95,18.07L8.95,16.84L7.06,16.32 5.54,15.40 4.36,14.25 3.49,13.05 2.90,11.97 2.56,11.20 2.46,10.90L2.46,10.90Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">NVIDIA TensorRT</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-nvidia-tensorrt-12)">
+          <use href="#tech-face-nvidia-tensorrt-12" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-nvidia-tensorrt-12)">
+          <use href="#tech-face-nvidia-tensorrt-12" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-nvidia-tensorrt-12)">
+          <use href="#tech-face-nvidia-tensorrt-12" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" x="316" y="82" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-rwkv-13">
+        <rect x="0" y="13" width="101" height="4"/>
+        <rect x="0" y="25" width="101" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-rwkv-13">
+        <rect x="0" y="19" width="101" height="5"/>
+        <rect x="0" y="8" width="101" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-rwkv-13">
+        <rect x="0" y="24" width="101" height="2.5"/>
+        <rect x="0" y="31" width="101" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.810s">
+      <g class="module-carrier">
+        <g id="tech-face-rwkv-13">
+          <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <text x="18" y="24" text-anchor="middle" font-family="monospace" font-size="19" font-weight="bold" fill="#fff" stroke="#111" stroke-width="1.4" paint-order="stroke" stroke-linejoin="bevel">RW</text>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">RWKV</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-rwkv-13)">
+          <use href="#tech-face-rwkv-13" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-rwkv-13)">
+          <use href="#tech-face-rwkv-13" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-rwkv-13)">
+          <use href="#tech-face-rwkv-13" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" x="421" y="82" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-spacy-14">
+        <rect x="0" y="13" width="101" height="4"/>
+        <rect x="0" y="25" width="101" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-spacy-14">
+        <rect x="0" y="19" width="101" height="5"/>
+        <rect x="0" y="8" width="101" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-spacy-14">
+        <rect x="0" y="24" width="101" height="2.5"/>
+        <rect x="0" y="31" width="101" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.854s">
+      <g class="module-carrier">
+        <g id="tech-face-spacy-14">
+          <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M3.00,11.21L2.41,10.80 1.70,10.47L1.25,10.59 1.04,10.93L1.46,11.38 2.21,11.57L3.23,11.95 3.69,12.77L3.15,13.85 1.81,14.16L0.57,13.90 0.00,13.02L0.14,12.73 0.43,12.61L0.73,12.69 0.89,12.91L1.26,13.33 1.91,13.48L2.42,13.37 2.65,13.02L2.36,12.56 1.71,12.36L0.60,11.97 0.06,11.06L0.53,10.15 1.67,9.81 2.86,10.03 3.49,10.80L3.34,11.10 3.00,11.21ZM6.96,9.81L7.96,10.11 8.58,10.89 8.80,12.00L8.59,13.10 7.97,13.88 6.96,14.18L6.14,13.99 5.59,13.47L5.59,15.07L5.47,15.60 5.09,15.78L4.68,15.59 4.58,15.07L4.58,10.42L4.71,9.97 5.09,9.81L5.46,9.98 5.59,10.42L5.59,10.55L6.16,10.02 6.96,9.81L6.96,9.81ZM6.69,13.35L7.44,12.94 7.68,11.98L7.44,11.02 6.69,10.61L5.90,11.00 5.64,11.98L5.90,12.95 6.69,13.35L6.69,13.35ZM9.59,10.95L10.19,10.07 11.50,9.81L12.57,9.96 13.17,10.47 13.36,11.47L13.36,12.69L13.45,13.25 13.54,13.73L13.38,14.05 13.03,14.17L12.65,13.96 12.37,13.58L11.68,14.00 10.80,14.17L9.82,13.85 9.43,12.97L9.73,12.18 10.47,11.80L11.39,11.58 12.31,11.36L12.13,10.74 11.52,10.55L10.90,10.66 10.52,11.01L10.35,11.28 10.07,11.38L9.74,11.26 9.59,10.95L9.59,10.95ZM11.16,13.48L12.03,13.16 12.30,12.21L12.30,12.03L11.65,12.21 10.98,12.36L10.63,12.53 10.47,12.89L10.69,13.30 11.16,13.48ZM17.06,8.22L18.18,8.43 19.06,9.04 19.42,9.97L19.39,10.16 19.29,10.32L19.13,10.43 18.94,10.48L18.57,10.34 18.35,9.99L17.87,9.39 17.06,9.16L16.17,9.44 15.65,10.18 15.49,11.24L15.63,12.28 16.12,12.98 17.01,13.24L17.90,12.96 18.38,12.25L18.57,11.90 18.94,11.75L19.29,11.91 19.45,12.28L19.10,13.29 18.23,13.97 17.09,14.21L15.95,14.04 15.15,13.53 14.62,12.74L14.37,11.99 14.30,11.21L14.48,10.00 15.02,9.05 15.89,8.44 17.06,8.22L17.06,8.22ZM23.54,9.81L23.88,9.94 24.00,10.29L23.95,10.53 23.87,10.77L22.48,14.44L21.96,15.41 20.88,15.78L20.22,15.71 19.94,15.30L20.07,15.02 20.40,14.92L20.49,14.94 20.58,14.95L20.68,14.96 20.75,14.97L21.28,14.65 21.55,14.06L20.20,10.72L20.11,10.49 20.07,10.32L20.22,9.95 20.60,9.81L20.98,9.98 21.17,10.37L22.05,13.02L22.94,10.57L23.12,10.05 23.54,9.81L23.54,9.81Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">spaCy</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-spacy-14)">
+          <use href="#tech-face-spacy-14" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-spacy-14)">
+          <use href="#tech-face-spacy-14" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-spacy-14)">
+          <use href="#tech-face-spacy-14" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" x="526" y="82" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-nltk-15">
+        <rect x="0" y="13" width="101" height="4"/>
+        <rect x="0" y="25" width="101" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-nltk-15">
+        <rect x="0" y="19" width="101" height="5"/>
+        <rect x="0" y="8" width="101" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-nltk-15">
+        <rect x="0" y="24" width="101" height="2.5"/>
+        <rect x="0" y="31" width="101" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.898s">
+      <g class="module-carrier">
+        <g id="tech-face-nltk-15">
+          <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <text x="18" y="24" text-anchor="middle" font-family="monospace" font-size="19" font-weight="bold" fill="#fff" stroke="#111" stroke-width="1.4" paint-order="stroke" stroke-linejoin="bevel">NL</text>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">NLTK</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-nltk-15)">
+          <use href="#tech-face-nltk-15" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-nltk-15)">
+          <use href="#tech-face-nltk-15" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-nltk-15)">
+          <use href="#tech-face-nltk-15" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" x="631" y="82" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-rasa-16">
+        <rect x="0" y="13" width="101" height="4"/>
+        <rect x="0" y="25" width="101" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-rasa-16">
+        <rect x="0" y="19" width="101" height="5"/>
+        <rect x="0" y="8" width="101" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-rasa-16">
+        <rect x="0" y="24" width="101" height="2.5"/>
+        <rect x="0" y="31" width="101" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.942s">
+      <g class="module-carrier">
+        <g id="tech-face-rasa-16">
+          <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M20.85,15.85L16.97,13.82L0.97,13.82L0.97,7.51L23.03,7.51L23.03,13.82L20.85,13.82L20.85,15.85ZM0.00,6.54L0.00,14.79L16.73,14.79L21.82,17.45L21.82,14.79L24.00,14.79L24.00,6.54L0.00,6.54ZM1.94,8.48L6.06,8.48L6.06,10.66L4.73,11.18L6.09,12.85L4.84,12.85L3.78,11.55L2.91,11.89L2.91,12.85L1.94,12.85L1.94,8.48L1.94,8.48ZM8.00,12.85L7.03,12.85L7.03,8.48L11.39,8.48L11.39,12.85L10.42,12.85L10.42,11.39L8.00,11.39L8.00,12.85L8.00,12.85ZM12.36,11.15L12.36,8.48L16.73,8.48L16.73,9.46L13.33,9.46L13.33,10.18L16.73,10.18L16.73,12.85L12.36,12.85L12.36,11.88L15.76,11.88L15.76,11.15L12.36,11.15ZM17.70,10.91L17.70,8.48L22.06,8.48L22.06,12.85L21.09,12.85L21.09,11.39L18.67,11.39L18.67,12.85L17.70,12.85L17.70,10.91L17.70,10.91ZM2.91,10.85L5.09,10.00L5.09,9.46L2.91,9.46L2.91,10.85L2.91,10.85ZM8.00,9.46L8.00,10.43L10.42,10.43L10.42,9.46L8.00,9.46ZM21.09,10.43L21.09,9.46L18.67,9.46L18.67,10.43L21.09,10.43L21.09,10.43Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">Rasa</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-rasa-16)">
+          <use href="#tech-face-rasa-16" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-rasa-16)">
+          <use href="#tech-face-rasa-16" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-rasa-16)">
+          <use href="#tech-face-rasa-16" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="142" height="36" viewBox="0 0 142 36" x="0" y="123" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-deepspeech-17">
+        <rect x="0" y="13" width="142" height="4"/>
+        <rect x="0" y="25" width="142" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-deepspeech-17">
+        <rect x="0" y="19" width="142" height="5"/>
+        <rect x="0" y="8" width="142" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-deepspeech-17">
+        <rect x="0" y="24" width="142" height="2.5"/>
+        <rect x="0" y="31" width="142" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 3.986s">
+      <g class="module-carrier">
+        <g id="tech-face-deepspeech-17">
+          <path d="M8 2H133L140 9V27L133 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M125 34H133L140 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <text x="18" y="24" text-anchor="middle" font-family="monospace" font-size="19" font-weight="bold" fill="#fff" stroke="#111" stroke-width="1.4" paint-order="stroke" stroke-linejoin="bevel">DS</text>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">DeepSpeech</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-deepspeech-17)">
+          <use href="#tech-face-deepspeech-17" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-deepspeech-17)">
+          <use href="#tech-face-deepspeech-17" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-deepspeech-17)">
+          <use href="#tech-face-deepspeech-17" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="233" height="36" viewBox="0 0 233 36" x="146" y="123" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-hugging-face-datasets-18">
+        <rect x="0" y="13" width="233" height="4"/>
+        <rect x="0" y="25" width="233" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-hugging-face-datasets-18">
+        <rect x="0" y="19" width="233" height="5"/>
+        <rect x="0" y="8" width="233" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-hugging-face-datasets-18">
+        <rect x="0" y="24" width="233" height="2.5"/>
+        <rect x="0" y="31" width="233" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 4.030s">
+      <g class="module-carrier">
+        <g id="tech-face-hugging-face-datasets-18">
+          <path d="M8 2H224L231 9V27L224 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M216 34H224L231 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M12.03,1.13L10.61,1.22 9.25,1.50 7.96,1.95 6.75,2.55 5.64,3.29 4.64,4.17 3.75,5.17 3.00,6.27 2.40,7.47 1.95,8.75 1.67,10.10 1.58,11.51L1.63,12.60 1.80,13.67 2.08,14.69L2.23,14.37 2.50,14.12L2.75,14.00 3.02,13.97L3.45,14.05 3.86,14.25L4.23,14.55 4.57,14.94L4.91,15.40 5.25,15.89L5.25,15.88L5.33,15.42 5.52,15.01L5.82,14.66 6.28,14.46L6.71,14.49 7.07,14.67L7.30,14.90 7.47,15.13L7.63,15.47 7.70,15.68L8.15,16.59 9.36,18.22L10.10,19.14 10.44,20.13L10.38,20.92 10.06,21.70L11.03,21.84 12.03,21.89L13.00,21.84 13.95,21.71L13.63,20.93 13.56,20.13L13.90,19.14 14.64,18.21L15.84,16.59 16.30,15.68L16.37,15.47 16.53,15.13L16.69,14.90 16.93,14.67L17.31,14.49 17.72,14.46L18.18,14.66 18.48,15.01L18.67,15.42 18.75,15.88L18.75,15.90L19.09,15.40 19.43,14.94L19.77,14.55 20.14,14.25L20.55,14.05 20.98,13.96L21.25,14.00 21.50,14.12L21.78,14.39 21.93,14.74L21.94,14.78L22.24,13.71 22.41,12.62 22.47,11.51L22.38,10.10 22.10,8.75 21.65,7.47 21.05,6.27 20.30,5.17 19.41,4.17 18.41,3.29 17.30,2.55 16.09,1.95 14.80,1.50 13.44,1.22 12.03,1.13M8.33,6.58L8.69,6.63 9.04,6.76L9.49,7.12 9.77,7.64L9.82,8.21 9.66,8.77L9.16,8.81 8.55,8.68L8.10,9.16 7.64,9.39L6.97,8.68 6.89,7.71L7.41,6.90 8.33,6.58M15.81,6.58L16.73,6.90 17.25,7.72L17.17,8.68 16.50,9.39L16.04,9.16 15.59,8.68L14.98,8.81 14.48,8.77L14.32,8.21 14.37,7.64L14.65,7.12 15.10,6.76L15.45,6.63 15.81,6.58M5.13,8.13L5.81,8.41 6.09,9.09L5.81,9.77 5.13,10.05L4.46,9.77 4.17,9.09L4.46,8.42 5.13,8.13M18.97,8.13L19.65,8.42 19.93,9.09L19.65,9.77 18.97,10.05L18.29,9.77 18.01,9.09L18.29,8.42 18.97,8.13M8.49,11.46L9.32,11.76 10.55,12.32 12.06,12.62L13.57,12.32 14.80,11.76 15.63,11.46L15.86,11.56 15.94,11.91L15.79,12.94 15.29,14.09 14.37,15.11L13.57,14.15 12.74,13.79L12.73,13.80 12.72,13.80L12.68,13.83L12.67,13.83L12.64,13.86L12.62,13.88 12.61,13.89L12.57,13.93L12.54,13.98 12.52,14.02L12.50,14.05L12.45,14.14 12.39,14.24L12.35,14.30 12.31,14.35L12.23,14.45 12.14,14.53L12.10,14.56 12.06,14.59L11.93,14.48 11.81,14.35L11.77,14.30 11.73,14.24L11.58,13.98 11.40,13.80L11.32,13.79 11.20,13.82L11.10,13.86 10.98,13.91L10.92,13.94 10.86,13.97L10.73,14.04L10.66,14.09 10.59,14.13L10.52,14.18 10.46,14.23L10.32,14.33 10.20,14.45L10.13,14.51 10.08,14.57L10.02,14.63 9.97,14.69L9.97,14.70L9.92,14.76 9.88,14.83L9.88,14.83L9.82,14.93 9.77,15.04L9.76,15.08 9.75,15.11L8.84,14.09 8.34,12.94 8.18,11.91L8.26,11.56 8.49,11.46M9.33,21.81L9.85,20.70 9.74,19.68 8.96,18.62L7.99,17.41 7.38,16.34 7.17,15.88L6.98,15.42 6.37,15.02L5.91,15.48 5.87,16.41 6.57,17.38L7.01,18.11 6.52,18.41 5.88,18.02L5.22,16.90 4.35,15.58 3.56,14.73L2.79,14.59 2.62,15.38L3.41,16.49 4.67,17.77 5.18,18.62L4.50,18.53 4.01,18.11L3.24,17.47 1.70,16.41 0.52,16.22L0.42,16.87 1.19,17.55 2.56,18.38L3.96,19.36 4.02,19.91L3.35,19.68 2.06,18.93 0.75,18.35 0.02,18.61L0.43,19.38 1.63,19.95 2.85,20.46 3.31,21.01L2.77,21.13 1.80,20.65 0.77,20.19 0.09,20.37L0.42,21.09 1.65,21.76 2.98,22.24 3.61,22.44L4.59,22.66 5.85,22.83 7.19,22.84 8.42,22.54 9.33,21.81M14.67,21.81L14.15,20.70 14.26,19.68 15.04,18.62L16.01,17.41 16.62,16.34 16.83,15.88L17.02,15.42 17.63,15.02L18.09,15.48 18.13,16.41 17.43,17.38L16.99,18.11 17.48,18.41 18.12,18.02L18.78,16.90 19.65,15.58 20.44,14.73L21.20,14.59 21.38,15.38L20.59,16.49 19.33,17.77 18.81,18.62L19.50,18.53 19.99,18.11L20.76,17.47 22.30,16.41 23.48,16.22L23.58,16.87 22.81,17.55 21.44,18.38L20.04,19.36 19.98,19.91L20.65,19.68 21.94,18.93 23.25,18.35 23.98,18.61L23.57,19.38 22.37,19.95 21.15,20.46 20.69,21.01L21.22,21.13 22.20,20.65 23.23,20.19 23.91,20.37L23.58,21.09 22.35,21.76 21.02,22.24 20.39,22.44L19.41,22.66 18.15,22.83 16.81,22.84 15.58,22.54 14.67,21.81" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">Hugging Face Datasets</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-hugging-face-datasets-18)">
+          <use href="#tech-face-hugging-face-datasets-18" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-hugging-face-datasets-18)">
+          <use href="#tech-face-hugging-face-datasets-18" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-hugging-face-datasets-18)">
+          <use href="#tech-face-hugging-face-datasets-18" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="200" height="36" viewBox="0 0 200 36" x="383" y="123" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-jupyter-notebooks-19">
+        <rect x="0" y="13" width="200" height="4"/>
+        <rect x="0" y="25" width="200" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-jupyter-notebooks-19">
+        <rect x="0" y="19" width="200" height="5"/>
+        <rect x="0" y="8" width="200" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-jupyter-notebooks-19">
+        <rect x="0" y="24" width="200" height="2.5"/>
+        <rect x="0" y="31" width="200" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 4.074s">
+      <g class="module-carrier">
+        <g id="tech-face-jupyter-notebooks-19">
+          <path d="M8 2H191L198 9V27L191 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M183 34H191L198 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M7.16,22.20L6.63,23.47 5.37,24.00L4.11,23.47 3.59,22.20L4.11,20.93 5.37,20.40L6.63,20.93 7.16,22.20ZM20.58,1.43L20.17,2.44 19.17,2.85L18.62,2.75 18.17,2.44L17.86,1.97 17.75,1.43L18.17,0.42 19.17,0.00L20.17,0.42 20.58,1.43ZM4.99,3.34L4.68,4.08 3.95,4.39L3.21,4.08 2.90,3.33L3.21,2.59 3.95,2.28L4.69,2.59 4.99,3.34ZM12.33,4.85L13.91,4.94 15.42,5.17 16.82,5.56 18.11,6.07 19.27,6.70 20.27,7.44 21.10,8.28L20.52,6.95 19.75,5.74 18.81,4.66 17.70,3.73L16.47,2.99 15.15,2.45 13.76,2.11 12.33,2.00L10.89,2.11 9.50,2.45 8.18,2.99 6.95,3.73L5.84,4.66 4.90,5.74 4.13,6.95 3.56,8.28L4.38,7.44 5.39,6.71 6.54,6.07 7.83,5.56 9.24,5.17 10.75,4.94 12.33,4.85ZM12.33,18.15L10.75,18.07 9.24,17.83 7.83,17.44 6.54,16.93 5.39,16.30 4.39,15.56 3.56,14.72L4.14,16.05 4.91,17.26 5.85,18.34 6.95,19.27L8.18,20.01 9.51,20.56 10.90,20.89 12.33,21.00L13.76,20.89 15.15,20.56 16.48,20.02 17.71,19.27L18.81,18.34 19.76,17.26 20.52,16.05 21.10,14.72L20.27,15.56 19.27,16.30 18.12,16.93 16.82,17.44 15.42,17.83 13.91,18.07 12.33,18.15L12.33,18.15Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">Jupyter Notebooks</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-jupyter-notebooks-19)">
+          <use href="#tech-face-jupyter-notebooks-19" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-jupyter-notebooks-19)">
+          <use href="#tech-face-jupyter-notebooks-19" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-jupyter-notebooks-19)">
+          <use href="#tech-face-jupyter-notebooks-19" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" x="587" y="123" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-dvc-20">
+        <rect x="0" y="13" width="101" height="4"/>
+        <rect x="0" y="25" width="101" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-dvc-20">
+        <rect x="0" y="19" width="101" height="5"/>
+        <rect x="0" y="8" width="101" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-dvc-20">
+        <rect x="0" y="24" width="101" height="2.5"/>
+        <rect x="0" y="31" width="101" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 4.118s">
+      <g class="module-carrier">
+        <g id="tech-face-dvc-20">
+          <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M0.00,4.93L0.02,4.81 0.09,4.71L0.18,4.64 0.29,4.62L4.21,4.62L5.70,4.87 6.98,5.41 8.12,6.34L9.02,7.53 9.56,8.87 9.82,10.41L9.70,11.94 9.14,13.31 8.20,14.52L7.35,15.26 6.38,15.80L5.32,16.13 4.21,16.23L0.29,16.23L0.18,16.21 0.09,16.14L0.05,16.09 0.02,16.04L0.00,15.98 0.00,15.91L0.00,4.93L0.00,4.93ZM2.51,13.77L4.05,13.77L5.29,13.53 6.29,12.80L6.97,11.69 7.18,10.41L6.96,9.11 6.30,8.03L5.82,7.61 5.28,7.29L4.68,7.11 4.05,7.06L2.51,7.06L2.51,13.77ZM14.57,13.84L14.63,13.99 14.60,14.15L12.28,19.20L12.16,19.34 12.00,19.38L11.84,19.38L11.68,19.34 11.56,19.20L9.29,14.21L9.26,14.04 9.32,13.89L9.87,12.91 10.19,11.84 10.28,10.72L10.35,10.64 10.45,10.68L11.89,13.91L11.98,13.91L13.48,10.56L13.57,10.52 13.64,10.60L13.74,11.73 14.04,12.83 14.57,13.84L14.57,13.84ZM15.77,14.56L14.83,13.36 14.28,11.99 14.10,10.46L14.28,8.92 14.83,7.54 15.77,6.32L16.66,5.58 17.68,5.04L18.78,4.71 19.93,4.62L21.36,4.78 22.69,5.29 23.87,6.12L23.99,6.35 23.88,6.57L22.61,7.88L22.41,7.98 22.21,7.88L21.18,7.26 20.01,7.06L18.75,7.30 17.73,8.04L17.06,9.12 16.86,10.38L17.07,11.64 17.74,12.70L18.78,13.43 20.02,13.66L21.19,13.48 22.21,12.89L22.42,12.80 22.63,12.90L23.90,14.25L24.00,14.46 23.88,14.68L22.72,15.55 21.37,16.09 19.93,16.25L18.78,16.15 17.68,15.83L16.66,15.29 15.77,14.56L15.77,14.56Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">DVC</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-dvc-20)">
+          <use href="#tech-face-dvc-20" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-dvc-20)">
+          <use href="#tech-face-dvc-20" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-dvc-20)">
+          <use href="#tech-face-dvc-20" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="108" height="36" viewBox="0 0 108 36" x="0" y="164" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-mlflow-21">
+        <rect x="0" y="13" width="108" height="4"/>
+        <rect x="0" y="25" width="108" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-mlflow-21">
+        <rect x="0" y="19" width="108" height="5"/>
+        <rect x="0" y="8" width="108" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-mlflow-21">
+        <rect x="0" y="24" width="108" height="2.5"/>
+        <rect x="0" y="31" width="108" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 4.162s">
+      <g class="module-carrier">
+        <g id="tech-face-mlflow-21">
+          <path d="M8 2H99L106 9V27L99 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M91 34H99L106 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M11.88,0.00L10.38,0.12 8.91,0.41 7.51,0.88 6.19,1.52 4.95,2.31 3.82,3.25 2.80,4.32 1.92,5.52 1.18,6.84L0.62,8.24 0.23,9.68 0.03,11.15 0.01,12.62 0.17,14.08 0.51,15.51 1.02,16.89 1.70,18.22 2.56,19.46L6.22,16.77L5.44,15.58 4.90,14.28 4.60,12.92 4.57,11.52 4.79,10.13 5.28,8.79L6.01,7.56 6.94,6.51 8.04,5.65 9.27,5.01 10.62,4.60 12.04,4.45L12.04,7.32L18.95,2.18L17.66,1.39 16.30,0.77 14.87,0.33 13.39,0.08 11.88,0.00ZM21.45,4.54L17.78,7.23L18.57,8.42 19.11,9.72 19.40,11.09 19.44,12.48 19.21,13.87 18.73,15.21L18.00,16.44 17.07,17.50 15.97,18.35 14.73,19.00 13.38,19.40 11.96,19.55L11.96,16.68L5.05,21.82L6.31,22.59 7.62,23.20 8.98,23.63 10.37,23.90 11.77,24.00 13.17,23.94 14.55,23.72 15.90,23.34 17.21,22.80 18.45,22.10 19.62,21.25 20.70,20.24L21.64,19.11 22.43,17.90 23.06,16.62 23.53,15.29 23.84,13.92 23.99,12.53 23.97,11.13 23.79,9.73 23.45,8.36 22.95,7.03 22.28,5.75 21.45,4.54Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">MLflow</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-mlflow-21)">
+          <use href="#tech-face-mlflow-21" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-mlflow-21)">
+          <use href="#tech-face-mlflow-21" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-mlflow-21)">
+          <use href="#tech-face-mlflow-21" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="108" height="36" viewBox="0 0 108 36" x="112" y="164" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-sqlite-22">
+        <rect x="0" y="13" width="108" height="4"/>
+        <rect x="0" y="25" width="108" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-sqlite-22">
+        <rect x="0" y="19" width="108" height="5"/>
+        <rect x="0" y="8" width="108" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-sqlite-22">
+        <rect x="0" y="24" width="108" height="2.5"/>
+        <rect x="0" y="31" width="108" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 4.206s">
+      <g class="module-carrier">
+        <g id="tech-face-sqlite-22">
+          <path d="M8 2H99L106 9V27L99 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M91 34H99L106 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M21.68,0.52L20.58,0.01 19.39,0.23 18.16,1.06L17.89,1.33 17.62,1.60L16.73,2.67 15.88,3.92 15.08,5.30 14.37,6.76 13.77,8.26 13.28,9.74 12.94,11.14L13.26,11.93 13.49,12.71L13.57,13.06 13.65,13.41L13.63,13.34 13.56,13.11L13.51,12.97L13.49,12.93 13.47,12.89L13.14,12.23 12.79,11.60L12.59,12.21 12.41,12.77L12.98,14.30 13.19,15.17L13.16,15.08 13.04,14.73L12.66,13.97 12.27,13.27L12.05,14.26 12.04,14.74L12.26,15.25 12.47,15.93L12.82,17.56 12.95,18.37L12.97,18.59L12.95,19.97 13.02,21.34L13.22,22.90 13.52,24.00L13.68,23.92L13.41,22.77 13.27,21.44 13.27,19.95L13.35,18.71 13.51,17.40 13.75,16.03 14.07,14.60 14.46,13.14 14.93,11.65L15.61,9.98 16.33,8.42 17.10,6.96 17.91,5.62 18.73,4.41 19.57,3.35 20.40,2.44 21.23,1.70L20.45,2.55 19.64,3.69 18.83,5.02 18.04,6.46 17.30,7.92 16.65,9.30 16.12,10.52 15.73,11.49L15.22,12.92 14.77,14.32 14.39,15.69 14.06,17.03 13.80,18.35L14.83,16.68 16.04,15.74 16.62,15.43L16.94,15.03 17.77,13.92 18.91,12.27L17.61,12.58 16.55,12.90L15.94,13.16 15.79,13.23L16.35,12.91 17.72,12.20 19.40,11.51L20.17,10.26 20.90,8.93 21.57,7.56 22.12,6.18 22.52,4.84 22.72,3.57 22.67,2.40 22.34,1.37 21.68,0.52M3.11,1.06L1.81,1.60 1.27,2.90L1.27,19.51L1.81,20.80 3.10,21.34L12.52,21.34L12.46,19.99 12.47,18.63L12.46,18.53 12.46,18.43L12.25,17.24 11.98,16.06L11.79,15.41 11.61,15.00L11.52,14.76 11.52,14.57L11.53,14.38 11.55,14.18L11.66,13.66 11.79,13.14L12.00,13.11L11.99,13.06 11.97,13.01L11.93,12.63L12.12,12.03 12.31,11.44L12.51,11.42L12.50,11.39 12.50,11.36L12.45,11.05L12.80,9.60 13.29,8.08 13.91,6.56 14.63,5.06 15.44,3.65 16.32,2.37 17.25,1.26L17.35,1.16 17.45,1.06L3.11,1.06Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">SQLite</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-sqlite-22)">
+          <use href="#tech-face-sqlite-22" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-sqlite-22)">
+          <use href="#tech-face-sqlite-22" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-sqlite-22)">
+          <use href="#tech-face-sqlite-22" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" x="224" y="164" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-mysql-23">
+        <rect x="0" y="13" width="101" height="4"/>
+        <rect x="0" y="25" width="101" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-mysql-23">
+        <rect x="0" y="19" width="101" height="5"/>
+        <rect x="0" y="8" width="101" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-mysql-23">
+        <rect x="0" y="24" width="101" height="2.5"/>
+        <rect x="0" y="31" width="101" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 4.250s">
+      <g class="module-carrier">
+        <g id="tech-face-mysql-23">
+          <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+            <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+              <path d="M16.41,5.50L16.26,5.51 16.13,5.53L16.13,5.55L16.14,5.55L16.25,5.69 16.36,5.82L16.44,5.98 16.51,6.14L16.53,6.13L16.63,5.99 16.67,5.79L16.62,5.72 16.59,5.65L16.50,5.57 16.41,5.50L16.41,5.50ZM5.77,18.70L4.84,18.70L4.80,17.22 4.71,15.75 4.57,14.29L4.57,14.29L3.16,18.70L2.45,18.70L1.05,14.29L1.04,14.29L0.95,15.75 0.88,17.22 0.84,18.69L0.00,18.70L0.06,17.24 0.14,15.84 0.26,14.48 0.41,13.16L1.56,13.16L2.89,17.23L2.90,17.23L4.25,13.16L5.34,13.16L5.51,14.64 5.63,16.06 5.72,17.41 5.77,18.70L5.77,18.70ZM9.79,14.62L9.37,16.47 8.87,17.96 8.29,19.07L7.54,19.88 6.71,20.15L6.46,20.11 6.15,20.01L6.15,19.52L6.33,19.54 6.53,19.54L6.89,19.49 7.18,19.32L7.40,19.03 7.47,18.71L7.42,18.36 7.24,17.77L6.23,14.62L7.14,14.62L7.87,16.98L8.04,17.66 8.07,18.10L8.43,17.00 8.71,15.84 8.91,14.62L9.79,14.62ZM22.11,18.70L19.48,18.70L19.48,13.16L20.37,13.16L20.37,18.02L22.11,18.02L22.11,18.70ZM18.79,18.83L17.78,18.33L17.91,18.21 18.03,18.08L18.52,17.14 18.68,15.83L18.44,14.30 17.72,13.39 16.52,13.08L15.58,13.26 14.87,13.78L14.39,14.72 14.23,16.02L14.37,17.29 14.80,18.16L15.46,18.62 16.38,18.78L16.76,18.75 17.11,18.68L18.43,19.45L18.79,18.83L18.79,18.83ZM15.50,17.59L15.25,16.88 15.16,15.85L15.48,14.28 16.43,13.76L17.01,13.89 17.41,14.26L17.66,14.96 17.75,15.99L17.43,17.57 16.48,18.09L15.90,17.97 15.50,17.59L15.50,17.59ZM13.84,17.16L13.71,17.80 13.33,18.32L12.72,18.66 11.94,18.77L11.14,18.64 10.37,18.25L10.61,17.78L11.23,18.02 11.80,18.11L12.24,18.05 12.58,17.89L12.80,17.61 12.88,17.27L12.71,16.81 12.23,16.43L11.50,16.02 11.07,15.77L10.59,15.27 10.44,14.59L10.55,13.98 10.91,13.51L11.45,13.20 12.13,13.09L12.86,13.19 13.53,13.50L13.31,13.98L12.79,13.81 12.25,13.75L11.87,13.80 11.60,13.95L11.41,14.19 11.35,14.48L11.52,14.94 12.01,15.33L12.75,15.74 13.20,16.00L13.69,16.49 13.85,17.17L13.84,17.16ZM23.22,11.31L22.51,11.34 21.93,11.50L21.76,11.55 21.65,11.67L21.71,11.77 21.76,11.88L21.92,12.10 22.11,12.29L22.32,12.45 22.54,12.60L22.94,12.80 23.35,13.01L23.57,13.17 23.79,13.33L23.89,13.42 24.00,13.50L24.00,13.48L23.95,13.37 23.89,13.26L23.79,13.17 23.69,13.07L23.37,12.71 23.00,12.40L22.57,12.14 22.23,11.80L22.22,11.79L22.45,11.74 22.68,11.68L23.01,11.63 23.35,11.58L23.51,11.53 23.67,11.48L23.67,11.42L23.50,11.22 23.33,11.03L22.80,10.59 22.23,10.20L21.88,10.03 21.53,9.87L21.39,9.82 21.27,9.74L21.12,9.50 21.00,9.23L20.71,8.65 20.45,8.07L20.29,7.68 20.11,7.30L19.39,6.30 18.55,5.50 17.52,4.80L17.12,4.64 16.67,4.53L16.42,4.51 16.17,4.50L16.01,4.39 15.86,4.27L15.00,3.88 14.21,4.19L14.30,4.82 14.64,5.28L14.82,5.52 14.98,5.78L15.03,5.95 15.08,6.13L15.24,6.59 15.43,7.03L15.55,7.24 15.68,7.44L15.77,7.54 15.84,7.67L15.75,7.91 15.69,8.17L15.57,9.37 15.88,10.42L16.15,10.73 16.59,10.81L16.83,10.48 16.91,9.98L16.92,9.87 16.95,9.79L16.95,9.81L17.09,10.08 17.23,10.36L17.63,10.85 18.10,11.26L18.32,11.47 18.58,11.66L18.58,11.64L18.57,11.64L18.50,11.57 18.41,11.50L18.23,11.31 18.06,11.10L17.67,10.51 17.32,9.89L17.16,9.56 17.03,9.24L16.98,9.11 16.92,9.00L16.75,9.22 16.60,9.46L16.48,9.93 16.41,10.47L16.39,10.47 16.38,10.48L16.15,10.30 16.02,10.02L15.85,9.15 15.96,8.24L16.09,7.87 16.12,7.52L16.01,7.36 15.88,7.22L15.75,7.01 15.64,6.79L15.44,6.21 15.22,5.63L15.07,5.37 14.89,5.11L14.70,4.87 14.52,4.59L14.48,4.46 14.49,4.32L14.53,4.26 14.59,4.23L14.80,4.22 15.01,4.29L15.36,4.44 15.67,4.63L15.82,4.75 15.99,4.85L16.13,4.85L16.46,4.88 16.78,4.93L17.29,5.13 17.74,5.39L18.94,6.39 19.83,7.67L19.93,7.90 20.02,8.13L20.24,8.62 20.47,9.11L20.69,9.58 20.95,10.01L21.26,10.17 21.63,10.29L21.87,10.38 22.09,10.48L22.43,10.70 22.76,10.93L23.03,11.10 23.22,11.31L23.22,11.31Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+            </svg>
+          </svg>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">MySQL</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-mysql-23)">
+          <use href="#tech-face-mysql-23" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-mysql-23)">
+          <use href="#tech-face-mysql-23" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-mysql-23)">
+          <use href="#tech-face-mysql-23" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <svg xmlns="http://www.w3.org/2000/svg" width="125" height="36" viewBox="0 0 125 36" x="329" y="164" aria-hidden="true">
+    <defs>
+      <clipPath id="tech-scan-cyan-supabase-24">
+        <rect x="0" y="13" width="125" height="4"/>
+        <rect x="0" y="25" width="125" height="2"/>
+      </clipPath>
+      <clipPath id="tech-scan-pink-supabase-24">
+        <rect x="0" y="19" width="125" height="5"/>
+        <rect x="0" y="8" width="125" height="1.1"/>
+      </clipPath>
+      <clipPath id="tech-scan-white-supabase-24">
+        <rect x="0" y="24" width="125" height="2.5"/>
+        <rect x="0" y="31" width="125" height="1.4"/>
+      </clipPath>
+    </defs>
+    <g class="module-animation" style="--module-period: 16s; --module-offset: 4.294s">
+      <g class="module-carrier">
+        <g id="tech-face-supabase-24">
+          <path d="M8 2H116L123 9V27L116 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+          <path d="M2 15V8L8 2H17M108 34H116L123 27V21M40 8V28" fill="none" stroke="#858585"/>
+          <g transform="translate(8 5)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round">
+            <path d="M14 1 2 14h10l-2 10 12-13H12z" fill="#fff"/>
+          </g>
+          <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">Supabase</text>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-cyan-supabase-24)">
+          <use href="#tech-face-supabase-24" filter="url(#tech-rgb-cyan)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-pink-supabase-24)">
+          <use href="#tech-face-supabase-24" filter="url(#tech-rgb-pink)"/>
+        </g>
+      </g>
+      <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+        <g clip-path="url(#tech-scan-white-supabase-24)">
+          <use href="#tech-face-supabase-24" filter="url(#tech-rgb-white)"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <g class="tech-overlay" transform="translate(441 31) scale(0.975000)" aria-hidden="true" pointer-events="none">
+    <g mask="url(#tech-reveal)">
+      <g class="tech-core" color="#ff30ad">
+        <use href="#tech-mark" filter="url(#tech-glow)"/>
+        <use href="#tech-mark"/>
+      </g>
+      <g class="tech-tear">
+        <g clip-path="url(#tech-cut)">
+          <use href="#tech-mark" color="#53f3ff" x="6"/>
+          <use href="#tech-mark" color="#ff30ad" x="-7"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

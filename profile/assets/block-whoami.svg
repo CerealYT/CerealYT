@@ -1,0 +1,699 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="497" viewBox="0 0 1080 497" role="img" aria-labelledby="title description">
+  <title id="title">Whoami</title>
+  <desc id="description">Chapter 01: Whoami and the terminal session</desc>
+  <style>
+    .pulse { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: run 4.4s linear 0.00s infinite; }
+      .pixel { animation: drift 3.9s ease-out infinite; }
+      .pixel:nth-child(2n) { animation-delay: -1.3s; }
+      .pixel:nth-child(3n) { animation-delay: -2.6s; }
+      @keyframes run {
+        0% { opacity: 0; stroke-dashoffset: 7; }
+        8%, 64% { opacity: 1; }
+        76%, 100% { opacity: 0; stroke-dashoffset: -93; }
+      }
+      @keyframes drift {
+        0%, 100% { opacity: .18; transform: translateX(0); }
+        29% { opacity: .8; }
+        80% { opacity: .16; transform: translateX(19px); }
+      }
+    }
+  </style>
+  <rect x=".5" y="8.5" width="1079" height="83" rx="4" fill="#000000" stroke="#fff" stroke-opacity=".24"/>
+  <path d="M15 30V14H30M15 70V86H30M310 14H325V30M310 86H325V70" fill="none" stroke="#fff" stroke-opacity=".65"/>
+  <path d="M325 41V59M1014 24V75" stroke="#fff" stroke-opacity=".24"/>
+  <text x="28" y="33" font-family="monospace" font-size="14" letter-spacing="1.7" fill="#fff" opacity=".78">CHAPTER 01</text>
+  <text x="26" y="77" font-family="Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="51" font-weight="900" textLength="182" lengthAdjust="spacingAndGlyphs" fill="#fff">WHOAMI</text>
+  <path d="M353 53H918L939 36H1000" fill="none" stroke="#fff" stroke-opacity=".26" stroke-width="1.3"/>
+  <path class="pulse" d="M353 53H918L939 36H1000" pathLength="100" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="7 93"/>
+  <rect x="350" y="50" width="6" height="6" fill="#000" stroke="#fff" stroke-opacity=".55"/>
+  <g fill="#fff">
+    <rect class="pixel" x="366" y="27" width="2" height="2" opacity=".45"/>
+    <rect class="pixel" x="385" y="37" width="3" height="3" opacity=".63"/>
+    <rect class="pixel" x="372" y="71" width="3" height="3" opacity=".44"/>
+    <rect class="pixel" x="414" y="65" width="2" height="2" opacity=".34"/>
+    <rect class="pixel" x="437" y="29" width="2" height="2" opacity=".27"/>
+  </g>
+  <g font-family="monospace" text-anchor="end" fill="#fff">
+    <text x="1053" y="48" font-size="20" font-weight="bold">01</text>
+    <text x="1053" y="70" font-size="13" opacity=".65">/05</text>
+  </g>
+  <defs>
+    <filter id="label-paint-edge" x="-18%" y="-18%" width="136%" height="136%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="2" seed="13" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="label-paint-halo" x="-24%" y="-24%" width="148%" height="148%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5.5"/>
+    </filter>
+    <clipPath id="label-paint-band-upper">
+      <path d="M-28 32H175V51H-28ZM-28 76H175V82H-28Z"/>
+    </clipPath>
+    <clipPath id="label-paint-band-lower">
+      <path d="M-28 58H175V68H-28ZM-28 102H175V121H-28Z"/>
+    </clipPath>
+    <g id="label-paint-mark-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 110C49 81 86 48 121 16 135 6 137 9 132 25L102 128 20 50 148 64 16 110z" stroke-width="10.8"/>
+      <path d="M20 106l101-88-24 106-77-75 123 17-66 24" stroke-width="5.2" opacity=".79"/>
+      <path d="M27 112l41-14m47-69 10-11M39 62l17 14" stroke-width="2.2" opacity=".85"/>
+    </g>
+    <g id="label-paint-spray-0" fill="currentColor">
+      <circle cx="11.6" cy="85.6" r="0.99" opacity="0.55"/>
+      <circle cx="95.4" cy="87.6" r="1.27" opacity="0.81"/>
+      <circle cx="140.8" cy="103.3" r="0.87" opacity="0.73"/>
+      <circle cx="50.3" cy="89.4" r="0.85" opacity="0.78"/>
+      <circle cx="99.2" cy="71.4" r="1.47" opacity="0.37"/>
+      <circle cx="104.5" cy="74.1" r="0.39" opacity="0.21"/>
+      <circle cx="14.5" cy="86.7" r="1.42" opacity="0.27"/>
+      <circle cx="29.2" cy="56.5" r="1.25" opacity="0.33"/>
+      <circle cx="13.3" cy="94.5" r="0.57" opacity="0.63"/>
+      <circle cx="95.6" cy="39.7" r="0.63" opacity="0.42"/>
+      <circle cx="-0.4" cy="89.9" r="1.10" opacity="0.23"/>
+      <circle cx="2.6" cy="79.1" r="0.25" opacity="0.55"/>
+      <circle cx="97.6" cy="83.3" r="0.99" opacity="0.62"/>
+      <circle cx="54.6" cy="63.5" r="1.18" opacity="0.74"/>
+      <circle cx="106.3" cy="84.9" r="0.89" opacity="0.61"/>
+      <circle cx="129.9" cy="51.6" r="1.39" opacity="0.42"/>
+      <circle cx="38.9" cy="130.2" r="1.25" opacity="0.81"/>
+      <circle cx="72.2" cy="38.7" r="0.84" opacity="0.27"/>
+      <circle cx="95.3" cy="85.7" r="0.81" opacity="0.80"/>
+      <circle cx="131.0" cy="87.6" r="0.68" opacity="0.39"/>
+      <circle cx="127.6" cy="9.8" r="0.82" opacity="0.69"/>
+      <circle cx="18.6" cy="88.9" r="1.25" opacity="0.54"/>
+      <circle cx="149.8" cy="65.4" r="1.23" opacity="0.68"/>
+      <circle cx="150.8" cy="66.4" r="0.25" opacity="0.27"/>
+      <circle cx="64.9" cy="88.1" r="0.63" opacity="0.72"/>
+      <circle cx="123.6" cy="126.9" r="1.63" opacity="0.82"/>
+      <circle cx="30.9" cy="79.0" r="0.72" opacity="0.71"/>
+      <circle cx="49.4" cy="106.0" r="0.94" opacity="0.57"/>
+      <circle cx="88.9" cy="73.5" r="0.25" opacity="0.64"/>
+      <circle cx="111.9" cy="92.8" r="1.65" opacity="0.67"/>
+      <circle cx="85.1" cy="78.9" r="1.40" opacity="0.59"/>
+      <circle cx="17.5" cy="100.1" r="1.20" opacity="0.24"/>
+      <circle cx="95.6" cy="43.3" r="0.23" opacity="0.31"/>
+      <circle cx="71.2" cy="95.7" r="0.94" opacity="0.34"/>
+      <circle cx="82.1" cy="62.4" r="1.09" opacity="0.66"/>
+      <circle cx="130.5" cy="77.0" r="0.33" opacity="0.77"/>
+      <circle cx="94.5" cy="99.9" r="1.04" opacity="0.76"/>
+      <circle cx="125.4" cy="62.1" r="0.82" opacity="0.38"/>
+      <circle cx="92.8" cy="83.0" r="1.12" opacity="0.34"/>
+      <circle cx="102.7" cy="6.3" r="0.37" opacity="0.72"/>
+      <circle cx="105.4" cy="122.0" r="1.16" opacity="0.57"/>
+      <circle cx="100.6" cy="79.0" r="1.48" opacity="0.34"/>
+      <circle cx="85.7" cy="94.4" r="0.42" opacity="0.32"/>
+      <circle cx="149.3" cy="45.0" r="1.08" opacity="0.57"/>
+      <circle cx="67.8" cy="99.2" r="0.66" opacity="0.43"/>
+      <circle cx="107.6" cy="94.0" r="0.72" opacity="0.27"/>
+      <circle cx="64.1" cy="86.4" r="1.03" opacity="0.50"/>
+      <circle cx="62.2" cy="104.3" r="0.71" opacity="0.41"/>
+      <circle cx="60.9" cy="103.0" r="1.47" opacity="0.41"/>
+      <circle cx="106.7" cy="91.8" r="1.38" opacity="0.53"/>
+      <circle cx="123.2" cy="106.3" r="0.91" opacity="0.52"/>
+      <circle cx="70.6" cy="91.7" r="0.94" opacity="0.53"/>
+      <circle cx="89.4" cy="40.1" r="0.70" opacity="0.21"/>
+      <circle cx="36.4" cy="107.8" r="1.64" opacity="0.35"/>
+      <circle cx="120.7" cy="10.2" r="0.75" opacity="0.78"/>
+      <circle cx="75.7" cy="46.0" r="0.63" opacity="0.69"/>
+    </g>
+    <mask id="label-paint-mask-0" maskUnits="userSpaceOnUse" x="-30" y="-30" width="218" height="212">
+      <path class="paint-reveal" d="M16 110C49 81 86 48 121 16 135 6 137 9 132 25L102 128 20 50 148 64 16 110z" pathLength="1" fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="butt" stroke-width="48" style="--paint-lag: 0s"/>
+      <rect class="paint-spray-reveal" x="-30" y="-30" width="218" height="212" fill="#fff" opacity="0" style="--paint-lag: 0s"/>
+    </mask>
+    <g id="label-paint-mark-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 107C44 61 68 41 91 31L70 79 120 43 106 76 152 49" stroke-width="8.7"/>
+      <path d="M18 105l43-42 27-27-17 40 45-30-12 33 51-33" stroke-width="4.2" opacity=".79"/>
+      <path d="M27 104l29-22m39-29 14-8m-3 43 34-23" stroke-width="2.2" opacity=".85"/>
+    </g>
+    <g id="label-paint-spray-1" fill="currentColor">
+      <circle cx="72.1" cy="83.9" r="0.98" opacity="0.28"/>
+      <circle cx="21.4" cy="63.5" r="1.08" opacity="0.80"/>
+      <circle cx="55.9" cy="74.4" r="0.81" opacity="0.69"/>
+      <circle cx="75.1" cy="34.7" r="1.57" opacity="0.79"/>
+      <circle cx="107.6" cy="139.1" r="1.56" opacity="0.51"/>
+      <circle cx="33.5" cy="119.7" r="0.70" opacity="0.28"/>
+      <circle cx="105.7" cy="40.5" r="1.36" opacity="0.52"/>
+      <circle cx="50.1" cy="90.9" r="0.79" opacity="0.80"/>
+      <circle cx="98.0" cy="69.3" r="0.29" opacity="0.36"/>
+      <circle cx="79.1" cy="133.1" r="1.22" opacity="0.64"/>
+      <circle cx="43.0" cy="132.4" r="0.87" opacity="0.78"/>
+      <circle cx="43.5" cy="67.8" r="1.34" opacity="0.46"/>
+      <circle cx="31.3" cy="76.3" r="0.96" opacity="0.33"/>
+      <circle cx="71.3" cy="66.6" r="0.75" opacity="0.65"/>
+      <circle cx="61.7" cy="118.2" r="0.25" opacity="0.66"/>
+      <circle cx="82.8" cy="51.4" r="0.56" opacity="0.76"/>
+      <circle cx="87.3" cy="97.6" r="1.15" opacity="0.67"/>
+      <circle cx="113.0" cy="73.0" r="0.83" opacity="0.68"/>
+      <circle cx="93.7" cy="74.2" r="0.89" opacity="0.80"/>
+      <circle cx="47.6" cy="106.7" r="0.74" opacity="0.71"/>
+      <circle cx="103.1" cy="34.8" r="0.90" opacity="0.55"/>
+      <circle cx="62.2" cy="113.8" r="1.17" opacity="0.55"/>
+      <circle cx="131.4" cy="117.6" r="0.29" opacity="0.73"/>
+      <circle cx="94.5" cy="15.8" r="0.44" opacity="0.49"/>
+      <circle cx="30.7" cy="110.1" r="1.55" opacity="0.56"/>
+      <circle cx="5.1" cy="83.9" r="0.39" opacity="0.52"/>
+      <circle cx="74.7" cy="62.2" r="0.64" opacity="0.82"/>
+      <circle cx="45.8" cy="76.1" r="0.68" opacity="0.55"/>
+      <circle cx="90.1" cy="23.7" r="0.30" opacity="0.74"/>
+      <circle cx="44.5" cy="111.3" r="1.58" opacity="0.49"/>
+      <circle cx="63.9" cy="97.3" r="1.40" opacity="0.36"/>
+      <circle cx="121.2" cy="42.2" r="0.28" opacity="0.72"/>
+      <circle cx="134.5" cy="32.7" r="0.79" opacity="0.72"/>
+      <circle cx="145.7" cy="79.4" r="1.44" opacity="0.79"/>
+      <circle cx="97.1" cy="52.5" r="0.30" opacity="0.66"/>
+      <circle cx="1.7" cy="62.1" r="1.29" opacity="0.65"/>
+      <circle cx="99.9" cy="87.8" r="1.13" opacity="0.57"/>
+      <circle cx="93.1" cy="100.6" r="0.30" opacity="0.44"/>
+      <circle cx="61.9" cy="60.8" r="0.44" opacity="0.55"/>
+      <circle cx="112.5" cy="87.9" r="0.82" opacity="0.49"/>
+      <circle cx="123.1" cy="62.2" r="0.39" opacity="0.58"/>
+      <circle cx="95.2" cy="106.9" r="0.54" opacity="0.43"/>
+      <circle cx="43.2" cy="92.8" r="1.47" opacity="0.58"/>
+      <circle cx="48.0" cy="97.0" r="1.41" opacity="0.44"/>
+      <circle cx="58.1" cy="65.8" r="1.65" opacity="0.78"/>
+      <circle cx="28.2" cy="102.1" r="1.25" opacity="0.52"/>
+      <circle cx="120.8" cy="116.1" r="1.20" opacity="0.79"/>
+      <circle cx="-10.5" cy="96.3" r="0.31" opacity="0.57"/>
+      <circle cx="86.9" cy="89.2" r="0.25" opacity="0.80"/>
+      <circle cx="138.1" cy="54.7" r="0.46" opacity="0.63"/>
+      <circle cx="68.1" cy="92.8" r="0.34" opacity="0.59"/>
+      <circle cx="63.7" cy="105.2" r="1.21" opacity="0.44"/>
+      <circle cx="56.3" cy="118.9" r="1.02" opacity="0.61"/>
+      <circle cx="10.2" cy="89.1" r="0.22" opacity="0.77"/>
+      <circle cx="131.0" cy="67.9" r="0.80" opacity="0.63"/>
+      <circle cx="70.0" cy="111.8" r="0.68" opacity="0.57"/>
+    </g>
+    <mask id="label-paint-mask-1" maskUnits="userSpaceOnUse" x="-30" y="-30" width="218" height="212">
+      <path class="paint-reveal" d="M11 107C44 61 68 41 91 31L70 79 120 43 106 76 152 49" pathLength="1" fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="butt" stroke-width="48" style="--paint-lag: 0.28s"/>
+      <rect class="paint-spray-reveal" x="-30" y="-30" width="218" height="212" fill="#fff" opacity="0" style="--paint-lag: 0.28s"/>
+    </mask>
+  </defs>
+  <defs>
+    <clipPath id="body-clip-whoami">
+      <rect class="row-mask row-whoami" x="51" y="82" width="98.2" height="25"/>
+    </clipPath>
+    <clipPath id="body-clip-identity">
+      <rect class="row-mask row-identity" x="51" y="111" width="670.6" height="25"/>
+    </clipPath>
+    <clipPath id="body-clip-security">
+      <rect class="row-mask row-security" x="51" y="140" width="519.4" height="25"/>
+    </clipPath>
+    <clipPath id="body-clip-location">
+      <rect class="row-mask row-location" x="51" y="169" width="195.4" height="25"/>
+    </clipPath>
+    <clipPath id="body-clip-country">
+      <rect class="row-mask row-country" x="51" y="198" width="238.6" height="25"/>
+    </clipPath>
+    <clipPath id="body-clip-fastfetch">
+      <rect class="row-mask row-fastfetch" x="51" y="227" width="130.6" height="25"/>
+    </clipPath>
+    <clipPath id="body-clip-platform">
+      <rect class="row-mask row-platform" x="51" y="256" width="163.0" height="25"/>
+    </clipPath>
+    <clipPath id="body-clip-desktop">
+      <rect class="row-mask row-desktop" x="51" y="285" width="152.2" height="25"/>
+    </clipPath>
+    <clipPath id="body-clip-ready">
+      <rect class="row-mask row-ready" x="51" y="314" width="33.4" height="25"/>
+    </clipPath>
+  </defs>
+  <style>
+    .cursor { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .row-mask, .cursor {
+        animation-duration: 18s;
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .row-mask { width: calc(var(--row-width, 0px) + .5px); }
+      .cursor { transform: translateX(var(--row-width, 0px)); }
+      .idle-cursor { opacity: 0; }
+      @keyframes whoami {
+        0% { --row-width: 0.0px; }
+        1.389% { --row-width: 32.4px; }
+        3.206% { --row-width: 43.2px; }
+        3.539% { --row-width: 54.0px; }
+        4.05% { --row-width: 64.8px; }
+        4.444% { --row-width: 75.6px; }
+        5.083% { --row-width: 86.4px; }
+        5.439% { --row-width: 97.2px; }
+        89.222% { --row-width: 97.2px; }
+        89.404% { --row-width: 86.4px; }
+        89.586% { --row-width: 64.8px; }
+        89.767% { --row-width: 54.0px; }
+        89.949% { --row-width: 43.2px; }
+        90.131% { --row-width: 32.4px; }
+        90.313% { --row-width: 10.8px; }
+        90.494% { --row-width: 0.0px; }
+        100% { --row-width: 0.0px; }
+      }
+      .row-whoami { animation-name: whoami; }
+      @keyframes cursor-whoami {
+        0% { opacity: 0; }
+        1.389% { opacity: 1; }
+        6.667% { opacity: 0; }
+        89.222% { opacity: 1; }
+        90.494% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .cursor-whoami { animation-name: whoami, cursor-whoami; }
+      @keyframes identity {
+        0% { --row-width: 0.0px; }
+        6.667% { --row-width: 669.6px; }
+        85.217% { --row-width: 669.6px; }
+        85.391% { --row-width: 637.2px; }
+        85.566% { --row-width: 604.8px; }
+        85.74% { --row-width: 572.4px; }
+        85.915% { --row-width: 540.0px; }
+        86.09% { --row-width: 507.6px; }
+        86.264% { --row-width: 475.2px; }
+        86.439% { --row-width: 442.8px; }
+        86.613% { --row-width: 410.4px; }
+        86.788% { --row-width: 378.0px; }
+        86.963% { --row-width: 345.6px; }
+        87.137% { --row-width: 324.0px; }
+        87.312% { --row-width: 291.6px; }
+        87.487% { --row-width: 259.2px; }
+        87.661% { --row-width: 226.8px; }
+        87.836% { --row-width: 194.4px; }
+        88.01% { --row-width: 162.0px; }
+        88.185% { --row-width: 129.6px; }
+        88.36% { --row-width: 97.2px; }
+        88.534% { --row-width: 64.8px; }
+        88.709% { --row-width: 32.4px; }
+        88.883% { --row-width: 0.0px; }
+        100% { --row-width: 0.0px; }
+      }
+      .row-identity { animation-name: identity; }
+      @keyframes cursor-identity {
+        0% { opacity: 0; }
+        85.217% { opacity: 1; }
+        88.883% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .cursor-identity { animation-name: identity, cursor-identity; }
+      @keyframes security {
+        0% { --row-width: 0.0px; }
+        7.278% { --row-width: 518.4px; }
+        81.222% { --row-width: 518.4px; }
+        81.396% { --row-width: 496.8px; }
+        81.57% { --row-width: 464.4px; }
+        81.744% { --row-width: 442.8px; }
+        81.919% { --row-width: 421.2px; }
+        82.093% { --row-width: 399.6px; }
+        82.267% { --row-width: 367.2px; }
+        82.441% { --row-width: 345.6px; }
+        82.615% { --row-width: 324.0px; }
+        82.789% { --row-width: 291.6px; }
+        82.963% { --row-width: 270.0px; }
+        83.137% { --row-width: 248.4px; }
+        83.311% { --row-width: 226.8px; }
+        83.485% { --row-width: 194.4px; }
+        83.659% { --row-width: 172.8px; }
+        83.833% { --row-width: 151.2px; }
+        84.007% { --row-width: 118.8px; }
+        84.181% { --row-width: 97.2px; }
+        84.356% { --row-width: 75.6px; }
+        84.53% { --row-width: 54.0px; }
+        84.704% { --row-width: 21.6px; }
+        84.878% { --row-width: 0.0px; }
+        100% { --row-width: 0.0px; }
+      }
+      .row-security { animation-name: security; }
+      @keyframes cursor-security {
+        0% { opacity: 0; }
+        81.222% { opacity: 1; }
+        84.878% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .cursor-security { animation-name: security, cursor-security; }
+      @keyframes location {
+        0% { --row-width: 0.0px; }
+        10.833% { --row-width: 32.4px; }
+        12.428% { --row-width: 43.2px; }
+        12.761% { --row-width: 54.0px; }
+        13.272% { --row-width: 64.8px; }
+        14.056% { --row-width: 75.6px; }
+        14.694% { --row-width: 86.4px; }
+        15.05% { --row-width: 97.2px; }
+        15.517% { --row-width: 108.0px; }
+        15.9% { --row-width: 118.8px; }
+        16.328% { --row-width: 129.6px; }
+        16.661% { --row-width: 140.4px; }
+        17.172% { --row-width: 151.2px; }
+        17.567% { --row-width: 162.0px; }
+        18.206% { --row-width: 172.8px; }
+        18.561% { --row-width: 183.6px; }
+        19.028% { --row-width: 194.4px; }
+        79.061% { --row-width: 194.4px; }
+        79.243% { --row-width: 172.8px; }
+        79.426% { --row-width: 151.2px; }
+        79.608% { --row-width: 140.4px; }
+        79.79% { --row-width: 118.8px; }
+        79.972% { --row-width: 97.2px; }
+        80.154% { --row-width: 75.6px; }
+        80.337% { --row-width: 54.0px; }
+        80.519% { --row-width: 43.2px; }
+        80.701% { --row-width: 21.6px; }
+        80.883% { --row-width: 0.0px; }
+        100% { --row-width: 0.0px; }
+      }
+      .row-location { animation-name: location; }
+      @keyframes cursor-location {
+        0% { opacity: 0; }
+        10.833% { opacity: 1; }
+        20.833% { opacity: 0; }
+        79.061% { opacity: 1; }
+        80.883% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .cursor-location { animation-name: location, cursor-location; }
+      @keyframes country {
+        0% { --row-width: 0.0px; }
+        20.833% { --row-width: 237.6px; }
+        76.656% { --row-width: 237.6px; }
+        76.843% { --row-width: 216.0px; }
+        77.031% { --row-width: 194.4px; }
+        77.219% { --row-width: 172.8px; }
+        77.407% { --row-width: 151.2px; }
+        77.595% { --row-width: 129.6px; }
+        77.783% { --row-width: 108.0px; }
+        77.971% { --row-width: 86.4px; }
+        78.159% { --row-width: 64.8px; }
+        78.346% { --row-width: 43.2px; }
+        78.534% { --row-width: 21.6px; }
+        78.722% { --row-width: 0.0px; }
+        100% { --row-width: 0.0px; }
+      }
+      .row-country { animation-name: country; }
+      @keyframes cursor-country {
+        0% { opacity: 0; }
+        76.656% { opacity: 1; }
+        78.722% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .cursor-country { animation-name: country, cursor-country; }
+      @keyframes fastfetch {
+        0% { --row-width: 0.0px; }
+        24.778% { --row-width: 32.4px; }
+        26.483% { --row-width: 43.2px; }
+        26.817% { --row-width: 54.0px; }
+        27.328% { --row-width: 64.8px; }
+        27.722% { --row-width: 75.6px; }
+        28.361% { --row-width: 86.4px; }
+        28.717% { --row-width: 97.2px; }
+        29.183% { --row-width: 108.0px; }
+        29.567% { --row-width: 118.8px; }
+        29.994% { --row-width: 129.6px; }
+        74.861% { --row-width: 129.6px; }
+        75.043% { --row-width: 108.0px; }
+        75.225% { --row-width: 97.2px; }
+        75.407% { --row-width: 86.4px; }
+        75.589% { --row-width: 64.8px; }
+        75.771% { --row-width: 43.2px; }
+        75.953% { --row-width: 32.4px; }
+        76.135% { --row-width: 21.6px; }
+        76.317% { --row-width: 0.0px; }
+        100% { --row-width: 0.0px; }
+      }
+      .row-fastfetch { animation-name: fastfetch; }
+      @keyframes cursor-fastfetch {
+        0% { opacity: 0; }
+        24.778% { opacity: 1; }
+        31.167% { opacity: 0; }
+        74.861% { opacity: 1; }
+        76.317% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .cursor-fastfetch { animation-name: fastfetch, cursor-fastfetch; }
+      @keyframes platform {
+        0% { --row-width: 0.0px; }
+        31.167% { --row-width: 162.0px; }
+        72.883% { --row-width: 162.0px; }
+        73.065% { --row-width: 140.4px; }
+        73.248% { --row-width: 129.6px; }
+        73.43% { --row-width: 108.0px; }
+        73.612% { --row-width: 86.4px; }
+        73.794% { --row-width: 75.6px; }
+        73.976% { --row-width: 54.0px; }
+        74.158% { --row-width: 32.4px; }
+        74.34% { --row-width: 21.6px; }
+        74.522% { --row-width: 0.0px; }
+        100% { --row-width: 0.0px; }
+      }
+      .row-platform { animation-name: platform; }
+      @keyframes cursor-platform {
+        0% { opacity: 0; }
+        72.883% { opacity: 1; }
+        74.522% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .cursor-platform { animation-name: platform, cursor-platform; }
+      @keyframes desktop {
+        0% { --row-width: 0.0px; }
+        31.833% { --row-width: 151.2px; }
+        70.967% { --row-width: 151.2px; }
+        71.142% { --row-width: 129.6px; }
+        71.317% { --row-width: 118.8px; }
+        71.493% { --row-width: 97.2px; }
+        71.668% { --row-width: 86.4px; }
+        71.843% { --row-width: 64.8px; }
+        72.019% { --row-width: 54.0px; }
+        72.194% { --row-width: 32.4px; }
+        72.369% { --row-width: 21.6px; }
+        72.544% { --row-width: 0.0px; }
+        100% { --row-width: 0.0px; }
+      }
+      .row-desktop { animation-name: desktop; }
+      @keyframes cursor-desktop {
+        0% { opacity: 0; }
+        70.967% { opacity: 1; }
+        72.544% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .cursor-desktop { animation-name: desktop, cursor-desktop; }
+      @keyframes ready {
+        0% { --row-width: 0.0px; }
+        34.167% { --row-width: 32.4px; }
+        69.722% { --row-width: 32.4px; }
+        70.024% { --row-width: 21.6px; }
+        70.326% { --row-width: 10.8px; }
+        70.628% { --row-width: 0.0px; }
+        100% { --row-width: 0.0px; }
+      }
+      .row-ready { animation-name: ready; }
+      @keyframes cursor-ready {
+        0% { opacity: 0; }
+        34.167% { opacity: 1; }
+        70.628% { opacity: 0; }
+        100% { opacity: 0; }
+      }
+      .cursor-ready { animation-name: ready, cursor-ready; }
+    }
+  </style>
+  <g transform="translate(0 110)">
+    <path d="M16 1H1064L1079 16V371L1064 386H16L1 371V16Z" fill="#000" stroke="#393939"/>
+    <path d="M1 40V16L16 1H47M1033 1H1064L1079 16V40M1079 347V371L1064 386H1033M47 386H16L1 371V347" fill="none" stroke="#a3a3a3"/>
+    <g font-family="monospace" font-size="15" letter-spacing="1.1" fill="#a6a6a6">
+      <text x="51" y="48">CEREALYT@GITHUB</text>
+      <text x="1029" y="48" text-anchor="end">tty1</text>
+    </g>
+    <path d="M51 66H1029" stroke="#393939"/>
+    <g font-family="monospace" font-size="18" fill="#f2f2f2">
+      <text x="51" y="101" fill="#f2f2f2" textLength="97.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#body-clip-whoami)">$  whoami</text>
+      <rect class="cursor cursor-whoami" x="51" y="86" width="10.8" height="19"/>
+      <text x="51" y="130" fill="#b5b5b5" textLength="669.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#body-clip-identity)">CerealYT — software development, automation and cybersecurity.</text>
+      <rect class="cursor cursor-identity" x="51" y="115" width="10.8" height="19"/>
+      <text x="51" y="159" fill="#b5b5b5" textLength="518.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#body-clip-security)">Purple Team — detection and security validation.</text>
+      <rect class="cursor cursor-security" x="51" y="144" width="10.8" height="19"/>
+      <text x="51" y="188" fill="#f2f2f2" textLength="194.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#body-clip-location)">$  cat ~/.location</text>
+      <rect class="cursor cursor-location" x="51" y="173" width="10.8" height="19"/>
+      <text x="51" y="217" fill="#b5b5b5" textLength="237.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#body-clip-country)">Based in   Switzerland</text>
+      <rect class="cursor cursor-country" x="51" y="202" width="10.8" height="19"/>
+      <text x="51" y="246" fill="#f2f2f2" textLength="129.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#body-clip-fastfetch)">$  fastfetch</text>
+      <rect class="cursor cursor-fastfetch" x="51" y="231" width="10.8" height="19"/>
+      <text x="51" y="275" fill="#b5b5b5" textLength="162.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#body-clip-platform)">OS  EndeavourOS</text>
+      <rect class="cursor cursor-platform" x="51" y="260" width="10.8" height="19"/>
+      <text x="51" y="304" fill="#b5b5b5" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#body-clip-desktop)">DE  KDE Plasma</text>
+      <rect class="cursor cursor-desktop" x="51" y="289" width="10.8" height="19"/>
+      <text x="51" y="333" fill="#f2f2f2" textLength="32.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve" clip-path="url(#body-clip-ready)">$  </text>
+      <rect class="idle-cursor" x="83.4" y="318" width="10.8" height="19"/>
+      <rect class="cursor cursor-ready" x="51" y="318" width="10.8" height="19"/>
+    </g>
+  </g>
+      <defs>
+    <filter id="marker-ragged" x="-23%" y="-23%" width="146%" height="146%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".37" numOctaves="2" seed="19" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="3.3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="marker-aura" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4.9"/>
+    </filter>
+    <clipPath id="marker-slice-top"><path d="M-18 29H180V54H-18ZM-18 79H180V85H-18Z"/></clipPath>
+    <clipPath id="marker-slice-bottom"><path d="M-18 57H180V68H-18ZM-18 100H180V119H-18Z"/></clipPath>
+    <clipPath id="marker-slice-white"><path d="M-18 68H180V72H-18ZM-18 123H180V129H-18Z"/></clipPath>
+    <g id="marker-pink-star" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M19 117C55 83 87 49 122 14L100 132 28 54 150 69 19 117Z" stroke-width="13.7"/>
+      <path d="M25 111l95-92-22 108-67-69 111 11-73 23M34 114l26-8m39-61 12-17" stroke-width="3.6" opacity=".77"/>
+    </g>
+    <mask id="marker-zone-pink-star" maskUnits="userSpaceOnUse" x="-28" y="-25" width="216" height="202">
+      <path class="mark-reveal" style="--marker-lag: -0.4s" pathLength="1" d="M19 117C55 83 87 49 122 14L100 132 28 54 150 69 19 117Z" fill="none" stroke="#fff"
+            stroke-linejoin="round" stroke-linecap="round" stroke-width="54"/>
+    </mask>
+    <g id="marker-violet-cross" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 125C49 101 91 64 131 25M28 19c28 35 70 82 103 112" stroke-width="15.3"/>
+      <path d="M31 122c29-31 63-58 98-95M37 23l89 99m-79-86 14 17" stroke-width="3.6" opacity=".77"/>
+    </g>
+    <mask id="marker-zone-violet-cross" maskUnits="userSpaceOnUse" x="-28" y="-25" width="216" height="202">
+      <path class="mark-reveal" style="--marker-lag: -0.18s" pathLength="1" d="M24 125C49 101 91 64 131 25M28 19c28 35 70 82 103 112" fill="none" stroke="#fff"
+            stroke-linejoin="round" stroke-linecap="round" stroke-width="54"/>
+    </mask>
+    <g id="marker-cyan-wave" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 120C47 75 68 40 89 35 96 37 77 71 61 96 83 72 99 55 112 49 121 48 111 66 101 79l47-27" stroke-width="12"/>
+      <path d="M22 111l49-60 12-10-22 50 44-42-12 26 48-25M21 116l18-17m75-31 20-13" stroke-width="3.6" opacity=".77"/>
+    </g>
+    <mask id="marker-zone-cyan-wave" maskUnits="userSpaceOnUse" x="-28" y="-25" width="216" height="202">
+      <path class="mark-reveal" style="--marker-lag: 0s" pathLength="1" d="M13 120C47 75 68 40 89 35 96 37 77 71 61 96 83 72 99 55 112 49 121 48 111 66 101 79l47-27" fill="none" stroke="#fff"
+            stroke-linejoin="round" stroke-linecap="round" stroke-width="54"/>
+    </mask>
+  </defs>
+  <style>
+    .mark-tear { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mark-reveal {
+        stroke-dasharray: 1;
+        animation: marker-draw 7.2s linear infinite both;
+        animation-delay: var(--marker-lag);
+      }
+      .mark-core {
+        animation: marker-body 7.2s steps(1,end) infinite both;
+        animation-delay: var(--marker-lag);
+      }
+      .mark-tear {
+        animation: marker-tear 7.2s steps(1,end) infinite both;
+        animation-delay: var(--marker-lag);
+      }
+      @keyframes marker-draw {
+        0%, 17% { stroke-dashoffset: 1.01; }
+        21% { stroke-dashoffset: .78; }
+        23% { stroke-dashoffset: .81; }
+        29% { stroke-dashoffset: .31; }
+        32% { stroke-dashoffset: .37; }
+        39%, 97% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 1.01; }
+      }
+      @keyframes marker-body {
+        0%, 17%, 96%, 100% { opacity: 0; transform: translate(0,0); }
+        18% { opacity: .86; transform: translate(0,0); }
+        23% { opacity: .76; transform: translate(-4px,2px); }
+        25% { opacity: 1; transform: translate(0,0); }
+        31% { opacity: .87; transform: translate(4px,-2px); }
+        34%, 78% { opacity: 1; transform: translate(0,0); }
+        81% { opacity: .55; transform: translate(5px,-2px); }
+        84% { opacity: 1; transform: translate(0,0); }
+        90% { opacity: .72; transform: translate(-5px,3px); }
+      }
+      @keyframes marker-tear {
+        0%, 25%, 34%, 47%, 85%, 95%, 100% { opacity: 0; }
+        23% { opacity: .8; transform: translate(14px,-4px); }
+        31% { opacity: .73; transform: translate(-10px,3px); }
+        45% { opacity: .49; transform: translate(6px,-2px); }
+        81% { opacity: .92; transform: translate(-15px,4px); }
+        90% { opacity: .63; transform: translate(10px,-3px); }
+      }
+    }
+  </style>
+  <g class="vector-overlays" aria-hidden="true" pointer-events="none">
+    <g transform="translate(4 45) scale(1.475000)" style="--marker-lag: -0.4s">
+      <g mask="url(#marker-zone-pink-star)">
+        <g class="mark-core" color="#ff30ad">
+          <use href="#marker-pink-star" filter="url(#marker-aura)" opacity=".9"/>
+          <use href="#marker-pink-star" filter="url(#marker-ragged)"/>
+          <g fill="#ff30ad"><circle cx="108.1" cy="27.7" r="0.79" opacity="0.18"/><circle cx="13.7" cy="79.1" r="0.85" opacity="0.62"/><circle cx="18.1" cy="95.2" r="0.59" opacity="0.20"/><circle cx="133.9" cy="117.3" r="0.87" opacity="0.30"/><circle cx="24.4" cy="97.6" r="1.07" opacity="0.32"/><circle cx="125.3" cy="35.5" r="0.85" opacity="0.20"/><circle cx="113.1" cy="33.7" r="1.04" opacity="0.43"/><circle cx="127.7" cy="39.8" r="1.08" opacity="0.57"/><circle cx="106.1" cy="118.3" r="0.93" opacity="0.22"/><circle cx="125.7" cy="100.1" r="0.54" opacity="0.54"/><circle cx="117.9" cy="95.2" r="0.51" opacity="0.26"/><circle cx="132.1" cy="29.0" r="0.98" opacity="0.21"/><circle cx="120.0" cy="106.1" r="1.16" opacity="0.52"/><circle cx="124.8" cy="109.9" r="0.46" opacity="0.50"/><circle cx="33.9" cy="82.8" r="0.81" opacity="0.31"/><circle cx="109.4" cy="116.7" r="0.80" opacity="0.49"/><circle cx="133.2" cy="27.2" r="1.25" opacity="0.36"/><circle cx="16.2" cy="79.1" r="1.12" opacity="0.57"/><circle cx="124.6" cy="33.5" r="1.23" opacity="0.58"/><circle cx="137.4" cy="103.9" r="1.25" opacity="0.22"/><circle cx="123.2" cy="98.5" r="1.24" opacity="0.53"/><circle cx="124.5" cy="28.4" r="0.80" opacity="0.31"/><circle cx="121.6" cy="32.1" r="1.02" opacity="0.18"/><circle cx="113.0" cy="33.8" r="0.70" opacity="0.43"/><circle cx="107.2" cy="101.0" r="0.43" opacity="0.18"/><circle cx="123.2" cy="105.5" r="0.84" opacity="0.20"/><circle cx="32.1" cy="80.1" r="0.46" opacity="0.29"/><circle cx="128.4" cy="97.7" r="1.04" opacity="0.45"/></g>
+        </g>
+        <g class="mark-tear">
+          <use href="#marker-pink-star" clip-path="url(#marker-slice-top)" color="#53f3ff" x="8"/>
+          <use href="#marker-pink-star" clip-path="url(#marker-slice-bottom)" color="#ff30ad" x="-10" y="3"/>
+          <use href="#marker-pink-star" clip-path="url(#marker-slice-white)" color="#fff" x="4" y="-2"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(748 0) scale(1.387500)" style="--marker-lag: -0.18s">
+      <g mask="url(#marker-zone-violet-cross)">
+        <g class="mark-core" color="#af4dff">
+          <use href="#marker-violet-cross" filter="url(#marker-aura)" opacity=".9"/>
+          <use href="#marker-violet-cross" filter="url(#marker-ragged)"/>
+          <g fill="#af4dff"><circle cx="26.5" cy="91.8" r="0.41" opacity="0.54"/><circle cx="119.9" cy="24.5" r="0.89" opacity="0.18"/><circle cx="106.8" cy="24.8" r="0.51" opacity="0.62"/><circle cx="102.4" cy="19.7" r="1.07" opacity="0.63"/><circle cx="125.6" cy="117.2" r="0.49" opacity="0.61"/><circle cx="41.5" cy="85.2" r="1.20" opacity="0.53"/><circle cx="129.5" cy="100.4" r="0.65" opacity="0.60"/><circle cx="128.8" cy="108.0" r="0.84" opacity="0.41"/><circle cx="115.1" cy="95.2" r="1.22" opacity="0.41"/><circle cx="18.0" cy="80.2" r="1.18" opacity="0.49"/><circle cx="110.0" cy="111.5" r="0.70" opacity="0.49"/><circle cx="114.8" cy="111.6" r="0.44" opacity="0.56"/><circle cx="106.4" cy="97.8" r="0.94" opacity="0.49"/><circle cx="45.6" cy="81.6" r="1.11" opacity="0.17"/><circle cx="18.5" cy="99.1" r="0.53" opacity="0.28"/><circle cx="133.3" cy="26.3" r="0.36" opacity="0.27"/><circle cx="125.0" cy="101.2" r="0.49" opacity="0.25"/><circle cx="125.3" cy="41.7" r="1.11" opacity="0.47"/><circle cx="127.1" cy="97.6" r="0.66" opacity="0.19"/><circle cx="121.9" cy="19.9" r="0.51" opacity="0.33"/><circle cx="109.2" cy="39.4" r="1.10" opacity="0.36"/><circle cx="128.7" cy="29.8" r="0.73" opacity="0.30"/><circle cx="115.2" cy="97.4" r="0.88" opacity="0.53"/><circle cx="109.0" cy="114.6" r="0.88" opacity="0.38"/><circle cx="137.5" cy="118.8" r="1.05" opacity="0.41"/><circle cx="130.7" cy="101.6" r="0.48" opacity="0.42"/><circle cx="122.7" cy="99.6" r="1.05" opacity="0.45"/><circle cx="31.6" cy="86.1" r="0.47" opacity="0.19"/></g>
+        </g>
+        <g class="mark-tear">
+          <use href="#marker-violet-cross" clip-path="url(#marker-slice-top)" color="#53f3ff" x="8"/>
+          <use href="#marker-violet-cross" clip-path="url(#marker-slice-bottom)" color="#ff30ad" x="-10" y="3"/>
+          <use href="#marker-violet-cross" clip-path="url(#marker-slice-white)" color="#fff" x="4" y="-2"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(508 281) scale(1.575000)" style="--marker-lag: 0s">
+      <g mask="url(#marker-zone-cyan-wave)">
+        <g class="mark-core" color="#53f3ff">
+          <use href="#marker-cyan-wave" filter="url(#marker-aura)" opacity=".9"/>
+          <use href="#marker-cyan-wave" filter="url(#marker-ragged)"/>
+          <g fill="#53f3ff"><circle cx="23.0" cy="89.9" r="0.45" opacity="0.55"/><circle cx="117.8" cy="21.0" r="0.53" opacity="0.20"/><circle cx="40.3" cy="99.0" r="0.93" opacity="0.23"/><circle cx="35.8" cy="91.8" r="0.40" opacity="0.59"/><circle cx="31.1" cy="85.9" r="1.15" opacity="0.36"/><circle cx="111.5" cy="95.1" r="0.91" opacity="0.53"/><circle cx="129.1" cy="42.0" r="1.08" opacity="0.46"/><circle cx="109.5" cy="102.9" r="0.67" opacity="0.37"/><circle cx="105.3" cy="109.2" r="0.58" opacity="0.36"/><circle cx="109.1" cy="38.9" r="0.89" opacity="0.22"/><circle cx="101.0" cy="37.7" r="0.78" opacity="0.21"/><circle cx="105.7" cy="29.2" r="1.16" opacity="0.58"/><circle cx="34.5" cy="95.9" r="0.40" opacity="0.45"/><circle cx="106.3" cy="26.0" r="0.58" opacity="0.55"/><circle cx="22.2" cy="85.2" r="0.89" opacity="0.56"/><circle cx="37.5" cy="78.1" r="0.50" opacity="0.32"/><circle cx="113.2" cy="22.4" r="1.10" opacity="0.64"/><circle cx="113.1" cy="104.6" r="0.37" opacity="0.56"/><circle cx="114.0" cy="108.5" r="1.13" opacity="0.26"/><circle cx="23.0" cy="100.1" r="0.68" opacity="0.32"/><circle cx="130.5" cy="26.6" r="0.88" opacity="0.20"/><circle cx="14.7" cy="89.2" r="0.53" opacity="0.64"/><circle cx="111.4" cy="37.8" r="0.65" opacity="0.46"/><circle cx="111.4" cy="107.1" r="1.24" opacity="0.47"/><circle cx="23.8" cy="83.2" r="0.81" opacity="0.64"/><circle cx="13.7" cy="92.7" r="1.11" opacity="0.18"/><circle cx="131.3" cy="107.3" r="1.20" opacity="0.28"/><circle cx="27.1" cy="100.5" r="0.78" opacity="0.50"/></g>
+        </g>
+        <g class="mark-tear">
+          <use href="#marker-cyan-wave" clip-path="url(#marker-slice-top)" color="#53f3ff" x="8"/>
+          <use href="#marker-cyan-wave" clip-path="url(#marker-slice-bottom)" color="#ff30ad" x="-10" y="3"/>
+          <use href="#marker-cyan-wave" clip-path="url(#marker-slice-white)" color="#fff" x="4" y="-2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <style>
+    .relay-pulse { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .relay-pulse {
+        animation-duration: 16s;
+        animation-delay: calc(var(--relay-phase) + var(--relay-gap));
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .relay-cyan { animation-name: relay-cyan; }
+      .relay-pink { animation-name: relay-pink; }
+      .relay-white { animation-name: relay-white; }
+      @keyframes relay-cyan {
+        0%, 2.55%, 6.3%, 100% { opacity: 0; }
+        1% { opacity: .88; transform: translateX(-6px); }
+        1.85% { opacity: .65; transform: translateX(4px); }
+        4.1% { opacity: .82; transform: translateX(2px); }
+        5.4% { opacity: .38; transform: translateX(-2px); }
+      }
+      @keyframes relay-pink {
+        0%, 3.1%, 6.75%, 100% { opacity: 0; }
+        1.45% { opacity: .92; transform: translateX(6px); }
+        2.45% { opacity: .58; transform: translateX(-4px); }
+        4.65% { opacity: .8; transform: translateX(-3px); }
+        5.9% { opacity: .42; transform: translateX(3px); }
+      }
+      @keyframes relay-white {
+        0%, 2.63%, 5.9%, 100% { opacity: 0; }
+        2.2% { opacity: .97; transform: translateX(-1px); }
+        5.1% { opacity: .92; transform: translateX(4px); }
+      }
+    }
+  </style>
+  <g class="relay-overlay" style="--relay-phase: 2s" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" pointer-events="none">
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0s" d="M390 53h29l10-6h89m10 0h13" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0s" d="M390 56m12 0h45l8-5h63m19 0h18" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0s" d="M390 59m32 0h19m22-2h26" stroke="#ffffff"/>
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0.39s" d="M858 49h43l19-12h56" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0.39s" d="M858 52m12 0h38l15-10h41" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0.39s" d="M858 41m63 0h17m19 1h17" stroke="#ffffff"/>
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0.25s" d="M765 176h76m9 0h33" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0.25s" d="M765 179m19 0h41m39 0h26" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0.25s" d="M765 182m28 0h24" stroke="#ffffff"/>
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0.57s" d="M130 467h57m13 0h29" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0.57s" d="M130 470m18 0h76" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0.57s" d="M130 473m28 0h12m28 0h33" stroke="#ffffff"/>
+  </g>
+</svg>

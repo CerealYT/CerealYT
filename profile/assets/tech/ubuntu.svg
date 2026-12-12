@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="36" viewBox="0 0 108 36" role="img" aria-label="Ubuntu">
+  <style>
+    .module-ghost { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .module-carrier, .module-ghost {
+        animation-duration: var(--module-period);
+        animation-delay: var(--module-offset);
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .module-carrier { animation-name: module-body; }
+      .module-ghost-cyan { animation-name: module-cyan; }
+      .module-ghost-pink { animation-name: module-pink; }
+      .module-ghost-white { animation-name: module-white; }
+      @keyframes module-body {
+        0%, 26%, 32%, 74%, 79%, 100% { transform: translateX(0); opacity: 1; }
+        27.1% { transform: translateX(-2px); opacity: .78; }
+        29.2% { transform: translateX(2px); opacity: .88; }
+        76% { transform: translateX(-1.5px); opacity: .85; }
+      }
+      @keyframes module-cyan {
+        0%, 28.2%, 32%, 77.7%, 100% { opacity: 0; }
+        26.2% { transform: translateX(4px); opacity: .9; }
+        29.4% { transform: translateX(-3px); opacity: .84; }
+        75.5% { transform: translateX(3px); opacity: .8; }
+      }
+      @keyframes module-pink {
+        0%, 28.9%, 32.4%, 78.3%, 100% { opacity: 0; }
+        26.8% { transform: translateX(-4px); opacity: .94; }
+        30.1% { transform: translateX(4px); opacity: .92; }
+        76.3% { transform: translateX(-3px); opacity: .8; }
+      }
+      @keyframes module-white {
+        0%, 27.8%, 31.6%, 77.2%, 100% { opacity: 0; }
+        26.5% { transform: translateX(2px); opacity: .9; }
+        30.3% { transform: translateX(-2px); opacity: .78; }
+        76% { transform: translateX(2px); opacity: .82; }
+      }
+    }
+  </style>
+  <defs>
+    <filter id="tech-rgb-cyan" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.05102 0.17165 0.01733 0 0 0.20197 0.67944 0.06859 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-pink" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.03189 0.10728 0.01083 0 0 0.14032 0.47203 0.04765 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-white" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <defs>
+    <clipPath id="tech-scan-cyan-ubuntu">
+      <rect x="0" y="13" width="108" height="4"/>
+      <rect x="0" y="25" width="108" height="2"/>
+    </clipPath>
+    <clipPath id="tech-scan-pink-ubuntu">
+      <rect x="0" y="19" width="108" height="5"/>
+      <rect x="0" y="8" width="108" height="1.1"/>
+    </clipPath>
+    <clipPath id="tech-scan-white-ubuntu">
+      <rect x="0" y="24" width="108" height="2.5"/>
+      <rect x="0" y="31" width="108" height="1.4"/>
+    </clipPath>
+  </defs>
+  <g class="module-animation" style="--module-period: 7.5s; --module-offset: -5.791s">
+    <g class="module-carrier">
+      <g id="tech-face-ubuntu">
+        <path d="M8 2H99L106 9V27L99 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+        <path d="M2 15V8L8 2H17M91 34H99L106 27V21M40 8V28" fill="none" stroke="#858585"/>
+        <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+          <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+            <path d="M17.61,0.46L16.28,0.72 15.20,1.45 14.47,2.54 14.20,3.86L14.47,5.19 15.20,6.28 16.28,7.01 17.61,7.27L18.94,7.01 20.02,6.28 20.75,5.19 21.02,3.86L20.75,2.54 20.02,1.45 18.94,0.72 17.61,0.45L17.61,0.46ZM12.92,0.80L11.43,0.89 9.99,1.18 8.60,1.65 7.28,2.30 6.06,3.11 4.95,4.08 3.98,5.20 3.15,6.45L3.28,6.45 3.41,6.44L4.75,6.63 5.99,7.18L6.83,6.15 7.81,5.28 8.91,4.58 10.10,4.06 11.37,3.73 12.69,3.60L12.99,2.14 13.72,0.83L13.32,0.81 12.92,0.80ZM22.15,5.79L21.36,7.06 20.23,8.04L20.80,9.39 21.12,10.80 21.20,12.23 21.03,13.65 20.61,15.03 19.96,16.34L20.97,17.48 21.59,18.88L22.40,17.71 23.05,16.46 23.53,15.15 23.85,13.80 23.99,12.43 23.96,11.05 23.77,9.68 23.40,8.34 22.86,7.04 22.15,5.79L22.15,5.79ZM3.41,7.93L2.08,8.20 1.00,8.93 0.27,10.01 0.00,11.34L0.27,12.67 1.00,13.75 2.08,14.48 3.41,14.75L4.74,14.48 5.82,13.75 6.55,12.67 6.82,11.34L6.55,10.01 5.82,8.93 4.74,8.20 3.41,7.93L3.41,7.93ZM5.44,15.80L4.01,16.20 2.52,16.16L3.11,17.40 3.85,18.54 4.71,19.58 5.68,20.50 6.76,21.30 7.94,21.97 9.19,22.49 10.51,22.85L11.72,23.04 12.93,23.10L12.21,21.76 11.94,20.25L11.52,20.20 11.10,20.12L9.68,19.68 8.38,19.01 7.22,18.13 6.23,17.05 5.44,15.80L5.44,15.80ZM16.84,16.73L15.51,16.99 14.43,17.72 13.70,18.81 13.43,20.14L13.70,21.46 14.43,22.55 15.51,23.28 16.84,23.55L18.17,23.28 19.25,22.55 19.98,21.46 20.25,20.14L19.98,18.81 19.25,17.72 18.17,16.99 16.84,16.73Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+          </svg>
+        </svg>
+        <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">Ubuntu</text>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-cyan-ubuntu)">
+        <use href="#tech-face-ubuntu" filter="url(#tech-rgb-cyan)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-pink-ubuntu)">
+        <use href="#tech-face-ubuntu" filter="url(#tech-rgb-pink)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-white-ubuntu)">
+        <use href="#tech-face-ubuntu" filter="url(#tech-rgb-white)"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="36" viewBox="0 0 133 36" role="img" aria-label="OpenStack">
+  <style>
+    .module-ghost { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .module-carrier, .module-ghost {
+        animation-duration: var(--module-period);
+        animation-delay: var(--module-offset);
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .module-carrier { animation-name: module-body; }
+      .module-ghost-cyan { animation-name: module-cyan; }
+      .module-ghost-pink { animation-name: module-pink; }
+      .module-ghost-white { animation-name: module-white; }
+      @keyframes module-body {
+        0%, 26%, 32%, 74%, 79%, 100% { transform: translateX(0); opacity: 1; }
+        27.1% { transform: translateX(-2px); opacity: .78; }
+        29.2% { transform: translateX(2px); opacity: .88; }
+        76% { transform: translateX(-1.5px); opacity: .85; }
+      }
+      @keyframes module-cyan {
+        0%, 28.2%, 32%, 77.7%, 100% { opacity: 0; }
+        26.2% { transform: translateX(4px); opacity: .9; }
+        29.4% { transform: translateX(-3px); opacity: .84; }
+        75.5% { transform: translateX(3px); opacity: .8; }
+      }
+      @keyframes module-pink {
+        0%, 28.9%, 32.4%, 78.3%, 100% { opacity: 0; }
+        26.8% { transform: translateX(-4px); opacity: .94; }
+        30.1% { transform: translateX(4px); opacity: .92; }
+        76.3% { transform: translateX(-3px); opacity: .8; }
+      }
+      @keyframes module-white {
+        0%, 27.8%, 31.6%, 77.2%, 100% { opacity: 0; }
+        26.5% { transform: translateX(2px); opacity: .9; }
+        30.3% { transform: translateX(-2px); opacity: .78; }
+        76% { transform: translateX(2px); opacity: .82; }
+      }
+    }
+  </style>
+  <defs>
+    <filter id="tech-rgb-cyan" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.05102 0.17165 0.01733 0 0 0.20197 0.67944 0.06859 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-pink" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.03189 0.10728 0.01083 0 0 0.14032 0.47203 0.04765 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-white" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <defs>
+    <clipPath id="tech-scan-cyan-openstack">
+      <rect x="0" y="13" width="133" height="4"/>
+      <rect x="0" y="25" width="133" height="2"/>
+    </clipPath>
+    <clipPath id="tech-scan-pink-openstack">
+      <rect x="0" y="19" width="133" height="5"/>
+      <rect x="0" y="8" width="133" height="1.1"/>
+    </clipPath>
+    <clipPath id="tech-scan-white-openstack">
+      <rect x="0" y="24" width="133" height="2.5"/>
+      <rect x="0" y="31" width="133" height="1.4"/>
+    </clipPath>
+  </defs>
+  <g class="module-animation" style="--module-period: 9.2s; --module-offset: -7.749s">
+    <g class="module-carrier">
+      <g id="tech-face-openstack">
+        <path d="M8 2H124L131 9V27L124 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+        <path d="M2 15V8L8 2H17M116 34H124L131 27V21M40 8V28" fill="none" stroke="#858585"/>
+        <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+          <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+            <path d="M18.57,9.29L23.99,9.29L23.99,14.71L18.57,14.71L18.57,9.29ZM0.00,9.29L5.42,9.29L5.42,14.71L0.00,14.71L0.00,9.29ZM18.57,17.12L18.22,17.97 17.37,18.32L6.62,18.32L5.77,17.97 5.42,17.12L5.42,16.26L0.00,16.26L0.00,21.51L0.31,22.63 1.11,23.43 2.23,23.74L21.76,23.74L22.89,23.44 23.69,22.64 24.00,21.51L24.00,16.26L18.57,16.26L18.57,17.12ZM21.76,0.26L2.23,0.26L1.11,0.56 0.31,1.36 0.00,2.49L0.00,7.74L5.42,7.74L5.42,6.88L5.77,6.03 6.63,5.68L17.37,5.68L18.23,6.03 18.58,6.88L18.58,7.74L24.00,7.74L24.00,2.49L23.69,1.36 22.89,0.56 21.76,0.26Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+          </svg>
+        </svg>
+        <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">OpenStack</text>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-cyan-openstack)">
+        <use href="#tech-face-openstack" filter="url(#tech-rgb-cyan)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-pink-openstack)">
+        <use href="#tech-face-openstack" filter="url(#tech-rgb-pink)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-white-openstack)">
+        <use href="#tech-face-openstack" filter="url(#tech-rgb-white)"/>
+      </g>
+    </g>
+  </g>
+</svg>

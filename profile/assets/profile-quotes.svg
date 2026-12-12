@@ -1,0 +1,381 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="106" viewBox="0 0 1080 106" role="img" aria-labelledby="title description">
+  <title id="title">Quotes</title>
+  <desc id="description">I want to build things that feel like they shouldn’t exist yet. I imagine a kinder world until this one looks unfinished. I like the moment when reality starts to feel negotiable. If the world is burning... Enjoy it</desc>
+  <defs>
+    <clipPath id="slice-upper">
+      <rect x="100" y="42" width="890" height="7"/>
+    </clipPath>
+    <clipPath id="slice-lower"><rect x="100" y="51" width="890" height="7"/></clipPath>
+    <clipPath id="slice-white"><path d="M100 43H990V46H100ZM100 57H990V62H100Z"/></clipPath>
+  </defs>
+  <style>
+    .quote, .slice { opacity: 0; }
+    .build { opacity: 1; }
+    .slice { fill: #53f3ff; }
+    .slice-lower { fill: #ff30ad; }
+    .slice-white { fill: #fff; }
+    @media (prefers-reduced-motion: no-preference) {
+      .quote { animation: quote-cycle 32s linear infinite both; }
+      .kindness { animation-delay: -24s; }
+      .reality { animation-delay: -16s; }
+      .burning { animation-delay: -8s; }
+      .slice {
+        animation: slice-cyan 32s steps(1,end) infinite both;
+        animation-delay: inherit;
+      }
+      .slice-lower { animation-name: slice-pink; }
+      .slice-white { animation-name: slice-white; }
+      @keyframes quote-cycle {
+        0.0000% { opacity: 0; transform: translateX(-8px); }
+        0.1800% { opacity: .38; transform: translateX(10px); }
+        0.3600% { opacity: .53; transform: translateX(-6px); }
+        0.5925% { opacity: .86; transform: translateX(3px); }
+        0.8400%, 23.6625% { opacity: 1; transform: translateX(0); }
+        23.9625% { opacity: .75; transform: translateX(-6px); }
+        24.2625% { opacity: .52; transform: translateX(9px); }
+        24.5175% { opacity: .22; transform: translateX(-10px); }
+        24.8250%, 100% { opacity: 0; transform: translateX(0); }
+      }
+      @keyframes slice-cyan {
+        0.0000%, 0.3225%, 0.8700%, 24.1500%, 24.7500%, 100% { opacity: 0; }
+        0.1200% { opacity: .95; transform: translateX(29px); }
+        0.4350% { opacity: 1; transform: translateX(-23px); }
+        0.6675% { opacity: .73; transform: translateX(13px); }
+        23.7375% { opacity: .91; transform: translateX(-29px); }
+        24.3150% { opacity: .9; transform: translateX(24px); }
+      }
+      @keyframes slice-pink {
+        0.0000%, 0.3675%, 0.9000%, 24.1875%, 24.7875%, 100% { opacity: 0; }
+        0.1800% { opacity: 1; transform: translateX(-25px); }
+        0.4875% { opacity: .91; transform: translateX(22px); }
+        0.7425% { opacity: .7; transform: translateX(-13px); }
+        23.8050% { opacity: .95; transform: translateX(24px); }
+        24.3825% { opacity: .92; transform: translateX(-27px); }
+      }
+      @keyframes slice-white {
+        0.0000%, 0.2625%, 0.6000%, 0.8850%, 23.9700%, 24.3225%, 24.7800%, 100% { opacity: 0; }
+        0.1350% { opacity: .9; transform: translateX(11px); }
+        0.4125% { opacity: 1; transform: translateX(-14px); }
+        0.7350% { opacity: .7; transform: translateX(7px); }
+        23.8125% { opacity: .82; transform: translateX(-11px); }
+        24.1650% { opacity: 1; transform: translateX(14px); }
+        24.5400% { opacity: .88; transform: translateX(-8px); }
+      }
+    }
+  </style>
+  <path d="M16 12H1064L1079 27V79L1064 94H16L1 79V27Z" fill="#000" stroke="#393939"/>
+  <path d="M1 40V27L16 12H47M1034 12H1064L1079 27V40M1079 66V79L1064 94H1034M47 94H16L1 79V66" fill="none" stroke="#a3a3a3"/>
+  <path d="M84 20V86" stroke="#424242"/>
+  <path d="M27 47H42V61H28V54L34 39H39L35 47ZM47 47H62V61H48V54L54 39H59L55 47Z" fill="#fff" aria-hidden="true"/>
+  <g font-family="monospace" font-size="19" fill="#f2f2f2">
+    <g class="quote build">
+      <text id="quote-build" x="109" y="59">I want to build things that feel like they shouldn’t exist yet.</text>
+      <g class="slice" clip-path="url(#slice-upper)" aria-hidden="true">
+        <use href="#quote-build"/>
+      </g>
+      <g class="slice slice-lower" clip-path="url(#slice-lower)" aria-hidden="true">
+        <use href="#quote-build"/>
+      </g>
+      <g class="slice slice-white" clip-path="url(#slice-white)" aria-hidden="true"><use href="#quote-build"/></g>
+    </g>
+    <g class="quote kindness">
+      <text id="quote-kindness" x="109" y="59">I imagine a kinder world until this one looks unfinished.</text>
+      <g class="slice" clip-path="url(#slice-upper)" aria-hidden="true">
+        <use href="#quote-kindness"/>
+      </g>
+      <g class="slice slice-lower" clip-path="url(#slice-lower)" aria-hidden="true">
+        <use href="#quote-kindness"/>
+      </g>
+      <g class="slice slice-white" clip-path="url(#slice-white)" aria-hidden="true"><use href="#quote-kindness"/></g>
+    </g>
+    <g class="quote reality">
+      <text id="quote-reality" x="109" y="59">I like the moment when reality starts to feel negotiable.</text>
+      <g class="slice" clip-path="url(#slice-upper)" aria-hidden="true">
+        <use href="#quote-reality"/>
+      </g>
+      <g class="slice slice-lower" clip-path="url(#slice-lower)" aria-hidden="true">
+        <use href="#quote-reality"/>
+      </g>
+      <g class="slice slice-white" clip-path="url(#slice-white)" aria-hidden="true"><use href="#quote-reality"/></g>
+    </g>
+    <g class="quote burning">
+      <text id="quote-burning" x="109" y="59">If the world is burning... Enjoy it</text>
+      <g class="slice" clip-path="url(#slice-upper)" aria-hidden="true">
+        <use href="#quote-burning"/>
+      </g>
+      <g class="slice slice-lower" clip-path="url(#slice-lower)" aria-hidden="true">
+        <use href="#quote-burning"/>
+      </g>
+      <g class="slice slice-white" clip-path="url(#slice-white)" aria-hidden="true"><use href="#quote-burning"/></g>
+    </g>
+  </g>
+  <defs>
+    <filter id="paint-edge" x="-18%" y="-18%" width="136%" height="136%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="2" seed="13" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="paint-halo" x="-24%" y="-24%" width="148%" height="148%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5.5"/>
+    </filter>
+    <clipPath id="paint-band-upper">
+      <path d="M-28 32H175V51H-28ZM-28 76H175V82H-28Z"/>
+    </clipPath>
+    <clipPath id="paint-band-lower">
+      <path d="M-28 58H175V68H-28ZM-28 102H175V121H-28Z"/>
+    </clipPath>
+    <g id="paint-mark-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 110C49 81 86 48 121 16 135 6 137 9 132 25L102 128 20 50 148 64 16 110z" stroke-width="10.8"/>
+      <path d="M20 106l101-88-24 106-77-75 123 17-66 24" stroke-width="5.2" opacity=".79"/>
+      <path d="M27 112l41-14m47-69 10-11M39 62l17 14" stroke-width="2.2" opacity=".85"/>
+    </g>
+    <g id="paint-spray-0" fill="currentColor">
+      <circle cx="11.6" cy="85.6" r="0.99" opacity="0.55"/>
+      <circle cx="95.4" cy="87.6" r="1.27" opacity="0.81"/>
+      <circle cx="140.8" cy="103.3" r="0.87" opacity="0.73"/>
+      <circle cx="50.3" cy="89.4" r="0.85" opacity="0.78"/>
+      <circle cx="99.2" cy="71.4" r="1.47" opacity="0.37"/>
+      <circle cx="104.5" cy="74.1" r="0.39" opacity="0.21"/>
+      <circle cx="14.5" cy="86.7" r="1.42" opacity="0.27"/>
+      <circle cx="29.2" cy="56.5" r="1.25" opacity="0.33"/>
+      <circle cx="13.3" cy="94.5" r="0.57" opacity="0.63"/>
+      <circle cx="95.6" cy="39.7" r="0.63" opacity="0.42"/>
+      <circle cx="-0.4" cy="89.9" r="1.10" opacity="0.23"/>
+      <circle cx="2.6" cy="79.1" r="0.25" opacity="0.55"/>
+      <circle cx="97.6" cy="83.3" r="0.99" opacity="0.62"/>
+      <circle cx="54.6" cy="63.5" r="1.18" opacity="0.74"/>
+      <circle cx="106.3" cy="84.9" r="0.89" opacity="0.61"/>
+      <circle cx="129.9" cy="51.6" r="1.39" opacity="0.42"/>
+      <circle cx="38.9" cy="130.2" r="1.25" opacity="0.81"/>
+      <circle cx="72.2" cy="38.7" r="0.84" opacity="0.27"/>
+      <circle cx="95.3" cy="85.7" r="0.81" opacity="0.80"/>
+      <circle cx="131.0" cy="87.6" r="0.68" opacity="0.39"/>
+      <circle cx="127.6" cy="9.8" r="0.82" opacity="0.69"/>
+      <circle cx="18.6" cy="88.9" r="1.25" opacity="0.54"/>
+      <circle cx="149.8" cy="65.4" r="1.23" opacity="0.68"/>
+      <circle cx="150.8" cy="66.4" r="0.25" opacity="0.27"/>
+      <circle cx="64.9" cy="88.1" r="0.63" opacity="0.72"/>
+      <circle cx="123.6" cy="126.9" r="1.63" opacity="0.82"/>
+      <circle cx="30.9" cy="79.0" r="0.72" opacity="0.71"/>
+      <circle cx="49.4" cy="106.0" r="0.94" opacity="0.57"/>
+      <circle cx="88.9" cy="73.5" r="0.25" opacity="0.64"/>
+      <circle cx="111.9" cy="92.8" r="1.65" opacity="0.67"/>
+      <circle cx="85.1" cy="78.9" r="1.40" opacity="0.59"/>
+      <circle cx="17.5" cy="100.1" r="1.20" opacity="0.24"/>
+      <circle cx="95.6" cy="43.3" r="0.23" opacity="0.31"/>
+      <circle cx="71.2" cy="95.7" r="0.94" opacity="0.34"/>
+      <circle cx="82.1" cy="62.4" r="1.09" opacity="0.66"/>
+      <circle cx="130.5" cy="77.0" r="0.33" opacity="0.77"/>
+      <circle cx="94.5" cy="99.9" r="1.04" opacity="0.76"/>
+      <circle cx="125.4" cy="62.1" r="0.82" opacity="0.38"/>
+      <circle cx="92.8" cy="83.0" r="1.12" opacity="0.34"/>
+      <circle cx="102.7" cy="6.3" r="0.37" opacity="0.72"/>
+      <circle cx="105.4" cy="122.0" r="1.16" opacity="0.57"/>
+      <circle cx="100.6" cy="79.0" r="1.48" opacity="0.34"/>
+      <circle cx="85.7" cy="94.4" r="0.42" opacity="0.32"/>
+      <circle cx="149.3" cy="45.0" r="1.08" opacity="0.57"/>
+      <circle cx="67.8" cy="99.2" r="0.66" opacity="0.43"/>
+      <circle cx="107.6" cy="94.0" r="0.72" opacity="0.27"/>
+      <circle cx="64.1" cy="86.4" r="1.03" opacity="0.50"/>
+      <circle cx="62.2" cy="104.3" r="0.71" opacity="0.41"/>
+      <circle cx="60.9" cy="103.0" r="1.47" opacity="0.41"/>
+      <circle cx="106.7" cy="91.8" r="1.38" opacity="0.53"/>
+      <circle cx="123.2" cy="106.3" r="0.91" opacity="0.52"/>
+      <circle cx="70.6" cy="91.7" r="0.94" opacity="0.53"/>
+      <circle cx="89.4" cy="40.1" r="0.70" opacity="0.21"/>
+      <circle cx="36.4" cy="107.8" r="1.64" opacity="0.35"/>
+      <circle cx="120.7" cy="10.2" r="0.75" opacity="0.78"/>
+      <circle cx="75.7" cy="46.0" r="0.63" opacity="0.69"/>
+    </g>
+    <mask id="paint-mask-0" maskUnits="userSpaceOnUse" x="-30" y="-30" width="218" height="212">
+      <path class="paint-reveal" d="M16 110C49 81 86 48 121 16 135 6 137 9 132 25L102 128 20 50 148 64 16 110z" pathLength="1" fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="butt" stroke-width="48" style="--paint-lag: 0s"/>
+      <rect class="paint-spray-reveal" x="-30" y="-30" width="218" height="212" fill="#fff" opacity="0" style="--paint-lag: 0s"/>
+    </mask>
+    <g id="paint-mark-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M25 117C60 83 89 53 128 23M34 23c29 32 52 63 92 105" stroke-width="12.4"/>
+      <path d="M22 111C55 82 96 49 121 26M37 20l35 45 52 58" stroke-width="6.0" opacity=".79"/>
+      <path d="M29 119l10-7m79-83 13-11m-23 85 14 16" stroke-width="2.2" opacity=".85"/>
+    </g>
+    <g id="paint-spray-1" fill="currentColor">
+      <circle cx="72.1" cy="83.9" r="0.98" opacity="0.28"/>
+      <circle cx="21.4" cy="63.5" r="1.08" opacity="0.80"/>
+      <circle cx="55.9" cy="74.4" r="0.81" opacity="0.69"/>
+      <circle cx="75.1" cy="34.7" r="1.57" opacity="0.79"/>
+      <circle cx="107.6" cy="139.1" r="1.56" opacity="0.51"/>
+      <circle cx="33.5" cy="119.7" r="0.70" opacity="0.28"/>
+      <circle cx="105.7" cy="40.5" r="1.36" opacity="0.52"/>
+      <circle cx="50.1" cy="90.9" r="0.79" opacity="0.80"/>
+      <circle cx="98.0" cy="69.3" r="0.29" opacity="0.36"/>
+      <circle cx="79.1" cy="133.1" r="1.22" opacity="0.64"/>
+      <circle cx="43.0" cy="132.4" r="0.87" opacity="0.78"/>
+      <circle cx="43.5" cy="67.8" r="1.34" opacity="0.46"/>
+      <circle cx="31.3" cy="76.3" r="0.96" opacity="0.33"/>
+      <circle cx="71.3" cy="66.6" r="0.75" opacity="0.65"/>
+      <circle cx="61.7" cy="118.2" r="0.25" opacity="0.66"/>
+      <circle cx="82.8" cy="51.4" r="0.56" opacity="0.76"/>
+      <circle cx="87.3" cy="97.6" r="1.15" opacity="0.67"/>
+      <circle cx="113.0" cy="73.0" r="0.83" opacity="0.68"/>
+      <circle cx="93.7" cy="74.2" r="0.89" opacity="0.80"/>
+      <circle cx="47.6" cy="106.7" r="0.74" opacity="0.71"/>
+      <circle cx="103.1" cy="34.8" r="0.90" opacity="0.55"/>
+      <circle cx="62.2" cy="113.8" r="1.17" opacity="0.55"/>
+      <circle cx="131.4" cy="117.6" r="0.29" opacity="0.73"/>
+      <circle cx="94.5" cy="15.8" r="0.44" opacity="0.49"/>
+      <circle cx="30.7" cy="110.1" r="1.55" opacity="0.56"/>
+      <circle cx="5.1" cy="83.9" r="0.39" opacity="0.52"/>
+      <circle cx="74.7" cy="62.2" r="0.64" opacity="0.82"/>
+      <circle cx="45.8" cy="76.1" r="0.68" opacity="0.55"/>
+      <circle cx="90.1" cy="23.7" r="0.30" opacity="0.74"/>
+      <circle cx="44.5" cy="111.3" r="1.58" opacity="0.49"/>
+      <circle cx="63.9" cy="97.3" r="1.40" opacity="0.36"/>
+      <circle cx="121.2" cy="42.2" r="0.28" opacity="0.72"/>
+      <circle cx="134.5" cy="32.7" r="0.79" opacity="0.72"/>
+      <circle cx="145.7" cy="79.4" r="1.44" opacity="0.79"/>
+      <circle cx="97.1" cy="52.5" r="0.30" opacity="0.66"/>
+      <circle cx="1.7" cy="62.1" r="1.29" opacity="0.65"/>
+      <circle cx="99.9" cy="87.8" r="1.13" opacity="0.57"/>
+      <circle cx="93.1" cy="100.6" r="0.30" opacity="0.44"/>
+      <circle cx="61.9" cy="60.8" r="0.44" opacity="0.55"/>
+      <circle cx="112.5" cy="87.9" r="0.82" opacity="0.49"/>
+      <circle cx="123.1" cy="62.2" r="0.39" opacity="0.58"/>
+      <circle cx="95.2" cy="106.9" r="0.54" opacity="0.43"/>
+      <circle cx="43.2" cy="92.8" r="1.47" opacity="0.58"/>
+      <circle cx="48.0" cy="97.0" r="1.41" opacity="0.44"/>
+      <circle cx="58.1" cy="65.8" r="1.65" opacity="0.78"/>
+      <circle cx="28.2" cy="102.1" r="1.25" opacity="0.52"/>
+      <circle cx="120.8" cy="116.1" r="1.20" opacity="0.79"/>
+      <circle cx="-10.5" cy="96.3" r="0.31" opacity="0.57"/>
+      <circle cx="86.9" cy="89.2" r="0.25" opacity="0.80"/>
+      <circle cx="138.1" cy="54.7" r="0.46" opacity="0.63"/>
+      <circle cx="68.1" cy="92.8" r="0.34" opacity="0.59"/>
+      <circle cx="63.7" cy="105.2" r="1.21" opacity="0.44"/>
+      <circle cx="56.3" cy="118.9" r="1.02" opacity="0.61"/>
+      <circle cx="10.2" cy="89.1" r="0.22" opacity="0.77"/>
+      <circle cx="131.0" cy="67.9" r="0.80" opacity="0.63"/>
+      <circle cx="70.0" cy="111.8" r="0.68" opacity="0.57"/>
+    </g>
+    <mask id="paint-mask-1" maskUnits="userSpaceOnUse" x="-30" y="-30" width="218" height="212">
+      <path class="paint-reveal" d="M25 117C60 83 89 53 128 23M34 23c29 32 52 63 92 105" pathLength="1" fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="butt" stroke-width="48" style="--paint-lag: 0.25s"/>
+      <rect class="paint-spray-reveal" x="-30" y="-30" width="218" height="212" fill="#fff" opacity="0" style="--paint-lag: 0.25s"/>
+    </mask>
+  </defs>
+  <style>
+    .paint-overlay { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .paint-burst {
+        animation: paint-presence 8s steps(1, end) infinite both;
+        animation-delay: calc(-2.35s + var(--paint-lag));
+      }
+      .paint-reveal {
+        stroke-dasharray: 1;
+        animation: paint-draw 8s linear infinite both;
+        animation-delay: calc(-2.35s + var(--paint-lag));
+      }
+      .paint-spray-reveal {
+        opacity: 0;
+        animation: paint-spray-rise 8s linear infinite both;
+        animation-delay: calc(-2.35s + var(--paint-lag));
+      }
+      .paint-fragment {
+        animation: paint-tear 8s steps(1, end) infinite both;
+        animation-delay: calc(-2.35s + var(--paint-lag));
+      }
+      .paint-overlay { opacity: 1; }
+      @keyframes paint-draw {
+        0%, 24% { stroke-dashoffset: 1; }
+        29% { stroke-dashoffset: .72; }
+        33% { stroke-dashoffset: .35; }
+        39%, 63% { stroke-dashoffset: 0; }
+        68%, 100% { stroke-dashoffset: 1; }
+      }
+      @keyframes paint-spray-rise {
+        0%, 37% { opacity: 0; }
+        42%, 62% { opacity: 1; }
+        64%, 100% { opacity: 0; }
+      }
+      @keyframes paint-presence {
+        0%, 23% { opacity: 0; }
+        24% { opacity: .85; transform: translateX(0px); }
+        34% { opacity: .9; transform: translateX(-4px); }
+        35.6% { opacity: .92; transform: translateX(0px); }
+        48% { opacity: .92; transform: translateX(3px); }
+        50% { opacity: .88; transform: translateX(0px); }
+        58% { opacity: .8; transform: translateX(-7px); }
+        60.5% { opacity: .5; transform: translateX(5px); }
+        63%, 100% { opacity: 0; }
+      }
+      @keyframes paint-tear {
+        0%, 35.6%, 50%, 64%, 100% { opacity: 0; }
+        33.5% { opacity: .88; transform: translateX(12px); }
+        47.5% { opacity: .73; transform: translateX(-11px); }
+        58% { opacity: .8; transform: translateX(11px); }
+        60.5% { opacity: .52; transform: translateX(-13px); }
+      }
+    }
+  </style>
+  <g class="paint-overlay" aria-hidden="true" pointer-events="none" transform="translate(0 9.250) scale(1 0.78125)">
+    <g transform="translate(195 -2) rotate(-6 80 75) scale(.81)" style="--paint-lag: 0s">
+      <g class="paint-burst" color="#ff2aaf" mask="url(#paint-mask-0)">
+        <use href="#paint-mark-0" filter="url(#paint-halo)" color="#a849ff" stroke-width="16" opacity=".85"/>
+        <use href="#paint-spray-0" color="#ff404b" opacity=".72"/>
+        <use href="#paint-mark-0" filter="url(#paint-edge)"/>
+      </g>
+      <g class="paint-fragment" mask="url(#paint-mask-0)">
+        <use href="#paint-mark-0" clip-path="url(#paint-band-upper)" color="#50ebff"/>
+        <use href="#paint-mark-0" clip-path="url(#paint-band-lower)" color="#ff2aaf" x="-8"/>
+      </g>
+    </g>
+    <g transform="translate(724 2) rotate(-10 80 75) scale(.82)" style="--paint-lag: 0.25s">
+      <g class="paint-burst" color="#a849ff" mask="url(#paint-mask-1)">
+        <use href="#paint-mark-1" filter="url(#paint-halo)" color="#a849ff" stroke-width="16" opacity=".85"/>
+        <use href="#paint-spray-1" color="#ff404b" opacity=".72"/>
+        <use href="#paint-mark-1" filter="url(#paint-edge)"/>
+      </g>
+      <g class="paint-fragment" mask="url(#paint-mask-1)">
+        <use href="#paint-mark-1" clip-path="url(#paint-band-upper)" color="#50ebff"/>
+        <use href="#paint-mark-1" clip-path="url(#paint-band-lower)" color="#ff2aaf" x="-8"/>
+      </g>
+    </g>
+  </g>
+  <style>
+    .relay-pulse { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .relay-pulse {
+        animation-duration: 16s;
+        animation-delay: calc(var(--relay-phase) + var(--relay-gap));
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .relay-cyan { animation-name: relay-cyan; }
+      .relay-pink { animation-name: relay-pink; }
+      .relay-white { animation-name: relay-white; }
+      @keyframes relay-cyan {
+        0%, 2.55%, 6.3%, 100% { opacity: 0; }
+        1% { opacity: .88; transform: translateX(-6px); }
+        1.85% { opacity: .65; transform: translateX(4px); }
+        4.1% { opacity: .82; transform: translateX(2px); }
+        5.4% { opacity: .38; transform: translateX(-2px); }
+      }
+      @keyframes relay-pink {
+        0%, 3.1%, 6.75%, 100% { opacity: 0; }
+        1.45% { opacity: .92; transform: translateX(6px); }
+        2.45% { opacity: .58; transform: translateX(-4px); }
+        4.65% { opacity: .8; transform: translateX(-3px); }
+        5.9% { opacity: .42; transform: translateX(3px); }
+      }
+      @keyframes relay-white {
+        0%, 2.63%, 5.9%, 100% { opacity: 0; }
+        2.2% { opacity: .97; transform: translateX(-1px); }
+        5.1% { opacity: .92; transform: translateX(4px); }
+      }
+    }
+  </style>
+  <g class="relay-overlay" style="--relay-phase: 14.03s" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0s" d="M16 17h41m8 0h16" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0s" d="M28 21h30m9 0h11" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0s" d="M45 16h16" stroke="#ffffff"/>
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0.26s" d="M931 77h40l13-10h49" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0.26s" d="M952 80h29l13-10h38" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0.26s" d="M975 74h24" stroke="#ffffff"/>
+  </g>
+</svg>

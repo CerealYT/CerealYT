@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="36" viewBox="0 0 101 36" role="img" aria-label="macOS">
+  <style>
+    .module-ghost { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .module-carrier, .module-ghost {
+        animation-duration: var(--module-period);
+        animation-delay: var(--module-offset);
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .module-carrier { animation-name: module-body; }
+      .module-ghost-cyan { animation-name: module-cyan; }
+      .module-ghost-pink { animation-name: module-pink; }
+      .module-ghost-white { animation-name: module-white; }
+      @keyframes module-body {
+        0%, 26%, 32%, 74%, 79%, 100% { transform: translateX(0); opacity: 1; }
+        27.1% { transform: translateX(-2px); opacity: .78; }
+        29.2% { transform: translateX(2px); opacity: .88; }
+        76% { transform: translateX(-1.5px); opacity: .85; }
+      }
+      @keyframes module-cyan {
+        0%, 28.2%, 32%, 77.7%, 100% { opacity: 0; }
+        26.2% { transform: translateX(4px); opacity: .9; }
+        29.4% { transform: translateX(-3px); opacity: .84; }
+        75.5% { transform: translateX(3px); opacity: .8; }
+      }
+      @keyframes module-pink {
+        0%, 28.9%, 32.4%, 78.3%, 100% { opacity: 0; }
+        26.8% { transform: translateX(-4px); opacity: .94; }
+        30.1% { transform: translateX(4px); opacity: .92; }
+        76.3% { transform: translateX(-3px); opacity: .8; }
+      }
+      @keyframes module-white {
+        0%, 27.8%, 31.6%, 77.2%, 100% { opacity: 0; }
+        26.5% { transform: translateX(2px); opacity: .9; }
+        30.3% { transform: translateX(-2px); opacity: .78; }
+        76% { transform: translateX(2px); opacity: .82; }
+      }
+    }
+  </style>
+  <defs>
+    <filter id="tech-rgb-cyan" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.05102 0.17165 0.01733 0 0 0.20197 0.67944 0.06859 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-pink" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.03189 0.10728 0.01083 0 0 0.14032 0.47203 0.04765 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-white" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <defs>
+    <clipPath id="tech-scan-cyan-macos">
+      <rect x="0" y="13" width="101" height="4"/>
+      <rect x="0" y="25" width="101" height="2"/>
+    </clipPath>
+    <clipPath id="tech-scan-pink-macos">
+      <rect x="0" y="19" width="101" height="5"/>
+      <rect x="0" y="8" width="101" height="1.1"/>
+    </clipPath>
+    <clipPath id="tech-scan-white-macos">
+      <rect x="0" y="24" width="101" height="2.5"/>
+      <rect x="0" y="31" width="101" height="1.4"/>
+    </clipPath>
+  </defs>
+  <g class="module-animation" style="--module-period: 9.3s; --module-offset: -7.517s">
+    <g class="module-carrier">
+      <g id="tech-face-macos">
+        <path d="M8 2H92L99 9V27L92 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+        <path d="M2 15V8L8 2H17M84 34H92L99 27V21M40 8V28" fill="none" stroke="#858585"/>
+        <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+          <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+            <path d="M0.00,14.73L0.94,14.73L0.94,12.27L1.16,11.68 1.71,11.44L2.23,11.63 2.42,12.16L2.42,14.73L3.34,14.73L3.34,12.25L3.55,11.66 4.10,11.44L4.63,11.64 4.82,12.21L4.82,14.73L5.76,14.73L5.76,11.98L5.40,11.01 4.45,10.64L3.68,10.86 3.21,11.45L3.18,11.45L2.78,10.85 2.06,10.64L1.35,10.86 0.92,11.41L0.90,11.41L0.90,10.72L0.00,10.72L0.00,14.73L0.00,14.73ZM7.82,14.08L7.33,13.94 7.14,13.54L7.33,13.16 7.85,12.99L8.78,12.93L8.78,13.24L8.50,13.84 7.82,14.08L7.82,14.08ZM7.54,14.79L8.27,14.60 8.78,14.09L8.80,14.09L8.80,14.73L9.71,14.73L9.71,11.97L9.26,11.00 8.07,10.64L6.85,11.00 6.37,11.92L7.24,11.92L7.49,11.52 8.03,11.37L8.58,11.55 8.78,12.04L8.78,12.32L7.72,12.38L6.59,12.74 6.20,13.58L6.58,14.46 7.54,14.79L7.54,14.79ZM13.84,12.15L13.32,11.08 12.06,10.64L11.05,10.89 10.38,11.61 10.14,12.72L10.38,13.84 11.05,14.56 12.07,14.81L13.31,14.40 13.84,13.32L12.96,13.32L12.67,13.85 12.08,14.05L11.37,13.70 11.10,12.72L11.37,11.75 12.08,11.40L12.67,11.61 12.95,12.15L13.84,12.15L13.84,12.15ZM16.75,9.18L15.67,9.38 14.86,9.94 14.34,10.83 14.16,12.00L14.48,13.50 15.37,14.47 16.75,14.82L18.12,14.47 19.01,13.50 19.33,12.00L19.01,10.50 18.12,9.53 16.75,9.18L16.75,9.18ZM16.75,10.01L17.91,10.55 18.34,12.00L17.91,13.45 16.75,13.99L15.59,13.45 15.16,12.00L15.59,10.55 16.75,10.01ZM19.73,13.19L20.02,14.06 20.75,14.62 21.85,14.82L22.99,14.61 23.74,14.03 24.00,13.13L23.63,12.16 22.42,11.61L21.80,11.46L21.07,11.18 20.85,10.73L21.14,10.18 21.88,9.98L22.65,10.19 22.98,10.79L23.91,10.79L23.34,9.63 21.89,9.18L20.84,9.39 20.12,9.95 19.86,10.80L20.23,11.76 21.34,12.30L22.05,12.46L22.79,12.77 23.02,13.25L22.71,13.80 21.90,14.02L21.06,13.80 20.67,13.19L19.73,13.19L19.73,13.19Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+          </svg>
+        </svg>
+        <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">macOS</text>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-cyan-macos)">
+        <use href="#tech-face-macos" filter="url(#tech-rgb-cyan)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-pink-macos)">
+        <use href="#tech-face-macos" filter="url(#tech-rgb-pink)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-white-macos)">
+        <use href="#tech-face-macos" filter="url(#tech-rgb-white)"/>
+      </g>
+    </g>
+  </g>
+</svg>

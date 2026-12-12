@@ -1,0 +1,822 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="449" viewBox="0 0 1080 449" role="img" aria-labelledby="title desc">
+  <title id="title">CEREALYT</title>
+  <desc id="desc">A 404 sequence assembles into the CEREALYT stencil logo, then slides apart in diagonal segments. Development and automation.</desc>
+  <defs>
+    <g id="digit-four">
+      <path id="digit-four-0" d="M2 57 57 2H95L2 95Z"/>
+      <path id="digit-four-1" d="M2 119 26 95H44V119Z"/>
+      <path id="digit-four-2" d="M59 75 85 49V95H98V119H85V149H59Z"/>
+    </g>
+    <g id="digit-zero">
+      <path id="digit-zero-0" d="M2 49 49 2H107L77 32H61L2 91Z"/>
+      <path id="digit-zero-1" d="M87 49 113 23V89L87 115Z"/>
+      <path id="digit-zero-2" d="M2 107 28 81V126L2 151Z"/>
+      <path id="digit-zero-3" d="M55 120H70L113 77V108L70 151H25Z"/>
+    </g>
+    <g id="digits">
+      <use href="#digit-four" x="0"/>
+      <use href="#digit-zero" x="121"/>
+      <use href="#digit-four" x="255"/>
+    </g>
+    <path id="glyph-0" d="M22 0H83V21H29L21 29V87L29 95H83V116H22L0 94V22Z"/>
+    <path id="glyph-1" d="M0 0H82V21H21V46H68V67H21V95H82V116H0Z"/>
+    <path id="glyph-2" d="M0 0H63L82 19V54L64 72L85 116H60L40 74H21V116H0ZM21 21V53H53L61 45V28L54 21Z"/>
+    <path id="glyph-3" d="M0 0H82V21H21V46H68V67H21V95H82V116H0Z"/>
+    <path id="glyph-4" d="M24 0H61L85 116H63L58 91H26L21 116H0ZM30 71H54L43 21H41Z"/>
+    <path id="glyph-5" d="M0 0H22V95H83V116H0Z"/>
+    <path id="glyph-6" d="M0 0H24L42 38L60 0H84L53 61V116H31V61Z"/>
+    <path id="glyph-7" d="M0 0H84V22H53V116H31V22H0Z"/>
+    <clipPath id="piece-0-0">
+      <polygon points="-2,-2 72,-2 -2,72"/>
+    </clipPath>
+    <clipPath id="piece-0-1">
+      <polygon points="83,-2 87,-2 87,53 22,118 -2,118 -2,83"/>
+    </clipPath>
+    <clipPath id="piece-0-2">
+      <polygon points="87,64 87,118 33,118"/>
+    </clipPath>
+    <clipPath id="piece-1-0">
+      <polygon points="-2,-2 54,-2 -2,54"/>
+    </clipPath>
+    <clipPath id="piece-1-1">
+      <polygon points="65,-2 87,-2 87,34 3,118 -2,118 -2,65"/>
+    </clipPath>
+    <clipPath id="piece-1-2">
+      <polygon points="87,45 87,118 14,118"/>
+    </clipPath>
+    <clipPath id="piece-2-0">
+      <polygon points="-2,-2 78,-2 -2,78"/>
+    </clipPath>
+    <clipPath id="piece-2-1">
+      <polygon points="87,0 87,56 25,118 -2,118 -2,89"/>
+    </clipPath>
+    <clipPath id="piece-2-2">
+      <polygon points="87,67 87,118 36.00000000000001,118"/>
+    </clipPath>
+    <clipPath id="piece-3-0">
+      <polygon points="-2,-2 73,-2 -2,73"/>
+    </clipPath>
+    <clipPath id="piece-3-1">
+      <polygon points="84,-2 87,-2 87,48 17,118 -2,118 -2,84"/>
+    </clipPath>
+    <clipPath id="piece-3-2">
+      <polygon points="87,59 87,118 28.000000000000007,118"/>
+    </clipPath>
+    <clipPath id="piece-4-0">
+      <polygon points="-2,-2 73,-2 -2,73"/>
+    </clipPath>
+    <clipPath id="piece-4-1">
+      <polygon points="84,-2 87,-2 87,55 24.000000000000007,118 -2,118 -2,84"/>
+    </clipPath>
+    <clipPath id="piece-4-2">
+      <polygon points="87,66 87,118 35,118"/>
+    </clipPath>
+    <clipPath id="piece-5-0">
+      <polygon points="-2,-2 60,-2 -2,60"/>
+    </clipPath>
+    <clipPath id="piece-5-1">
+      <polygon points="71,-2 87,-2 87,38 7,118 -2,118 -2,71"/>
+    </clipPath>
+    <clipPath id="piece-5-2">
+      <polygon points="87,49 87,118 18,118"/>
+    </clipPath>
+    <clipPath id="piece-6-0">
+      <polygon points="-2,-2 71,-2 -2,71"/>
+    </clipPath>
+    <clipPath id="piece-6-1">
+      <polygon points="82,-2 87,-2 87,49 18,118 -2,118 -2,82"/>
+    </clipPath>
+    <clipPath id="piece-6-2">
+      <polygon points="87,60.00000000000001 87,118 29,118"/>
+    </clipPath>
+    <clipPath id="piece-7-0">
+      <polygon points="-2,-2 50,-2 -2,50"/>
+    </clipPath>
+    <clipPath id="piece-7-1">
+      <polygon points="60.99999999999999,-2 87,-2 87,20 -2,109 -2,61"/>
+    </clipPath>
+    <clipPath id="piece-7-2">
+      <polygon points="87,31 87,118 0,118"/>
+    </clipPath>
+    <clipPath id="intro-area">
+      <rect x="50" y="16" width="980" height="350"/>
+    </clipPath>
+    <clipPath id="word-area">
+      <rect x="120" y="57" width="840" height="214"/>
+    </clipPath>
+  </defs>
+  <style>
+    .intro, .line-preview, .exit-traces, .status-scan { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .intro, .line-preview, .outline-tail, .status, .status-scan, .digit-piece, .word-piece, .hud, .hud-late, .exit-traces {
+        animation-duration: 5.883333s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+      }
+      .first-four, .second-four { animation-name: four; animation-timing-function: steps(1, end); }
+      .second-four { animation-delay: .4s; }
+      .single-zero { animation-name: single-zero; animation-timing-function: steps(1, end); }
+      .whole-404 { animation-name: whole-404; transform-origin: 540px 150px; animation-timing-function: steps(1, end); }
+      .frame-404 { animation-name: frame-404; transform-origin: 540px 150px; animation-timing-function: steps(1, end); }
+      .line-preview { animation-name: outline-word; }
+      .outline-tail { animation-name: outline-tail; }
+      .status-scan { animation-name: status-scan; transform-origin: left center; transform-box: fill-box; }
+      .status { animation-name: status; }
+      .hud { animation-name: hud; }
+      .hud-late { animation-name: hud-late; }
+      .exit-traces { animation-name: exit-traces; }
+      @keyframes four {
+        0% { opacity: 0; }
+        4.5382% { opacity: 1; transform: translate(7px, -6px); }
+        4.8102% { opacity: 1; transform: translate(2px, -3px); }
+        6.238% { opacity: 1; transform: translate(-3px, 0px); }
+        7.3598% { opacity: 1; transform: translate(-2px, 0px); }
+        7.9377%, 100% { opacity: 0; }
+      }
+      @keyframes single-zero {
+        0% { opacity: 0; }
+        7.9377% { opacity: 1; transform: translate(0px, -4px); }
+        8.2096% { opacity: 1; transform: translate(0px, -2px); }
+        9.6374% { opacity: 1; transform: translate(0px, 0px); }
+        11.3371%, 100% { opacity: 0; }
+      }
+      .digit-upper { animation-name: digit-upper; }
+      @keyframes digit-upper {
+        0%, 21.3314% { opacity: 1; transform: translate(0px, 0px); }
+        23.5241% { opacity: 1; }
+        24.289%, 100% { opacity: 0; transform: translate(51px, -15px); }
+      }
+      .digit-lower { animation-name: digit-lower; }
+      @keyframes digit-lower {
+        0%, 22.0793% { opacity: 1; transform: translate(0px, 0px); }
+        23.83% { opacity: 1; }
+        24.5949%, 100% { opacity: 0; transform: translate(-49px, 40px); }
+      }
+      .digit-middle-left { animation-name: digit-middle-left; }
+      @keyframes digit-middle-left {
+        0%, 21.6544% { opacity: 1; transform: translate(0px, 0px); }
+        23.4391% { opacity: 1; }
+        24.204%, 100% { opacity: 0; transform: translate(-77px, -8px); }
+      }
+      .digit-middle-right { animation-name: digit-middle-right; }
+      @keyframes digit-middle-right {
+        0%, 21.6884% { opacity: 1; transform: translate(0px, 0px); }
+        23.779% { opacity: 1; }
+        24.5439%, 100% { opacity: 0; transform: translate(77px, 12px); }
+      }
+      @keyframes whole-404 {
+        0% { opacity: 0; }
+        14.7365% { opacity: 1; transform: scale(.975); }
+        16.4363% { opacity: 1; transform: scale(1); }
+        18.136% { opacity: 1; transform: scale(1.008); }
+        19.8357% { opacity: 1; transform: scale(.991); }
+        21.5354% { opacity: 1; transform: scale(.971); }
+        21.8074% { opacity: 1; transform: scale(.950); }
+        24.6459%, 100% { opacity: 0; }
+      }
+      @keyframes frame-404 {
+        0% { opacity: 0; }
+        14.7365% { opacity: .67; transform: scale(1.09); }
+        16.4363% { opacity: .48; transform: scale(1.113); }
+        17.5581% { opacity: .31; transform: scale(1.118); }
+        19.5467%, 100% { opacity: 0; }
+      }
+      @keyframes outline-word {
+        0%, 25.0708% { opacity: 0; }
+        25.2068% { opacity: .49; }
+        27.7564% { opacity: .44; }
+        28.6062% { opacity: .03; }
+        29.4561%, 83.966% { opacity: 0; }
+        84.4249% { opacity: .34; }
+        84.8499% { opacity: .26; }
+        85.2748% { opacity: .05; }
+        86.1246% { opacity: .34; }
+        86.6856%, 100% { opacity: 0; }
+      }
+      @keyframes outline-tail {
+        0%, 26.3456% { opacity: 0; }
+        26.6346% { opacity: .42; }
+        28.0453% { opacity: .42; }
+        28.6062% { opacity: .03; }
+        29.4561%, 83.4561% { opacity: 0; }
+        84.4249% { opacity: .29; }
+        85.2748% { opacity: .16; }
+        85.8357% { opacity: .31; }
+        86.6856%, 100% { opacity: 0; }
+      }
+      @keyframes status-scan {
+        0%, 22.8272% { opacity: 0; transform: scaleX(.19); }
+        22.9462% { opacity: 1; transform: scaleX(.19); }
+        24.9348% { opacity: 1; transform: translate(27px, 4px) scaleX(.51); }
+        26.1756%, 100% { opacity: 0; transform: translate(27px, 4px) scaleX(.51); }
+      }
+      @keyframes status {
+        0%, 25.67% { opacity: 0; }
+        28.56%, 88.73% { opacity: 1; }
+        92.64%, 100% { opacity: 0; }
+      }
+      @keyframes hud {
+        0%, 32.47% { opacity: 0; }
+        41.14%, 89.41% { opacity: 1; }
+        96.55%, 100% { opacity: 0; }
+      }
+      @keyframes hud-late {
+        0%, 38.76% { opacity: 0; }
+        48.61%, 89.07% { opacity: 1; }
+        94.68%, 100% { opacity: 0; }
+      }
+      @keyframes exit-traces {
+        0%, 82.95% { opacity: 0; }
+        85.33% { opacity: .78; }
+        87.88% { opacity: .3; }
+        89.24%, 100% { opacity: 0; }
+      }
+      .piece-0-0 { animation-name: piece-0-0; }
+      @keyframes piece-0-0 {
+        0%, 28.5552% { opacity: 0; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        28.7592% { opacity: 1; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        29.4391%, 85.1953% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        87.2953% { opacity: 1; }
+        88.0453%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-53px, -35px); }
+      }
+      .piece-0-1 { animation-name: piece-0-1; }
+      @keyframes piece-0-1 {
+        0%, 30.9348% { opacity: 0; clip-path: polygon(-200px -200px, 285px -200px, -200px 285px) view-box; }
+        31.1388% { opacity: 1; clip-path: polygon(-200px -200px, 285px -200px, -200px 285px) view-box; }
+        31.9717%, 83.9105% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        86.3605% { opacity: 1; }
+        87.1105%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-68px, 13px); }
+      }
+      .piece-0-2 { animation-name: piece-0-2; }
+      @keyframes piece-0-2 {
+        0%, 29.4901% { opacity: 0; clip-path: polygon(-200px -200px, 355px -200px, -200px 355px) view-box; }
+        29.6941% { opacity: 1; clip-path: polygon(-200px -200px, 355px -200px, -200px 355px) view-box; }
+        30.6799%, 85.7173% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        87.5673% { opacity: 1; }
+        88.3173% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(32px, 41px); }
+        88.6742% { opacity: .85; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(32px, 41px); }
+        89.4051% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(38px, 49px); }
+      }
+      .piece-1-0 { animation-name: piece-1-0; }
+      @keyframes piece-1-0 {
+        0%, 28.7252% { opacity: 0; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        28.9292% { opacity: 1; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        29.6091%, 80.0962% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        82.1962% { opacity: 1; }
+        82.9462%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-46px, -35px); }
+      }
+      .piece-1-1 { animation-name: piece-1-1; }
+      @keyframes piece-1-1 {
+        0%, 31.2748% { opacity: 0; clip-path: polygon(-200px -200px, 267px -200px, -200px 267px) view-box; }
+        31.4788% { opacity: 1; clip-path: polygon(-200px -200px, 267px -200px, -200px 267px) view-box; }
+        32.3116%, 84.5054% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        86.9554% { opacity: 1; }
+        87.7054%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(61px, -12px); }
+      }
+      .piece-1-2 { animation-name: piece-1-2; }
+      @keyframes piece-1-2 {
+        0%, 29.745% { opacity: 0; clip-path: polygon(-200px -200px, 336px -200px, -200px 336px) view-box; }
+        29.949% { opacity: 1; clip-path: polygon(-200px -200px, 336px -200px, -200px 336px) view-box; }
+        30.9348%, 82.7258% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        84.5758% { opacity: 1; }
+        85.3258%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(39px, 41px); }
+      }
+      .piece-2-0 { animation-name: piece-2-0; }
+      @keyframes piece-2-0 {
+        0%, 27.5354% { opacity: 0; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        27.7394% { opacity: 1; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        28.4193%, 80.7761% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        82.8761% { opacity: 1; }
+        83.6261%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-39px, -35px); }
+      }
+      .piece-2-1 { animation-name: piece-2-1; }
+      @keyframes piece-2-1 {
+        0%, 31.6147% { opacity: 0; clip-path: polygon(-200px -200px, 291px -200px, -200px 291px) view-box; }
+        31.8187% { opacity: 1; clip-path: polygon(-200px -200px, 291px -200px, -200px 291px) view-box; }
+        32.6516%, 81.6159% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        84.0659% { opacity: 1; }
+        84.8159% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-54px, 13px); }
+        86.7195% { opacity: .85; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-54px, 13px); }
+        87.7054% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-65px, 16px); }
+      }
+      .piece-2-2 { animation-name: piece-2-2; }
+      @keyframes piece-2-2 {
+        0%, 29.745% { opacity: 0; clip-path: polygon(-200px -200px, 358px -200px, -200px 358px) view-box; }
+        29.949% { opacity: 1; clip-path: polygon(-200px -200px, 358px -200px, -200px 358px) view-box; }
+        30.9348%, 84.0856% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        85.9356% { opacity: 1; }
+        86.6856%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(46px, 41px); }
+      }
+      .piece-3-0 { animation-name: piece-3-0; }
+      @keyframes piece-3-0 {
+        0%, 31.9547% { opacity: 0; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        32.1586% { opacity: 1; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        32.8385%, 80.6061% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        82.7061% { opacity: 1; }
+        83.4561%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-53px, -35px); }
+      }
+      .piece-3-1 { animation-name: piece-3-1; }
+      @keyframes piece-3-1 {
+        0%, 34.9292% { opacity: 0; clip-path: polygon(-200px -200px, 286px -200px, -200px 286px) view-box; }
+        35.1331% { opacity: 1; clip-path: polygon(-200px -200px, 286px -200px, -200px 286px) view-box; }
+        35.966%, 82.3807% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        84.8307% { opacity: 1; }
+        85.5807%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(54px, -12px); }
+      }
+      .piece-3-2 { animation-name: piece-3-2; }
+      @keyframes piece-3-2 {
+        0%, 36.034% { opacity: 0; clip-path: polygon(-200px -200px, 350px -200px, -200px 350px) view-box; }
+        36.238% { opacity: 1; clip-path: polygon(-200px -200px, 350px -200px, -200px 350px) view-box; }
+        37.2238%, 82.2159% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        84.0659% { opacity: 1; }
+        84.8159%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(32px, 41px); }
+      }
+      .piece-4-0 { animation-name: piece-4-0; }
+      @keyframes piece-4-0 {
+        0%, 34.5892% { opacity: 0; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        34.7932% { opacity: 1; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        35.4731%, 79.9262% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        82.0262% { opacity: 1; }
+        82.7762%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-46px, -35px); }
+      }
+      .piece-4-1 { animation-name: piece-4-1; }
+      @keyframes piece-4-1 {
+        0%, 36.5439% { opacity: 0; clip-path: polygon(-200px -200px, 286px -200px, -200px 286px) view-box; }
+        36.7479% { opacity: 1; clip-path: polygon(-200px -200px, 286px -200px, -200px 286px) view-box; }
+        37.5807%, 82.4657% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        84.9157% { opacity: 1; }
+        85.6657%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-61px, 13px); }
+      }
+      .piece-4-2 { animation-name: piece-4-2; }
+      @keyframes piece-4-2 {
+        0%, 36.8839% { opacity: 0; clip-path: polygon(-200px -200px, 357px -200px, -200px 357px) view-box; }
+        37.0878% { opacity: 1; clip-path: polygon(-200px -200px, 357px -200px, -200px 357px) view-box; }
+        38.0737%, 81.5360% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        83.3860% { opacity: 1; }
+        84.136%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(39px, 41px); }
+      }
+      .piece-5-0 { animation-name: piece-5-0; }
+      @keyframes piece-5-0 {
+        0%, 36.204% { opacity: 0; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        36.4079% { opacity: 1; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        37.0878%, 80.9460% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        83.0460% { opacity: 1; }
+        83.796%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-39px, -35px); }
+      }
+      .piece-5-1 { animation-name: piece-5-1; }
+      @keyframes piece-5-1 {
+        0%, 37.6487% { opacity: 0; clip-path: polygon(-200px -200px, 273px -200px, -200px 273px) view-box; }
+        37.8527% { opacity: 1; clip-path: polygon(-200px -200px, 273px -200px, -200px 273px) view-box; }
+        38.6856%, 81.4459% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        83.8959% { opacity: 1; }
+        84.6459%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(68px, -12px); }
+      }
+      .piece-5-2 { animation-name: piece-5-2; }
+      @keyframes piece-5-2 {
+        0%, 36.7139% { opacity: 0; clip-path: polygon(-200px -200px, 340px -200px, -200px 340px) view-box; }
+        36.9178% { opacity: 1; clip-path: polygon(-200px -200px, 340px -200px, -200px 340px) view-box; }
+        37.9037%, 82.7258% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        84.5758% { opacity: 1; }
+        85.3258%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(46px, 41px); }
+      }
+      .piece-6-0 { animation-name: piece-6-0; }
+      @keyframes piece-6-0 {
+        0%, 37.3938% { opacity: 0; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        37.5977% { opacity: 1; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        38.2776%, 84.6004% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        86.7004% { opacity: 1; }
+        87.4504%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-53px, -35px); }
+      }
+      .piece-6-1 { animation-name: piece-6-1; }
+      @keyframes piece-6-1 {
+        0%, 38.9235% { opacity: 0; clip-path: polygon(-200px -200px, 284px -200px, -200px 284px) view-box; }
+        39.1275% { opacity: 1; clip-path: polygon(-200px -200px, 284px -200px, -200px 284px) view-box; }
+        39.9603%, 85.7122% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        88.1622% { opacity: 1; }
+        88.9122% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-68px, 13px); }
+        89.2691% { opacity: .85; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-68px, 13px); }
+        89.915% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-82px, 16px); }
+      }
+      .piece-6-2 { animation-name: piece-6-2; }
+      @keyframes piece-6-2 {
+        0%, 38.0737% { opacity: 0; clip-path: polygon(-200px -200px, 351px -200px, -200px 351px) view-box; }
+        38.2776% { opacity: 1; clip-path: polygon(-200px -200px, 351px -200px, -200px 351px) view-box; }
+        39.2635%, 85.4453% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        87.2953% { opacity: 1; }
+        88.0453%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(32px, 41px); }
+      }
+      .piece-7-0 { animation-name: piece-7-0; }
+      @keyframes piece-7-0 {
+        0%, 37.5637% { opacity: 0; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        37.7677% { opacity: 1; clip-path: polygon(-200px -200px, 200px -200px, -200px 200px) view-box; }
+        38.4476%, 84.4305% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        86.5305% { opacity: 1; }
+        87.2805%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(-46px, -35px); }
+      }
+      .piece-7-1 { animation-name: piece-7-1; }
+      @keyframes piece-7-1 {
+        0%, 39.4334% { opacity: 0; clip-path: polygon(-200px -200px, 263px -200px, -200px 263px) view-box; }
+        39.6374% { opacity: 1; clip-path: polygon(-200px -200px, 263px -200px, -200px 263px) view-box; }
+        40.4703%, 85.1853% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        87.6353% { opacity: 1; }
+        88.3853%, 100% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(61px, -12px); }
+      }
+      .piece-7-2 { animation-name: piece-7-2; }
+      @keyframes piece-7-2 {
+        0%, 38.5836% { opacity: 0; clip-path: polygon(-200px -200px, 322px -200px, -200px 322px) view-box; }
+        38.7875% { opacity: 1; clip-path: polygon(-200px -200px, 322px -200px, -200px 322px) view-box; }
+        39.7734%, 86.9921% { opacity: 1; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(0px, 0px); }
+        88.8421% { opacity: 1; }
+        89.5921% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(39px, 41px); }
+        89.949% { opacity: .85; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(39px, 41px); }
+        90.6119% { opacity: 0; clip-path: polygon(-200px -200px, 410px -200px, -200px 410px) view-box; transform: translate(47px, 49px); }
+      }
+    }
+  </style>
+  <path d="M34 9H373L386 22H694L707 9H1046L1071 34V415L1046 440H34L9 415V34Z" fill="#000"/>
+  <g fill="none" stroke="#fff" aria-hidden="true">
+    <path d="M34 9H373L386 22H694L707 9H1046L1071 34V415L1046 440H34L9 415V34Z" stroke-opacity=".22"/>
+    <path d="M9 62V34L34 9H77M1003 9H1046L1071 34V62M1071 387V415L1046 440H1003M77 440H34L9 415V387" stroke-width="1.6" stroke-opacity=".77"/>
+    <path d="M525 24V28M535 24V30M545 24V30M555 24V28" stroke-opacity=".45"/>
+    <path d="M34 376H1046M348 393V423M705 393V423" stroke-opacity=".24"/>
+  </g>
+  <g fill="#fff" aria-hidden="true" clip-path="url(#intro-area)">
+    <g transform="translate(0 20)">
+      <g class="intro first-four">
+        <use href="#digit-four" transform="translate(474 49) scale(1.35)"/>
+      </g>
+      <g class="intro single-zero">
+        <use href="#digit-zero" transform="translate(463 49) scale(1.35)"/>
+      </g>
+      <g class="intro second-four">
+        <use href="#digit-four" transform="translate(474 49) scale(1.35)"/>
+      </g>
+      <g class="intro frame-404">
+        <use href="#digits" transform="translate(238 23) scale(1.71)" fill="none" stroke="#fff" stroke-width=".78" stroke-dasharray="19 4 3 4"/>
+      </g>
+      <g class="intro whole-404">
+        <g transform="translate(238 23) scale(1.71)">
+          <g transform="translate(0)">
+            <use class="digit-piece digit-upper" href="#digit-four-0"/>
+            <use class="digit-piece digit-lower" href="#digit-four-1"/>
+            <use class="digit-piece digit-middle-left" href="#digit-four-2"/>
+          </g>
+          <g transform="translate(121)">
+            <use class="digit-piece digit-upper" href="#digit-zero-0"/>
+            <use class="digit-piece digit-middle-right" href="#digit-zero-1"/>
+            <use class="digit-piece digit-middle-left" href="#digit-zero-2"/>
+            <use class="digit-piece digit-lower" href="#digit-zero-3"/>
+          </g>
+          <g transform="translate(255)">
+            <use class="digit-piece digit-upper" href="#digit-four-0"/>
+            <use class="digit-piece digit-lower" href="#digit-four-1"/>
+            <use class="digit-piece digit-middle-right" href="#digit-four-2"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(0 26)">
+    <g fill="#fff" font-family="monospace">
+      <text class="status" x="152" y="50" font-size="17" font-weight="bold" letter-spacing="1.1">STATUS 404</text>
+      <text class="hud-late" x="930" y="304" text-anchor="end" font-size="13" letter-spacing="1.4">DEVELOPMENT / AUTOMATION</text>
+      <rect class="status-scan" x="152" y="68" width="110" height="4"/>
+    </g>
+    <g class="hud" fill="none" stroke="#fff" stroke-width="1.2" aria-hidden="true">
+      <path d="M105 111V85H118M105 204V230H118M963 85H975V111M963 230H975V204" stroke-opacity=".73"/>
+      <path d="M108 122V144M108 172V194M972 122V144M972 172V194" stroke-opacity=".3"/>
+      <path d="M295 45H478M57 158H89M991 158H1023" stroke-opacity=".5"/>
+      <circle cx="290" cy="45" r="4" stroke-opacity=".76"/>
+      <path d="M487 45H537" stroke-dasharray="3 5" stroke-opacity=".53"/>
+      <rect x="105" y="155" width="6" height="6" stroke-opacity=".66"/>
+      <rect x="969" y="155" width="6" height="6" stroke-opacity=".66"/>
+    </g>
+    <g class="hud-late" fill="none" stroke="#fff" aria-hidden="true" stroke-opacity=".52">
+      <path d="M759 55H808L823 40H873M151 303H205L222 288H274"/>
+      <circle cx="875" cy="40" r="2.5"/>
+      <circle cx="149" cy="303" r="2.5"/>
+      <path d="M894 40h36M287 288h38" stroke-dasharray="2 7"/>
+    </g>
+    <g class="line-preview" clip-path="url(#word-area)" fill="none" stroke="#fff" stroke-width="1.05" stroke-dasharray="24 4 3 4" aria-hidden="true">
+      <g transform="translate(152 96)">
+        <use href="#glyph-0" clip-path="url(#piece-0-0)"/>
+        <use href="#glyph-0" clip-path="url(#piece-0-1)"/>
+        <use href="#glyph-0" clip-path="url(#piece-0-2)"/>
+      </g>
+      <g transform="translate(251 96)">
+        <use href="#glyph-1" clip-path="url(#piece-1-0)"/>
+        <use href="#glyph-1" clip-path="url(#piece-1-1)"/>
+        <use href="#glyph-1" clip-path="url(#piece-1-2)"/>
+      </g>
+      <g transform="translate(350 96)">
+        <use href="#glyph-2" clip-path="url(#piece-2-0)"/>
+        <use href="#glyph-2" clip-path="url(#piece-2-1)"/>
+        <use href="#glyph-2" clip-path="url(#piece-2-2)"/>
+      </g>
+      <g class="outline-tail" transform="translate(449 96)">
+        <use href="#glyph-3" clip-path="url(#piece-3-0)"/>
+        <use href="#glyph-3" clip-path="url(#piece-3-1)"/>
+        <use href="#glyph-3" clip-path="url(#piece-3-2)"/>
+      </g>
+      <g class="outline-tail" transform="translate(548 96)">
+        <use href="#glyph-4" clip-path="url(#piece-4-0)"/>
+        <use href="#glyph-4" clip-path="url(#piece-4-1)"/>
+        <use href="#glyph-4" clip-path="url(#piece-4-2)"/>
+      </g>
+      <g class="outline-tail" transform="translate(647 96)">
+        <use href="#glyph-5" clip-path="url(#piece-5-0)"/>
+        <use href="#glyph-5" clip-path="url(#piece-5-1)"/>
+        <use href="#glyph-5" clip-path="url(#piece-5-2)"/>
+      </g>
+      <g class="outline-tail" transform="translate(746 96)">
+        <use href="#glyph-6" clip-path="url(#piece-6-0)"/>
+        <use href="#glyph-6" clip-path="url(#piece-6-1)"/>
+        <use href="#glyph-6" clip-path="url(#piece-6-2)"/>
+      </g>
+      <g class="outline-tail" transform="translate(845 96)">
+        <use href="#glyph-7" clip-path="url(#piece-7-0)"/>
+        <use href="#glyph-7" clip-path="url(#piece-7-1)"/>
+        <use href="#glyph-7" clip-path="url(#piece-7-2)"/>
+      </g>
+    </g>
+    <g class="exit-traces" fill="none" stroke="#fff" stroke-width="1.1" aria-hidden="true">
+      <path d="M45 113h21l13 13h15M45 205h21l13-13h15M986 126h15l13-13h21M986 192h15l13 13h21"/>
+      <circle cx="46" cy="113" r="2"/>
+      <circle cx="46" cy="205" r="2"/>
+      <circle cx="1034" cy="113" r="2"/>
+      <circle cx="1034" cy="205" r="2"/>
+    </g>
+    <g fill="#fff" fill-rule="evenodd" clip-path="url(#word-area)">
+      <g transform="translate(152 96)" aria-hidden="true">
+        <g class="word-piece piece-0-0">
+          <use href="#glyph-0" clip-path="url(#piece-0-0)"/>
+        </g>
+        <g class="word-piece piece-0-1">
+          <use href="#glyph-0" clip-path="url(#piece-0-1)"/>
+        </g>
+        <g class="word-piece piece-0-2">
+          <use href="#glyph-0" clip-path="url(#piece-0-2)"/>
+        </g>
+      </g>
+      <g transform="translate(251 96)" aria-hidden="true">
+        <g class="word-piece piece-1-0">
+          <use href="#glyph-1" clip-path="url(#piece-1-0)"/>
+        </g>
+        <g class="word-piece piece-1-1">
+          <use href="#glyph-1" clip-path="url(#piece-1-1)"/>
+        </g>
+        <g class="word-piece piece-1-2">
+          <use href="#glyph-1" clip-path="url(#piece-1-2)"/>
+        </g>
+      </g>
+      <g transform="translate(350 96)" aria-hidden="true">
+        <g class="word-piece piece-2-0">
+          <use href="#glyph-2" clip-path="url(#piece-2-0)"/>
+        </g>
+        <g class="word-piece piece-2-1">
+          <use href="#glyph-2" clip-path="url(#piece-2-1)"/>
+        </g>
+        <g class="word-piece piece-2-2">
+          <use href="#glyph-2" clip-path="url(#piece-2-2)"/>
+        </g>
+      </g>
+      <g transform="translate(449 96)" aria-hidden="true">
+        <g class="word-piece piece-3-0">
+          <use href="#glyph-3" clip-path="url(#piece-3-0)"/>
+        </g>
+        <g class="word-piece piece-3-1">
+          <use href="#glyph-3" clip-path="url(#piece-3-1)"/>
+        </g>
+        <g class="word-piece piece-3-2">
+          <use href="#glyph-3" clip-path="url(#piece-3-2)"/>
+        </g>
+      </g>
+      <g transform="translate(548 96)" aria-hidden="true">
+        <g class="word-piece piece-4-0">
+          <use href="#glyph-4" clip-path="url(#piece-4-0)"/>
+        </g>
+        <g class="word-piece piece-4-1">
+          <use href="#glyph-4" clip-path="url(#piece-4-1)"/>
+        </g>
+        <g class="word-piece piece-4-2">
+          <use href="#glyph-4" clip-path="url(#piece-4-2)"/>
+        </g>
+      </g>
+      <g transform="translate(647 96)" aria-hidden="true">
+        <g class="word-piece piece-5-0">
+          <use href="#glyph-5" clip-path="url(#piece-5-0)"/>
+        </g>
+        <g class="word-piece piece-5-1">
+          <use href="#glyph-5" clip-path="url(#piece-5-1)"/>
+        </g>
+        <g class="word-piece piece-5-2">
+          <use href="#glyph-5" clip-path="url(#piece-5-2)"/>
+        </g>
+      </g>
+      <g transform="translate(746 96)" aria-hidden="true">
+        <g class="word-piece piece-6-0">
+          <use href="#glyph-6" clip-path="url(#piece-6-0)"/>
+        </g>
+        <g class="word-piece piece-6-1">
+          <use href="#glyph-6" clip-path="url(#piece-6-1)"/>
+        </g>
+        <g class="word-piece piece-6-2">
+          <use href="#glyph-6" clip-path="url(#piece-6-2)"/>
+        </g>
+      </g>
+      <g transform="translate(845 96)" aria-hidden="true">
+        <g class="word-piece piece-7-0">
+          <use href="#glyph-7" clip-path="url(#piece-7-0)"/>
+        </g>
+        <g class="word-piece piece-7-1">
+          <use href="#glyph-7" clip-path="url(#piece-7-1)"/>
+        </g>
+        <g class="word-piece piece-7-2">
+          <use href="#glyph-7" clip-path="url(#piece-7-2)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="activity-snapshot">
+    <g font-family="monospace" fill="#fff">
+      <text x="45" y="405" font-size="15" font-weight="700" letter-spacing="1.4">GITHUB SNAPSHOT</text>
+      <text x="45" y="425" font-size="12" fill="#adadad">12 DEC 2026</text>
+      <text x="372" y="418" font-size="24" font-weight="700">367</text>
+      <text x="486" y="416" font-size="14" letter-spacing=".7" fill="#d2d2d2">CONTRIBUTIONS / 365D</text>
+      <text x="729" y="418" font-size="25" font-weight="700">14D</text>
+      <text x="814" y="416" font-size="15" letter-spacing="1" fill="#d2d2d2">CURRENT STREAK</text>
+    </g>
+  </g>
+      <defs>
+    <filter id="marker-ragged" x="-23%" y="-23%" width="146%" height="146%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".37" numOctaves="2" seed="19" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="3.3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="marker-aura" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4.9"/>
+    </filter>
+    <clipPath id="marker-slice-top"><path d="M-18 29H180V54H-18ZM-18 79H180V85H-18Z"/></clipPath>
+    <clipPath id="marker-slice-bottom"><path d="M-18 57H180V68H-18ZM-18 100H180V119H-18Z"/></clipPath>
+    <clipPath id="marker-slice-white"><path d="M-18 68H180V72H-18ZM-18 123H180V129H-18Z"/></clipPath>
+    <g id="marker-lightning" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M98 12C87 23 50 60 31 78L78 72 57 132 134 57 88 63 114 15" stroke-width="10.5"/>
+      <path d="M98 19L39 75l52-9-26 56 63-61-42 7 21-45M24 91l21-6m88-44 14-8" stroke-width="3.6" opacity=".77"/>
+    </g>
+    <mask id="marker-zone-lightning" maskUnits="userSpaceOnUse" x="-28" y="-25" width="216" height="202">
+      <path class="mark-reveal" style="--marker-lag: -0.46s" pathLength="1" d="M98 12C87 23 50 60 31 78L78 72 57 132 134 57 88 63 114 15" fill="none" stroke="#fff"
+            stroke-linejoin="round" stroke-linecap="round" stroke-width="54"/>
+    </mask>
+    <g id="marker-cyan-cross" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M37 126C59 92 88 62 119 21M28 46c44 19 78 46 113 70" stroke-width="15"/>
+      <path d="M38 118c23-31 47-60 80-94M36 45l89 60m-16 4 22 12" stroke-width="3.6" opacity=".77"/>
+    </g>
+    <mask id="marker-zone-cyan-cross" maskUnits="userSpaceOnUse" x="-28" y="-25" width="216" height="202">
+      <path class="mark-reveal" style="--marker-lag: -0.18s" pathLength="1" d="M37 126C59 92 88 62 119 21M28 46c44 19 78 46 113 70" fill="none" stroke="#fff"
+            stroke-linejoin="round" stroke-linecap="round" stroke-width="54"/>
+    </mask>
+    <g id="marker-violet-ring" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M131 67C133 29 101 14 70 20 31 26 17 48 21 78 24 106 47 129 75 129 110 132 137 107 134 76L131 67Z" stroke-width="11"/>
+      <path d="M129 62c-10-29-29-40-60-36-29 4-44 22-43 51 2 26 21 47 52 47 24 1 50-20 50-44" stroke-width="3.6" opacity=".77"/>
+    </g>
+    <mask id="marker-zone-violet-ring" maskUnits="userSpaceOnUse" x="-28" y="-25" width="216" height="202">
+      <path class="mark-reveal" style="--marker-lag: 0s" pathLength="1" d="M131 67C133 29 101 14 70 20 31 26 17 48 21 78 24 106 47 129 75 129 110 132 137 107 134 76L131 67Z" fill="none" stroke="#fff"
+            stroke-linejoin="round" stroke-linecap="round" stroke-width="54"/>
+    </mask>
+  </defs>
+  <style>
+    .mark-tear { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .mark-reveal {
+        stroke-dasharray: 1;
+        animation: marker-draw 7.2s linear infinite both;
+        animation-delay: var(--marker-lag);
+      }
+      .mark-core {
+        animation: marker-body 7.2s steps(1,end) infinite both;
+        animation-delay: var(--marker-lag);
+      }
+      .mark-tear {
+        animation: marker-tear 7.2s steps(1,end) infinite both;
+        animation-delay: var(--marker-lag);
+      }
+      @keyframes marker-draw {
+        0%, 17% { stroke-dashoffset: 1.01; }
+        21% { stroke-dashoffset: .78; }
+        23% { stroke-dashoffset: .81; }
+        29% { stroke-dashoffset: .31; }
+        32% { stroke-dashoffset: .37; }
+        39%, 97% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 1.01; }
+      }
+      @keyframes marker-body {
+        0%, 17%, 96%, 100% { opacity: 0; transform: translate(0,0); }
+        18% { opacity: .86; transform: translate(0,0); }
+        23% { opacity: .76; transform: translate(-4px,2px); }
+        25% { opacity: 1; transform: translate(0,0); }
+        31% { opacity: .87; transform: translate(4px,-2px); }
+        34%, 78% { opacity: 1; transform: translate(0,0); }
+        81% { opacity: .55; transform: translate(5px,-2px); }
+        84% { opacity: 1; transform: translate(0,0); }
+        90% { opacity: .72; transform: translate(-5px,3px); }
+      }
+      @keyframes marker-tear {
+        0%, 25%, 34%, 47%, 85%, 95%, 100% { opacity: 0; }
+        23% { opacity: .8; transform: translate(14px,-4px); }
+        31% { opacity: .73; transform: translate(-10px,3px); }
+        45% { opacity: .49; transform: translate(6px,-2px); }
+        81% { opacity: .92; transform: translate(-15px,4px); }
+        90% { opacity: .63; transform: translate(10px,-3px); }
+      }
+    }
+  </style>
+  <g class="vector-overlays" aria-hidden="true" pointer-events="none">
+    <g transform="translate(4 179) scale(1.143750)" style="--marker-lag: -0.46s">
+      <g mask="url(#marker-zone-lightning)">
+        <g class="mark-core" color="#53f3ff">
+          <use href="#marker-lightning" filter="url(#marker-aura)" opacity=".9"/>
+          <use href="#marker-lightning" filter="url(#marker-ragged)"/>
+          <g fill="#53f3ff"><circle cx="108.8" cy="116.4" r="0.47" opacity="0.44"/><circle cx="135.4" cy="108.5" r="0.47" opacity="0.19"/><circle cx="18.8" cy="90.9" r="0.53" opacity="0.39"/><circle cx="127.3" cy="40.0" r="0.37" opacity="0.61"/><circle cx="14.9" cy="97.3" r="1.06" opacity="0.41"/><circle cx="111.5" cy="106.0" r="1.07" opacity="0.60"/><circle cx="113.3" cy="37.2" r="0.62" opacity="0.59"/><circle cx="14.2" cy="90.7" r="0.67" opacity="0.46"/><circle cx="124.1" cy="40.2" r="0.49" opacity="0.29"/><circle cx="111.8" cy="104.0" r="1.00" opacity="0.29"/><circle cx="22.0" cy="96.9" r="0.58" opacity="0.43"/><circle cx="132.1" cy="36.6" r="1.23" opacity="0.22"/><circle cx="25.9" cy="90.1" r="1.00" opacity="0.64"/><circle cx="131.3" cy="95.6" r="1.08" opacity="0.40"/><circle cx="33.4" cy="77.4" r="0.51" opacity="0.19"/><circle cx="43.7" cy="83.3" r="1.21" opacity="0.39"/><circle cx="14.1" cy="93.6" r="0.68" opacity="0.37"/><circle cx="112.1" cy="38.4" r="1.14" opacity="0.52"/><circle cx="135.4" cy="111.5" r="1.18" opacity="0.43"/><circle cx="107.8" cy="22.3" r="1.13" opacity="0.65"/><circle cx="117.4" cy="40.4" r="1.18" opacity="0.18"/><circle cx="113.1" cy="96.6" r="0.89" opacity="0.38"/><circle cx="29.2" cy="100.5" r="0.72" opacity="0.31"/><circle cx="127.8" cy="39.6" r="0.91" opacity="0.43"/><circle cx="105.2" cy="96.1" r="1.18" opacity="0.61"/><circle cx="116.9" cy="95.2" r="0.81" opacity="0.42"/><circle cx="117.3" cy="115.9" r="1.16" opacity="0.45"/><circle cx="19.9" cy="96.8" r="0.64" opacity="0.58"/></g>
+        </g>
+        <g class="mark-tear">
+          <use href="#marker-lightning" clip-path="url(#marker-slice-top)" color="#53f3ff" x="8"/>
+          <use href="#marker-lightning" clip-path="url(#marker-slice-bottom)" color="#ff30ad" x="-10" y="3"/>
+          <use href="#marker-lightning" clip-path="url(#marker-slice-white)" color="#fff" x="4" y="-2"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(853 3) scale(1.068750)" style="--marker-lag: -0.18s">
+      <g mask="url(#marker-zone-cyan-cross)">
+        <g class="mark-core" color="#53f3ff">
+          <use href="#marker-cyan-cross" filter="url(#marker-aura)" opacity=".9"/>
+          <use href="#marker-cyan-cross" filter="url(#marker-ragged)"/>
+          <g fill="#53f3ff"><circle cx="129.9" cy="103.4" r="0.41" opacity="0.37"/><circle cx="112.0" cy="109.2" r="0.53" opacity="0.55"/><circle cx="127.4" cy="27.5" r="0.49" opacity="0.60"/><circle cx="135.4" cy="113.8" r="0.62" opacity="0.26"/><circle cx="128.8" cy="31.1" r="0.64" opacity="0.23"/><circle cx="122.0" cy="33.6" r="0.86" opacity="0.55"/><circle cx="20.9" cy="85.7" r="0.51" opacity="0.63"/><circle cx="134.4" cy="110.3" r="1.08" opacity="0.23"/><circle cx="121.5" cy="104.5" r="1.18" opacity="0.34"/><circle cx="107.0" cy="96.5" r="1.00" opacity="0.62"/><circle cx="126.2" cy="36.9" r="0.85" opacity="0.20"/><circle cx="115.6" cy="115.5" r="1.01" opacity="0.47"/><circle cx="111.9" cy="102.4" r="1.01" opacity="0.64"/><circle cx="123.0" cy="22.2" r="0.87" opacity="0.56"/><circle cx="120.2" cy="40.2" r="0.37" opacity="0.54"/><circle cx="126.0" cy="35.1" r="0.52" opacity="0.48"/><circle cx="14.3" cy="92.5" r="0.98" opacity="0.48"/><circle cx="118.0" cy="33.1" r="0.40" opacity="0.45"/><circle cx="33.1" cy="99.9" r="1.01" opacity="0.52"/><circle cx="23.2" cy="86.7" r="0.46" opacity="0.16"/><circle cx="115.5" cy="104.4" r="0.49" opacity="0.31"/><circle cx="33.4" cy="77.4" r="0.57" opacity="0.49"/><circle cx="114.6" cy="19.5" r="0.71" opacity="0.50"/><circle cx="112.7" cy="25.3" r="0.57" opacity="0.51"/><circle cx="42.2" cy="85.3" r="1.18" opacity="0.41"/><circle cx="119.8" cy="40.6" r="0.85" opacity="0.63"/><circle cx="25.4" cy="78.0" r="1.02" opacity="0.18"/><circle cx="36.2" cy="90.0" r="0.75" opacity="0.38"/></g>
+        </g>
+        <g class="mark-tear">
+          <use href="#marker-cyan-cross" clip-path="url(#marker-slice-top)" color="#53f3ff" x="8"/>
+          <use href="#marker-cyan-cross" clip-path="url(#marker-slice-bottom)" color="#ff30ad" x="-10" y="3"/>
+          <use href="#marker-cyan-cross" clip-path="url(#marker-slice-white)" color="#fff" x="4" y="-2"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(346 344) scale(0.675000)" style="--marker-lag: 0s">
+      <g mask="url(#marker-zone-violet-ring)">
+        <g class="mark-core" color="#af4dff">
+          <use href="#marker-violet-ring" filter="url(#marker-aura)" opacity=".9"/>
+          <use href="#marker-violet-ring" filter="url(#marker-ragged)"/>
+          <g fill="#af4dff"><circle cx="117.4" cy="35.8" r="1.15" opacity="0.44"/><circle cx="137.1" cy="117.8" r="1.02" opacity="0.46"/><circle cx="123.8" cy="30.5" r="0.70" opacity="0.22"/><circle cx="114.4" cy="99.0" r="1.02" opacity="0.32"/><circle cx="109.9" cy="104.9" r="0.84" opacity="0.56"/><circle cx="14.7" cy="83.7" r="1.01" opacity="0.56"/><circle cx="128.4" cy="26.5" r="0.67" opacity="0.61"/><circle cx="135.9" cy="114.9" r="0.89" opacity="0.29"/><circle cx="117.4" cy="34.2" r="1.18" opacity="0.38"/><circle cx="121.9" cy="37.9" r="0.39" opacity="0.35"/><circle cx="121.4" cy="41.9" r="1.16" opacity="0.59"/><circle cx="113.1" cy="108.5" r="0.37" opacity="0.53"/><circle cx="21.5" cy="93.7" r="0.75" opacity="0.39"/><circle cx="26.3" cy="80.3" r="0.87" opacity="0.56"/><circle cx="121.7" cy="20.4" r="0.94" opacity="0.59"/><circle cx="117.0" cy="112.7" r="0.69" opacity="0.63"/><circle cx="109.9" cy="26.4" r="0.91" opacity="0.28"/><circle cx="116.9" cy="33.6" r="1.22" opacity="0.57"/><circle cx="14.3" cy="100.6" r="1.10" opacity="0.34"/><circle cx="124.9" cy="99.8" r="0.95" opacity="0.47"/><circle cx="105.3" cy="38.4" r="0.52" opacity="0.53"/><circle cx="127.5" cy="41.7" r="0.52" opacity="0.41"/><circle cx="122.0" cy="110.8" r="0.40" opacity="0.23"/><circle cx="40.8" cy="82.7" r="0.82" opacity="0.35"/><circle cx="28.3" cy="92.8" r="0.50" opacity="0.37"/><circle cx="114.9" cy="32.2" r="0.82" opacity="0.65"/><circle cx="27.9" cy="86.2" r="0.65" opacity="0.35"/><circle cx="101.6" cy="22.8" r="0.99" opacity="0.31"/></g>
+        </g>
+        <g class="mark-tear">
+          <use href="#marker-violet-ring" clip-path="url(#marker-slice-top)" color="#53f3ff" x="8"/>
+          <use href="#marker-violet-ring" clip-path="url(#marker-slice-bottom)" color="#ff30ad" x="-10" y="3"/>
+          <use href="#marker-violet-ring" clip-path="url(#marker-slice-white)" color="#fff" x="4" y="-2"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <style>
+    .relay-pulse { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .relay-pulse {
+        animation-duration: 16s;
+        animation-delay: calc(var(--relay-phase) + var(--relay-gap));
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .relay-cyan { animation-name: relay-cyan; }
+      .relay-pink { animation-name: relay-pink; }
+      .relay-white { animation-name: relay-white; }
+      @keyframes relay-cyan {
+        0%, 2.55%, 6.3%, 100% { opacity: 0; }
+        1% { opacity: .88; transform: translateX(-6px); }
+        1.85% { opacity: .65; transform: translateX(4px); }
+        4.1% { opacity: .82; transform: translateX(2px); }
+        5.4% { opacity: .38; transform: translateX(-2px); }
+      }
+      @keyframes relay-pink {
+        0%, 3.1%, 6.75%, 100% { opacity: 0; }
+        1.45% { opacity: .92; transform: translateX(6px); }
+        2.45% { opacity: .58; transform: translateX(-4px); }
+        4.65% { opacity: .8; transform: translateX(-3px); }
+        5.9% { opacity: .42; transform: translateX(3px); }
+      }
+      @keyframes relay-white {
+        0%, 2.63%, 5.9%, 100% { opacity: 0; }
+        2.2% { opacity: .97; transform: translateX(-1px); }
+        5.1% { opacity: .92; transform: translateX(4px); }
+      }
+    }
+  </style>
+  <g class="relay-overlay" style="--relay-phase: 0.08s" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0s" d="M74 69h62m7 0h21" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0s" d="M93 73h40m7 0h15" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0s" d="M113 65h29" stroke="#ffffff"/>
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0.21s" d="M630 45h92l15-11h107" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0.21s" d="M676 49h57l12-10h72" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0.21s" d="M721 42h25m9-5h34" stroke="#ffffff"/>
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0.48s" d="M1002 341v48l-25 29h-64" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0.48s" d="M1007 372v21l-24 28h-43" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0.48s" d="M944 424h26" stroke="#ffffff"/>
+  </g>
+</svg>

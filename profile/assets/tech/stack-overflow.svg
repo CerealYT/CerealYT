@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="175" height="36" viewBox="0 0 175 36" role="img" aria-label="Stack Overflow">
+  <style>
+    .module-ghost { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .module-carrier, .module-ghost {
+        animation-duration: var(--module-period);
+        animation-delay: var(--module-offset);
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .module-carrier { animation-name: module-body; }
+      .module-ghost-cyan { animation-name: module-cyan; }
+      .module-ghost-pink { animation-name: module-pink; }
+      .module-ghost-white { animation-name: module-white; }
+      @keyframes module-body {
+        0%, 26%, 32%, 74%, 79%, 100% { transform: translateX(0); opacity: 1; }
+        27.1% { transform: translateX(-2px); opacity: .78; }
+        29.2% { transform: translateX(2px); opacity: .88; }
+        76% { transform: translateX(-1.5px); opacity: .85; }
+      }
+      @keyframes module-cyan {
+        0%, 28.2%, 32%, 77.7%, 100% { opacity: 0; }
+        26.2% { transform: translateX(4px); opacity: .9; }
+        29.4% { transform: translateX(-3px); opacity: .84; }
+        75.5% { transform: translateX(3px); opacity: .8; }
+      }
+      @keyframes module-pink {
+        0%, 28.9%, 32.4%, 78.3%, 100% { opacity: 0; }
+        26.8% { transform: translateX(-4px); opacity: .94; }
+        30.1% { transform: translateX(4px); opacity: .92; }
+        76.3% { transform: translateX(-3px); opacity: .8; }
+      }
+      @keyframes module-white {
+        0%, 27.8%, 31.6%, 77.2%, 100% { opacity: 0; }
+        26.5% { transform: translateX(2px); opacity: .9; }
+        30.3% { transform: translateX(-2px); opacity: .78; }
+        76% { transform: translateX(2px); opacity: .82; }
+      }
+    }
+  </style>
+  <defs>
+    <filter id="tech-rgb-cyan" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.05102 0.17165 0.01733 0 0 0.20197 0.67944 0.06859 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-pink" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.03189 0.10728 0.01083 0 0 0.14032 0.47203 0.04765 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-white" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <defs>
+    <clipPath id="tech-scan-cyan-stack-overflow">
+      <rect x="0" y="13" width="175" height="4"/>
+      <rect x="0" y="25" width="175" height="2"/>
+    </clipPath>
+    <clipPath id="tech-scan-pink-stack-overflow">
+      <rect x="0" y="19" width="175" height="5"/>
+      <rect x="0" y="8" width="175" height="1.1"/>
+    </clipPath>
+    <clipPath id="tech-scan-white-stack-overflow">
+      <rect x="0" y="24" width="175" height="2.5"/>
+      <rect x="0" y="31" width="175" height="1.4"/>
+    </clipPath>
+  </defs>
+  <g class="module-animation" style="--module-period: 7.9s; --module-offset: -0.627s">
+    <g class="module-carrier">
+      <g id="tech-face-stack-overflow">
+        <path d="M8 2H166L173 9V27L166 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+        <path d="M2 15V8L8 2H17M158 34H166L173 27V21M40 8V28" fill="none" stroke="#858585"/>
+        <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+          <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+            <path d="M15.72,0.00L14.00,1.28L20.39,9.86L22.11,8.59L15.72,0.00ZM11.79,3.42L10.42,5.06L18.64,11.91L20.01,10.27L11.78,3.42L11.79,3.42ZM8.63,7.88L7.73,9.82L17.43,14.34L18.34,12.40L8.63,7.88L8.63,7.88ZM6.79,12.74L6.34,14.84L16.82,17.04L17.26,14.94L6.79,12.74L6.79,12.74ZM1.89,15.47L1.89,24.00L21.08,24.00L21.08,15.47L18.95,15.47L18.95,21.87L4.02,21.87L4.02,15.47L1.89,15.47L1.89,15.47ZM6.15,17.60L6.15,19.73L16.81,19.73L16.81,17.60L6.15,17.60L6.15,17.60Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+          </svg>
+        </svg>
+        <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">Stack Overflow</text>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-cyan-stack-overflow)">
+        <use href="#tech-face-stack-overflow" filter="url(#tech-rgb-cyan)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-pink-stack-overflow)">
+        <use href="#tech-face-stack-overflow" filter="url(#tech-rgb-pink)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-white-stack-overflow)">
+        <use href="#tech-face-stack-overflow" filter="url(#tech-rgb-white)"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="36" viewBox="0 0 118 36" role="img" aria-label="Email">
+  <path d="M8 1H109L117 9V27L109 35H8L1 28V8Z" fill="#000" stroke="#505050"/>
+  <path d="M8 1H37L42 6V30L37 35H8L1 28V8Z" fill="#fff"/>
+  <g fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round"><rect x="11" y="11" width="20" height="14" rx="1"/><path d="m12 12 9 7 9-7"/></g>
+  <text x="51" y="22.5" fill="#fff" font-size="13" font-family="monospace" font-weight="700">EMAIL</text>
+  <style>
+    .relay-pulse { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .relay-pulse {
+        animation-duration: 16s;
+        animation-delay: calc(var(--relay-phase) + var(--relay-gap));
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .relay-cyan { animation-name: relay-cyan; }
+      .relay-pink { animation-name: relay-pink; }
+      .relay-white { animation-name: relay-white; }
+      @keyframes relay-cyan {
+        0%, 2.55%, 6.3%, 100% { opacity: 0; }
+        1% { opacity: .88; transform: translateX(-6px); }
+        1.85% { opacity: .65; transform: translateX(4px); }
+        4.1% { opacity: .82; transform: translateX(2px); }
+        5.4% { opacity: .38; transform: translateX(-2px); }
+      }
+      @keyframes relay-pink {
+        0%, 3.1%, 6.75%, 100% { opacity: 0; }
+        1.45% { opacity: .92; transform: translateX(6px); }
+        2.45% { opacity: .58; transform: translateX(-4px); }
+        4.65% { opacity: .8; transform: translateX(-3px); }
+        5.9% { opacity: .42; transform: translateX(3px); }
+      }
+      @keyframes relay-white {
+        0%, 2.63%, 5.9%, 100% { opacity: 0; }
+        2.2% { opacity: .97; transform: translateX(-1px); }
+        5.1% { opacity: .92; transform: translateX(4px); }
+      }
+    }
+  </style>
+  <g class="relay-overlay" style="--relay-phase: 0.95s" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" pointer-events="none">
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0.05s" d="M64 5h31m7 0h5" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0.05s" d="M64 8m8 0h19m9 0h7" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0.05s" d="M64 11m25 0h12" stroke="#ffffff"/>
+    <path class="relay-pulse relay-cyan" style="--relay-gap: 0.31s" d="M10 31h21m7 0h18" stroke="#53f3ff"/>
+    <path class="relay-pulse relay-pink" style="--relay-gap: 0.31s" d="M10 28m7 0h24m6 0h11" stroke="#ff30ad"/>
+    <path class="relay-pulse relay-white" style="--relay-gap: 0.31s" d="M10 25m24 0h13" stroke="#ffffff"/>
+  </g>
+</svg>

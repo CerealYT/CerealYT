@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="36" viewBox="0 0 133 36" role="img" aria-label="WireGuard">
+  <style>
+    .module-ghost { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .module-carrier, .module-ghost {
+        animation-duration: var(--module-period);
+        animation-delay: var(--module-offset);
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .module-carrier { animation-name: module-body; }
+      .module-ghost-cyan { animation-name: module-cyan; }
+      .module-ghost-pink { animation-name: module-pink; }
+      .module-ghost-white { animation-name: module-white; }
+      @keyframes module-body {
+        0%, 26%, 32%, 74%, 79%, 100% { transform: translateX(0); opacity: 1; }
+        27.1% { transform: translateX(-2px); opacity: .78; }
+        29.2% { transform: translateX(2px); opacity: .88; }
+        76% { transform: translateX(-1.5px); opacity: .85; }
+      }
+      @keyframes module-cyan {
+        0%, 28.2%, 32%, 77.7%, 100% { opacity: 0; }
+        26.2% { transform: translateX(4px); opacity: .9; }
+        29.4% { transform: translateX(-3px); opacity: .84; }
+        75.5% { transform: translateX(3px); opacity: .8; }
+      }
+      @keyframes module-pink {
+        0%, 28.9%, 32.4%, 78.3%, 100% { opacity: 0; }
+        26.8% { transform: translateX(-4px); opacity: .94; }
+        30.1% { transform: translateX(4px); opacity: .92; }
+        76.3% { transform: translateX(-3px); opacity: .8; }
+      }
+      @keyframes module-white {
+        0%, 27.8%, 31.6%, 77.2%, 100% { opacity: 0; }
+        26.5% { transform: translateX(2px); opacity: .9; }
+        30.3% { transform: translateX(-2px); opacity: .78; }
+        76% { transform: translateX(2px); opacity: .82; }
+      }
+    }
+  </style>
+  <defs>
+    <filter id="tech-rgb-cyan" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.05102 0.17165 0.01733 0 0 0.20197 0.67944 0.06859 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-pink" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.03189 0.10728 0.01083 0 0 0.14032 0.47203 0.04765 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-white" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <defs>
+    <clipPath id="tech-scan-cyan-wireguard">
+      <rect x="0" y="13" width="133" height="4"/>
+      <rect x="0" y="25" width="133" height="2"/>
+    </clipPath>
+    <clipPath id="tech-scan-pink-wireguard">
+      <rect x="0" y="19" width="133" height="5"/>
+      <rect x="0" y="8" width="133" height="1.1"/>
+    </clipPath>
+    <clipPath id="tech-scan-white-wireguard">
+      <rect x="0" y="24" width="133" height="2.5"/>
+      <rect x="0" y="31" width="133" height="1.4"/>
+    </clipPath>
+  </defs>
+  <g class="module-animation" style="--module-period: 9.4s; --module-offset: -3.954s">
+    <g class="module-carrier">
+      <g id="tech-face-wireguard">
+        <path d="M8 2H124L131 9V27L124 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+        <path d="M2 15V8L8 2H17M116 34H124L131 27V21M40 8V28" fill="none" stroke="#858585"/>
+        <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+          <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+            <path d="M23.98,11.64L23.98,11.42 23.96,10.78 23.87,9.83 23.65,8.63 23.26,7.26 22.66,5.82 21.78,4.38 20.60,3.02 19.05,1.82 17.09,0.86 14.66,0.23 11.73,0.00L9.13,0.22 6.94,0.83 5.14,1.75 3.68,2.90 2.53,4.20 1.66,5.58 1.02,6.97 0.57,8.27 0.30,9.42 0.14,10.34 0.08,10.95 0.06,11.17L0.04,11.42 0.00,12.12 0.02,13.17 0.14,14.50 0.42,16.00 0.93,17.59 1.72,19.17 2.86,20.67 4.40,22.00 6.39,23.05 8.91,23.75 12.00,24.00L14.97,23.76 17.41,23.08 19.37,22.07 20.90,20.80 22.05,19.35 22.88,17.82 23.44,16.29 23.77,14.85 23.94,13.58 24.00,12.56 23.99,11.89 23.98,11.64ZM8.15,7.58L9.40,7.03 10.68,6.86 11.93,7.02 13.08,7.48 14.05,8.22 14.77,9.21L14.96,9.96 14.88,10.72L14.20,12.02 13.13,12.91 11.74,13.44L12.33,12.81 12.67,12.00L12.67,11.13 12.30,10.33L11.20,9.54 9.84,9.58L8.76,10.46 8.46,11.87L8.77,12.74 9.52,13.37 10.71,13.75L10.42,13.90 10.18,14.03L9.28,14.65 8.53,15.46L8.33,15.62 8.08,15.53L7.14,14.77 6.46,13.83 6.04,12.75 5.90,11.61 6.03,10.47 6.44,9.37 7.15,8.39 8.15,7.58L8.15,7.58ZM6.04,18.26L5.36,18.46 4.68,18.70L5.12,17.59 5.97,16.67 7.06,16.07 8.22,15.91L7.70,16.90 7.48,17.99L6.74,18.11 6.04,18.26L6.04,18.26ZM15.70,3.30L16.38,3.31 17.05,3.32L17.22,3.34 17.38,3.37L17.22,3.59 17.04,3.80L16.78,3.98 16.47,3.87L16.34,3.83 16.19,3.83L15.52,3.82 14.85,3.82L14.27,3.86 13.69,3.94L13.58,4.08 13.55,4.28L13.69,4.59 13.91,4.85L14.86,5.55 15.81,6.26L16.66,7.02 17.32,7.96L17.69,9.38 17.58,10.84L17.25,12.00 16.72,13.06 16.01,13.99 15.10,14.80L14.22,15.29 13.28,15.70L12.46,16.06 11.64,16.41L10.81,17.04 10.33,17.96 10.27,19.03L10.64,19.97 11.37,20.68 12.33,21.06L13.53,20.96 14.53,20.31 15.11,19.23L15.10,17.91 14.45,16.85 13.27,16.21L13.01,16.14L13.54,15.91 14.02,15.69L14.81,15.24 15.58,14.76L15.77,14.69 15.94,14.78L16.78,15.69 17.36,16.75 17.66,17.96L17.68,19.22 17.40,20.39 16.85,21.45 16.05,22.35 15.02,23.06L13.72,23.53 12.41,23.63 11.15,23.37 9.99,22.81 9.01,21.97 8.26,20.88 7.81,19.58L7.73,18.21 8.02,16.93 8.61,15.80 9.44,14.86 10.46,14.16 11.61,13.75L13.06,13.25 14.29,12.32L14.83,11.64 15.07,11.18L15.23,10.62 15.28,10.03L15.21,9.52 15.05,9.03L14.32,8.06 13.61,7.38L11.37,5.62L11.23,5.57 11.01,5.58L10.49,5.60 9.94,5.56L10.43,5.29 10.94,5.00L9.80,4.64 8.63,4.54L9.28,3.99 10.17,3.65L10.12,3.24 10.04,2.83L9.93,2.67 9.77,2.55L9.37,2.33 8.93,2.11L9.36,1.91 9.84,1.83L10.29,1.85 10.74,1.92L11.49,1.94 12.14,1.60L11.64,1.40 11.14,1.19L10.66,0.96 10.20,0.70L11.46,0.94 12.74,1.02L12.76,0.90L10.74,0.43L11.92,0.37 13.04,0.46 14.13,0.82L14.58,1.02 15.02,1.25L15.21,1.41 15.37,1.61L15.50,1.77 15.65,1.90L16.31,2.10 17.01,2.13L17.02,1.97L17.71,2.42 18.04,3.07L16.88,3.07 15.72,3.07L15.59,3.11 15.47,3.17L15.58,3.25 15.70,3.30L15.70,3.30ZM14.70,2.15L14.66,2.19 14.65,2.24L14.65,2.30 14.69,2.34L14.73,2.40 14.80,2.43L14.87,2.43 14.93,2.41L15.05,2.35 15.17,2.28L15.07,2.20 14.98,2.12L14.83,2.08 14.70,2.15Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+          </svg>
+        </svg>
+        <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">WireGuard</text>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-cyan-wireguard)">
+        <use href="#tech-face-wireguard" filter="url(#tech-rgb-cyan)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-pink-wireguard)">
+        <use href="#tech-face-wireguard" filter="url(#tech-rgb-pink)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-white-wireguard)">
+        <use href="#tech-face-wireguard" filter="url(#tech-rgb-white)"/>
+      </g>
+    </g>
+  </g>
+</svg>

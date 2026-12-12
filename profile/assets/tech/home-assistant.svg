@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="175" height="36" viewBox="0 0 175 36" role="img" aria-label="Home Assistant">
+  <style>
+    .module-ghost { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .module-carrier, .module-ghost {
+        animation-duration: var(--module-period);
+        animation-delay: var(--module-offset);
+        animation-iteration-count: infinite;
+        animation-fill-mode: both;
+        animation-timing-function: step-end;
+      }
+      .module-carrier { animation-name: module-body; }
+      .module-ghost-cyan { animation-name: module-cyan; }
+      .module-ghost-pink { animation-name: module-pink; }
+      .module-ghost-white { animation-name: module-white; }
+      @keyframes module-body {
+        0%, 26%, 32%, 74%, 79%, 100% { transform: translateX(0); opacity: 1; }
+        27.1% { transform: translateX(-2px); opacity: .78; }
+        29.2% { transform: translateX(2px); opacity: .88; }
+        76% { transform: translateX(-1.5px); opacity: .85; }
+      }
+      @keyframes module-cyan {
+        0%, 28.2%, 32%, 77.7%, 100% { opacity: 0; }
+        26.2% { transform: translateX(4px); opacity: .9; }
+        29.4% { transform: translateX(-3px); opacity: .84; }
+        75.5% { transform: translateX(3px); opacity: .8; }
+      }
+      @keyframes module-pink {
+        0%, 28.9%, 32.4%, 78.3%, 100% { opacity: 0; }
+        26.8% { transform: translateX(-4px); opacity: .94; }
+        30.1% { transform: translateX(4px); opacity: .92; }
+        76.3% { transform: translateX(-3px); opacity: .8; }
+      }
+      @keyframes module-white {
+        0%, 27.8%, 31.6%, 77.2%, 100% { opacity: 0; }
+        26.5% { transform: translateX(2px); opacity: .9; }
+        30.3% { transform: translateX(-2px); opacity: .78; }
+        76% { transform: translateX(2px); opacity: .82; }
+      }
+    }
+  </style>
+  <defs>
+    <filter id="tech-rgb-cyan" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.05102 0.17165 0.01733 0 0 0.20197 0.67944 0.06859 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-pink" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.03189 0.10728 0.01083 0 0 0.14032 0.47203 0.04765 0 0 0 0 0 1 0"/>
+    </filter>
+    <filter id="tech-rgb-white" color-interpolation-filters="sRGB" x="-15%" width="130%">
+      <feColorMatrix type="matrix" values="0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0.21260 0.71520 0.07220 0 0 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <defs>
+    <clipPath id="tech-scan-cyan-home-assistant">
+      <rect x="0" y="13" width="175" height="4"/>
+      <rect x="0" y="25" width="175" height="2"/>
+    </clipPath>
+    <clipPath id="tech-scan-pink-home-assistant">
+      <rect x="0" y="19" width="175" height="5"/>
+      <rect x="0" y="8" width="175" height="1.1"/>
+    </clipPath>
+    <clipPath id="tech-scan-white-home-assistant">
+      <rect x="0" y="24" width="175" height="2.5"/>
+      <rect x="0" y="31" width="175" height="1.4"/>
+    </clipPath>
+  </defs>
+  <g class="module-animation" style="--module-period: 9.2s; --module-offset: -3.794s">
+    <g class="module-carrier">
+      <g id="tech-face-home-assistant">
+        <path d="M8 2H166L173 9V27L166 34H8L2 28V8Z" fill="#000" stroke="#4d4d4d"/>
+        <path d="M2 15V8L8 2H17M158 34H166L173 27V21M40 8V28" fill="none" stroke="#858585"/>
+        <svg width="22" height="22" viewBox="0 0 36 36" x="10" y="7" aria-hidden="true">
+          <svg viewBox="0 0 24 24" x="2" y="2" width="32" height="32" fill="#f7f7f7">
+            <path d="M22.94,10.63L13.06,0.75L12.00,0.31 10.94,0.75L1.06,10.63L0.31,11.82 0.00,13.19L0.00,22.19L0.44,23.25 1.50,23.69L10.73,23.69L6.66,19.62L6.34,19.71 6.00,19.74L4.97,19.46 4.23,18.72 3.95,17.69L4.23,16.65 4.97,15.92 6.00,15.64L7.03,15.92 7.77,16.65 8.05,17.69L8.02,18.03 7.94,18.35L11.10,21.52L11.10,9.93L10.26,9.17 9.95,8.09L10.23,7.05 10.97,6.32 12.00,6.04L13.03,6.32 13.77,7.05 14.05,8.09L13.74,9.17 12.90,9.93L12.90,18.05L16.05,14.91L15.98,13.96 16.35,13.08L17.07,12.46 18.00,12.24L19.03,12.52 19.77,13.26 20.05,14.29L19.77,15.32 19.03,16.06 18.00,16.34L17.63,16.31 17.29,16.21L12.90,20.60L12.90,23.69L22.50,23.69L23.56,23.25 24.00,22.19L24.00,13.19L23.69,11.82 22.94,10.63L22.94,10.63Z" fill="#fff" stroke="#101010" stroke-width=".65" stroke-linejoin="bevel" paint-order="stroke"/>
+          </svg>
+        </svg>
+        <text x="50" y="23" fill="#fff" font-family="monospace" font-size="14">Home Assistant</text>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-cyan" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-cyan-home-assistant)">
+        <use href="#tech-face-home-assistant" filter="url(#tech-rgb-cyan)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-pink" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-pink-home-assistant)">
+        <use href="#tech-face-home-assistant" filter="url(#tech-rgb-pink)"/>
+      </g>
+    </g>
+    <g class="module-ghost module-ghost-white" aria-hidden="true" opacity="0">
+      <g clip-path="url(#tech-scan-white-home-assistant)">
+        <use href="#tech-face-home-assistant" filter="url(#tech-rgb-white)"/>
+      </g>
+    </g>
+  </g>
+</svg>
