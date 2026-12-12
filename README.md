@@ -1,268 +1,145 @@
-<p align="center">
-  <img src="IMG_2085.webp" alt="Banner" style="max-width:100%;">
-</p>
-
----
+<img src="profile/assets/profile-hud.svg" width="100%" alt="CerealYT — development and automation, with a daily GitHub snapshot" />
 
 <p align="center">
-  <img src="https://iili.io/3cD2hjS.png" alt="Banner" style="max-width:100%;">
+  <a href="mailto:cerealblam@gmail.com"><img src="profile/assets/link-email.svg" width="118" height="36" alt="Email" /></a>
+  <a href="https://discord.gg/53b6rygmKd"><img src="profile/assets/link-discord.svg" width="131" height="36" alt="Discord" /></a>
+  <a href="https://instagram.com/cereal__yt"><img src="profile/assets/link-instagram.svg" width="153" height="36" alt="Instagram" /></a>
 </p>
 
----
+<a name="whoami"></a>
 
-<h3 align="left">🧑‍💻 About Me:</h3>
-<ul>
-   <li>
-    <img src="https://img.icons8.com/neon/40/000000/idea.png" alt="Idea" width="20" height="20"/>
-    Building <strong>Nexcore</strong>, an AI-powered Smart Home Assistant.
-  </li>
-  <li>
-  <img src="https://img.icons8.com/fluency/48/smart-home-automation.png" width="20"/>
-  Focused on <strong>Smart Home Automation</strong> and IoT solutions.
-  </li>
-  <li>
-    <img src="https://img.icons8.com/color/20/physics.png" alt="Physics"/>
-    Passionate about <strong>physics</strong>, particularly <em>thermodynamics</em> and <em>astrophysics</em>.
-  </li>
-  <li>
-    <img src="https://img.icons8.com/color/20/earth-planet.png" alt="Sustainability"/>
-    Interested in <strong>sustainable technology</strong> and energy-efficient systems.
-  </li>
-  <li>
-    <img src="https://img.icons8.com/neon/40/000000/robot.png" alt="Robotics" width="20" height="20"/>
-    Enthusiastic about <strong>robotics</strong> and <strong>electrical engineering</strong>, working on automation and control systems.
-  </li>
-  <li>
-    <img src="https://img.icons8.com/color/20/artificial-intelligence.png" alt="AI"/>
-    Currently exploring <strong>machine learning</strong> for automation and AI-driven applications.
-  </li>
-</ul>
+<img src="profile/assets/block-whoami.svg" width="100%" alt="Chapter 01: Whoami. CerealYT terminal session with software development, Purple Team, Switzerland, EndeavourOS and KDE Plasma" />
 
----
+<a name="projects"></a>
 
-<h3 align="left">📬 Connect with Me:</h3>
-<p align="left">
-  <a href="mailto:cerealblam@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <!-- Discord -->
-  <a href="https://discord.gg/53b6rygmKd" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-  </a>
+<img src="profile/assets/block-projects.svg" width="100%" alt="Chapter 02: Projects. Nexcore AI — personal smart home assistant. RedFox — Discord moderation and server tools. Lyra — KDE Plasma media player. Iris — KDE Plasma Wi-Fi and Bluetooth controls. Meridian — KDE Plasma calendar and agenda. Mimir — personal knowledge base and desktop memory map." />
 
-  <!-- Instagram -->
-  <a href="https://instagram.com/cereal__yt" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+<a name="tech-stack"></a>
 
-  <!-- Reddit -->
-  <a href="https://www.reddit.com/user/Intelligent-Yak-8177" target="_blank">
-    <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/>
-  </a>
+<img src="profile/assets/chapter-tech-stack.svg" width="100%" alt="Chapter 03: Tech stack" />
 
-  <!-- Twitch -->
-  <a href="https://twitch.tv/Cereal__yt" target="_blank">
-    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"/>
-  </a>
+### Languages & scripting
 
-  <!-- YouTube -->
-  <a href="https://www.youtube.com/@cerealyt3405" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-
-  <!-- Steam -->
-  <a href="https://steamcommunity.com/profiles/76561199380441887" target="_blank">
-    <img src="https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"/>
-  </a>
-
-  <!-- Patreon -->
-  <a href="https://www.patreon.com/CerealYT" target="_blank">
-    <img src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon"/>
-  </a>
-
-  <!-- Ko-Fi -->
-  <a href="https://ko-fi.com/cerealblam" target="_blank">
-    <img src="https://img.shields.io/badge/Ko--Fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-Fi"/>
-  </a>
-
-  <!-- Postman -->
-  <a href="https://www.postman.com/cerealyt" target="_blank">
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  </a>
-</p>
-
----
-
-![Status](https://img.shields.io/badge/Status-Building_Nexcore-brightgreen?style=for-the-badge)![AI Model Training](https://img.shields.io/badge/AI_Model-Training-blue?style=for-the-badge&logo=openai)![Building the Future of Smart Homes](https://img.shields.io/badge/Building-Smart_Home_AI-green?style=for-the-badge&logo=iot)![AI-Powered Automation](https://img.shields.io/badge/AI_Powered-Automation-blue?style=for-the-badge&logo=robotframework)![Robotics & Embedded Systems](https://img.shields.io/badge/Robotics-Embedded_Systems-lightgrey?style=for-the-badge&logo=raspberrypi)![Teaching Machines to Think](https://img.shields.io/badge/Teaching_Machines-To_Think-darkblue?style=for-the-badge&logo=pytorch)![Running on Raspberry Pi](https://img.shields.io/badge/Running_on-Raspberry_Pi-darkred?style=for-the-badge&logo=raspberrypi)![Automating my Life](https://img.shields.io/badge/Automating-My_Life-blue?style=for-the-badge&logo=home-assistant)![Turning Caffeine into Code](https://img.shields.io/badge/Turning_Caffeine-Into_Code-brown?style=for-the-badge&logo=coffeescript)![Mapping the Stars](https://img.shields.io/badge/Mapping-the_Stars-ffcc00?style=for-the-badge&logo=spacex)![Exploring the Cosmos](https://img.shields.io/badge/Exploring-the_Cosmos-blueviolet?style=for-the-badge&logo=nasa)
-
----
-<h3 align="left">🛠️ Technologies and Tools:</h3>
-
-<h4>🔹 Programming Languages:</h4>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,cpp,cs,ruby,rust,swift,kotlin,fortran,latex"/>
+  <img src="profile/assets/tech-effects/languages.svg" width="633" height="118" alt="Python, JavaScript, TypeScript, Bash, Rust, C++, C#, Java, PHP, Ruby, Kotlin, Swift, Fortran" />
 </p>
 
-<h4>🔹 Frameworks & Libraries:</h4>
+### Security & networking
+
 <p>
-  <img src="https://skillicons.dev/icons?i=react,angular,vue,alpinejs,electron,tensorflow,pytorch,sklearn"/>
-<a href="https://angularjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="AngularJS" width="40" height="40"/>
-<a href="https://numpy.org/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" alt="NumPy" width="40" height="40"/>
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Pandas_logo.svg" alt="Pandas" width="40" height="40"/>
-  </a>
-  <a href="https://jax.readthedocs.io/en/latest/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Google_JAX_logo.svg/1200px-Google_JAX_logo.svg.png" alt="JAX" width="40" height="40"/>
-  </a>
-<a href="https://onnx.ai/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/onnx.svg" alt="ONNX" width="40" height="40"/>
-</a>
-  <a href="https://stylus-lang.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/stylus/stylus-original.svg" alt="Stylus" width="40" height="40"/>
-  </a>
+  <img src="profile/assets/tech/wireshark.svg" alt="Wireshark" title="Wireshark" />
+  <img src="profile/assets/tech/nmap.svg" alt="Nmap" title="Nmap" />
+  <img src="profile/assets/tech/wireguard.svg" alt="WireGuard" title="WireGuard" />
+  <img src="profile/assets/tech/zerotier.svg" alt="ZeroTier" title="ZeroTier" />
 </p>
-  
-<h4>🔹 Databases:</h4>
+
+### Desktop & web
+
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
+  <img src="profile/assets/tech/qml.svg" alt="QML" title="QML" />
+  <img src="profile/assets/tech/pyqt6.svg" alt="PyQt6" title="PyQt6" />
+  <img src="profile/assets/tech/electron.svg" alt="Electron" title="Electron" />
+  <img src="profile/assets/tech/vue.svg" alt="Vue" title="Vue" />
+  <img src="profile/assets/tech/react.svg" alt="React" title="React" />
+  <img src="profile/assets/tech/angular.svg" alt="Angular" title="Angular" />
+  <img src="profile/assets/tech/angularjs.svg" alt="AngularJS" title="AngularJS" />
+  <img src="profile/assets/tech/alpine-js.svg" alt="Alpine.js" title="Alpine.js" />
+  <img src="profile/assets/tech/node-js.svg" alt="Node.js" title="Node.js" />
+  <img src="profile/assets/tech/discord-js.svg" alt="discord.js" title="discord.js" />
+  <img src="profile/assets/tech/fastapi.svg" alt="FastAPI" title="FastAPI" />
+  <img src="profile/assets/tech/html.svg" alt="HTML" title="HTML" />
+  <img src="profile/assets/tech/css.svg" alt="CSS" title="CSS" />
+  <img src="profile/assets/tech/sass.svg" alt="Sass" title="Sass" />
+  <img src="profile/assets/tech/stylus.svg" alt="Stylus" title="Stylus" />
 </p>
 
-<h4>🔹 Tools & Technologies:</h4>
+### Operating systems & desktops
+
 <p>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,figma,nodejs,php,git,docker,codepen,stackoverflow,markdown,openstack"/>
-<a href="https://www.canva.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" width="40" height="40"/>
-  </a>
-  <a href="https://slack.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/slack/slack-original.svg" alt="Slack" width="40" height="40"/>
-  </a>
-  <a href="https://json.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/json/json-original.svg" alt="JSON" width="40" height="40"/>
-  </a>
+  <img src="profile/assets/tech/endeavouros.svg" alt="EndeavourOS" title="EndeavourOS" />
+  <img src="profile/assets/tech/kde-plasma.svg" alt="KDE Plasma" title="KDE Plasma" />
+  <img src="profile/assets/tech/arch-linux.svg" alt="Arch Linux" title="Arch Linux" />
+  <img src="profile/assets/tech/linux.svg" alt="Linux" title="Linux" />
+  <img src="profile/assets/tech/debian.svg" alt="Debian" title="Debian" />
+  <img src="profile/assets/tech/ubuntu.svg" alt="Ubuntu" title="Ubuntu" />
+  <img src="profile/assets/tech/windows.svg" alt="Windows" title="Windows" />
+  <img src="profile/assets/tech/macos.svg" alt="macOS" title="macOS" />
+  <img src="profile/assets/tech/android.svg" alt="Android" title="Android" />
+  <img src="profile/assets/tech/ios.svg" alt="iOS" title="iOS" />
 </p>
 
-<h4>🔹 IDEs & Development Environments:</h4>
+### AI, data & storage
+
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,unreal,unity,blender,pycharm,atom,bash,debian,ubuntu"/>
+  <img src="profile/assets/tech-effects/data.svg" width="747" height="200" alt="Ollama, llama.cpp, Whisper, PyTorch, TensorFlow, scikit-learn, NumPy, pandas, JAX, ONNX, ONNX Runtime, OpenVINO, NVIDIA TensorRT, RWKV, spaCy, NLTK, Rasa, DeepSpeech, Hugging Face Datasets, Jupyter Notebooks, DVC, MLflow, SQLite, MySQL, Supabase" />
 </p>
 
-<h4>🔹 Web Technologies:</h4>
+### Automation & infrastructure
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,sass"/>
+  <img src="profile/assets/tech/docker.svg" alt="Docker" title="Docker" />
+  <img src="profile/assets/tech/openstack.svg" alt="OpenStack" title="OpenStack" />
+  <img src="profile/assets/tech/home-assistant.svg" alt="Home Assistant" title="Home Assistant" />
+  <img src="profile/assets/tech/mqtt.svg" alt="MQTT" title="MQTT" />
+  <img src="profile/assets/tech/raspberry-pi.svg" alt="Raspberry Pi" title="Raspberry Pi" />
+  <img src="profile/assets/tech/arduino.svg" alt="Arduino" title="Arduino" />
+  <img src="profile/assets/tech/edge-impulse.svg" alt="Edge Impulse" title="Edge Impulse" />
 </p>
 
-<h4>🔹 Operating Systems:</h4>
+### Development tools & formats
+
 <p>
-  <a href="https://www.android.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="40" height="40"/>
-  </a>
-  <img src="https://skillicons.dev/icons?i=apple,windows,linux,arch"/>
+  <img src="profile/assets/tech/git.svg" alt="Git" title="Git" />
+  <img src="profile/assets/tech/vs-code.svg" alt="VS Code" title="VS Code" />
+  <img src="profile/assets/tech/postman.svg" alt="Postman" title="Postman" />
+  <img src="profile/assets/tech/pycharm.svg" alt="PyCharm" title="PyCharm" />
+  <img src="profile/assets/tech/visual-studio.svg" alt="Visual Studio" title="Visual Studio" />
+  <img src="profile/assets/tech/atom.svg" alt="Atom" title="Atom" />
+  <img src="profile/assets/tech/codepen.svg" alt="CodePen" title="CodePen" />
+  <img src="profile/assets/tech/markdown.svg" alt="Markdown" title="Markdown" />
+  <img src="profile/assets/tech/json.svg" alt="JSON" title="JSON" />
+  <img src="profile/assets/tech/latex.svg" alt="LaTeX" title="LaTeX" />
+  <img src="profile/assets/tech/stack-overflow.svg" alt="Stack Overflow" title="Stack Overflow" />
+  <img src="profile/assets/tech/slack.svg" alt="Slack" title="Slack" />
 </p>
 
-<h4>🔸 AI & NLP:</h4>
+### Design & game development
+
 <p>
-  <a href="https://openai.com/research/whisper" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/openai.svg" alt="Whisper" width="40" height="40"/>
-</a>
-<a href="https://rasa.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/rasa.svg" alt="Rasa" width="40" height="40"/>
-</a>
-  <a href="https://spacy.io/" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/SpaCy_logo.svg" alt="SpaCy" width="40" height="40"/>
-  </a>
-  <a href="https://github.com/BlinkDL/RWKV-LM" target="_blank" rel="noreferrer">
-    <img src="https://avatars.githubusercontent.com/u/87856168?s=200&v=4" alt="RWKV" width="40" height="40"/>
-</a>
-<a href="https://github.com/ggerganov/llama.cpp" target="_blank" rel="noreferrer">
-    <img src="https://avatars.githubusercontent.com/u/123935472?s=200&v=4" alt="Llama.cpp" width="40" height="40"/>
-</a>
- <a href="https://www.nltk.org/" target="_blank" rel="noreferrer">
-    <img src="https://miro.medium.com/v2/resize:fit:592/1*YM2HXc7f4v02pZBEO8h-qw.png" alt="NLTK" width="40" height="40"/>
-  </a>
-  <a href="https://deepspeech.readthedocs.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.nuget.org/profiles/DeepSpeech/avatar?imageSize=512" alt="DeepSpeech" width="40" height="40"/>
-  </a>
-  <img src="https://skillicons.dev/icons?i=fastapi"/>
+  <img src="profile/assets/tech/figma.svg" alt="Figma" title="Figma" />
+  <img src="profile/assets/tech/blender.svg" alt="Blender" title="Blender" />
+  <img src="profile/assets/tech/unreal-engine.svg" alt="Unreal Engine" title="Unreal Engine" />
+  <img src="profile/assets/tech/unity.svg" alt="Unity" title="Unity" />
+  <img src="profile/assets/tech/canva.svg" alt="Canva" title="Canva" />
 </p>
 
-<h4>🔸 Automation & IoT:</h4>
-<p>
-  <a href="https://mqtt.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/mqtt.svg" alt="MQTT" width="40" height="40"/>
-</a>
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/homeassistant.svg" width="40" title="Home Assistant"/>
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/edgeimpulse.svg" width="40" title="Edge Impulse"/>
-</p>
+<a name="github-stats"></a>
 
-<h4>🔸 Network & Security:</h4>
-<p>
-  <img src="https://www.vectorlogo.zone/logos/wireguard/wireguard-icon.svg" width="40" title="WireGuard"/> 
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/zerotier.svg" width="40" title="Zerotier"/>
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/onnx.svg" width="40" title="ONNX Runtime"/>
-  <img src="https://images.ctfassets.net/5z56gn2a2s8n/7bfIDaOzyzURnA5pQmsBm5/b4f2559eef8d0201fb3254e9a643a9d5/logo-openvino-1x1-1.png?fm=webp" width="40" title="OpenVINO"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Nvidia_logo.svg" width="40" title="NVIDIA TensorRT"/>
-</p>
+<img src="profile/assets/block-github-stats.svg" width="100%" alt="Chapter 04: Git status. GitHub contributions over the past 365 complete days." />
 
-<h4>🔸 Development & Debugging:</h4>
-<p>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Jupyter_logo.svg" width="40" title="Jupyter Notebooks"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" title="Postman"/>
-  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="40" title="Hugging Face Datasets"/>
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/dvc.svg" width="40" title="DVC"/>
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/mlflow.svg" width="40" title="MLflow"/>
-</p>
-
-
----
-
-<h3 align="left">📊 GitHub Stats:</h3>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=CerealYT&show_icons=true&theme=dark" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CerealYT&theme=dark" alt="GitHub Streak"/>
-</p>
-<p align="left">
-  <img src="https://i.ibb.co/x8MfzKm6/3000-3.png" width="450" height="225";">
-</p>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=CerealYT&repo=cerealyt&theme=dark" alt="Top Repository"/>
-</p>
-
----
-
-<h3 align="left">🚀 Projects:</h3>
-<ul>
-  <li>
-    <img src="https://img.icons8.com/fluency/48/maintenance.png" width="20"/>
-    <strong>Nexcore</strong>: AI-powered Smart Home Assistant
-  </li>
-  <li>
-    <img src="https://img.icons8.com/fluency/48/mirror.png" width="20"/>
-    <strong>Smart Mirror</strong>: Intelligent home interface
-  </li>
-  <li>
-    <img src="https://img.icons8.com/fluency/48/robot-2.png" width="20"/>
-    <strong>Robotics</strong>: Learning Robotic systems
-  </li>
-  <li>
-    <img src="https://img.icons8.com/fluency/48/bot.png" width="20"/>
-    <strong>Space Commander</strong>: Discord Space Server Bot
-  </li>
-  <li>
-    <img src="https://img.icons8.com/fluency/48/rocket.png" width="20"/>
-    <strong>Space Website</strong>: Discord Space Website
-  </li>
-  <li>
-    <img src="https://img.icons8.com/fluency/48/web.png" width="20"/>
-    <strong>Personal Website</strong>: About me website
-  </li>
-  <li>
-    <img src="https://img.icons8.com/fluency/48/cat.png" width="20"/>
-    <strong>Space Cat</strong>: A cosmic bot exploring the galaxies of servers
-  </li>
-</ul>
-
----
 <p align="center">
-  <img src="3000.png" alt="Banner" style="max-width:100%;">
+  <img src="profile/assets/activity-streak.svg" width="480" alt="Current and longest GitHub contribution streak over the past 365 complete days" />
 </p>
+
+<a name="socials"></a>
+<a name="contact"></a>
+
+<img src="profile/assets/chapter-contact.svg" width="100%" alt="Chapter 05: Socials" />
+
+<p align="center">
+  <a href="https://profile.hackthebox.com/profile/01a0f0bc-1adb-7350-b5e8-e1b60c6491f6?utm_medium=copy_url"><img src="profile/assets/social-hack-the-box.svg" width="173" height="36" alt="Hack The Box" /></a>
+  <a href="https://www.reddit.com/user/Intelligent-Yak-8177"><img src="profile/assets/social-reddit.svg" width="115" height="36" alt="Reddit" /></a>
+  <a href="https://twitch.tv/Cereal__yt"><img src="profile/assets/social-twitch.svg" width="115" height="36" alt="Twitch" /></a>
+  <a href="https://www.youtube.com/@cerealyt3405"><img src="profile/assets/social-youtube.svg" width="122" height="36" alt="YouTube" /></a>
+</p>
+
+<p align="center">
+  <a href="https://steamcommunity.com/profiles/76561199380441887"><img src="profile/assets/social-steam.svg" width="115" height="36" alt="Steam" /></a>
+  <a href="https://www.patreon.com/CerealYT"><img src="profile/assets/social-patreon.svg" width="122" height="36" alt="Patreon" /></a>
+  <a href="https://ko-fi.com/cerealblam"><img src="profile/assets/social-ko-fi.svg" width="115" height="36" alt="Ko-Fi" /></a>
+  <a href="https://www.postman.com/cerealyt"><img src="profile/assets/social-postman.svg" width="122" height="36" alt="Postman" /></a>
+</p>
+
+<a name="quotes"></a>
+
+<img src="profile/assets/profile-quotes.svg" width="100%" alt="I want to build things that feel like they shouldn’t exist yet. I imagine a kinder world until this one looks unfinished. I like the moment when reality starts to feel negotiable. If the world is burning... Enjoy it" />
